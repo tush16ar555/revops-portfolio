@@ -1,0 +1,527 @@
+quarter_id,segment,source,product,won,closed,bookings_usd
+2024Q4,Enterprise,Content Syndication,Fleet Suite,0,1,0
+2024Q4,Enterprise,Events,Dispatch Plus,2,2,136580.00
+2024Q4,Enterprise,Events,Fleet Suite,1,2,72573.50
+2024Q4,Enterprise,Organic Search,Dispatch,1,2,45066.00
+2024Q4,Enterprise,Organic Search,Dispatch Plus,0,1,0
+2024Q4,Enterprise,Organic Search,Fleet Suite,0,2,0
+2024Q4,Enterprise,Outbound,Dispatch,1,1,60021.00
+2024Q4,Enterprise,Outbound,Dispatch Plus,2,8,111181.50
+2024Q4,Enterprise,Outbound,Fleet Suite,1,2,63440.50
+2024Q4,Enterprise,Paid Search,Dispatch Plus,0,3,0
+2024Q4,Enterprise,Paid Search,Fleet Suite,2,4,166351.50
+2024Q4,Enterprise,Paid Social,Fleet Suite,0,1,0
+2024Q4,Enterprise,Partner Referral,Dispatch,1,2,69782.00
+2024Q4,Enterprise,Partner Referral,Dispatch Plus,0,2,0
+2024Q4,Enterprise,Partner Referral,Fleet Suite,1,1,100128.00
+2024Q4,Enterprise,Webinar,Dispatch,0,1,0
+2024Q4,Enterprise,Webinar,Dispatch Plus,0,1,0
+2024Q4,Enterprise,Webinar,Fleet Suite,1,1,109776.50
+2024Q4,Mid-Market,Content Syndication,Dispatch Plus,0,2,0
+2024Q4,Mid-Market,Content Syndication,Fleet Suite,0,2,0
+2024Q4,Mid-Market,Events,Dispatch,3,10,75563.00
+2024Q4,Mid-Market,Events,Dispatch Plus,1,2,24948.00
+2024Q4,Mid-Market,Events,Fleet Suite,2,6,69784.50
+2024Q4,Mid-Market,Organic Search,Dispatch,0,3,0
+2024Q4,Mid-Market,Organic Search,Dispatch Plus,1,4,31515.00
+2024Q4,Mid-Market,Organic Search,Fleet Suite,2,2,66441.50
+2024Q4,Mid-Market,Outbound,Dispatch,1,5,18615.00
+2024Q4,Mid-Market,Outbound,Dispatch Plus,4,10,145464.50
+2024Q4,Mid-Market,Outbound,Fleet Suite,5,7,151496.00
+2024Q4,Mid-Market,Paid Search,Dispatch,1,2,18900.00
+2024Q4,Mid-Market,Paid Search,Dispatch Plus,2,2,47525.00
+2024Q4,Mid-Market,Paid Search,Fleet Suite,0,1,0
+2024Q4,Mid-Market,Paid Social,Dispatch,0,1,0
+2024Q4,Mid-Market,Paid Social,Dispatch Plus,0,2,0
+2024Q4,Mid-Market,Paid Social,Fleet Suite,0,1,0
+2024Q4,Mid-Market,Partner Referral,Dispatch,1,3,24892.00
+2024Q4,Mid-Market,Partner Referral,Dispatch Plus,2,6,55121.50
+2024Q4,Mid-Market,Partner Referral,Fleet Suite,0,4,0
+2024Q4,Mid-Market,Webinar,Dispatch,1,4,20787.00
+2024Q4,Mid-Market,Webinar,Dispatch Plus,0,1,0
+2024Q4,Mid-Market,Webinar,Fleet Suite,1,2,51520.00
+2024Q4,SMB,Content Syndication,Dispatch,5,7,33777.00
+2024Q4,SMB,Content Syndication,Fleet Suite,0,1,0
+2024Q4,SMB,Events,Dispatch,0,9,0
+2024Q4,SMB,Events,Dispatch Plus,2,3,15942.50
+2024Q4,SMB,Events,Fleet Suite,0,1,0
+2024Q4,SMB,Organic Search,Dispatch,7,15,52127.00
+2024Q4,SMB,Organic Search,Dispatch Plus,1,12,4615.50
+2024Q4,SMB,Organic Search,Fleet Suite,1,3,11397.00
+2024Q4,SMB,Outbound,Dispatch,6,21,35157.00
+2024Q4,SMB,Outbound,Dispatch Plus,4,12,30621.50
+2024Q4,SMB,Outbound,Fleet Suite,1,3,12312.00
+2024Q4,SMB,Paid Search,Dispatch,5,10,28993.50
+2024Q4,SMB,Paid Search,Dispatch Plus,3,6,21393.00
+2024Q4,SMB,Paid Search,Fleet Suite,0,3,0
+2024Q4,SMB,Paid Social,Dispatch,4,9,21924.50
+2024Q4,SMB,Paid Social,Dispatch Plus,0,2,0
+2024Q4,SMB,Partner Referral,Dispatch,3,4,18756.00
+2024Q4,SMB,Partner Referral,Dispatch Plus,3,4,32348.00
+2024Q4,SMB,Webinar,Dispatch,3,9,17007.00
+2024Q4,SMB,Webinar,Dispatch Plus,0,7,0
+2024Q4,SMB,Webinar,Fleet Suite,0,1,0
+2025Q1,Enterprise,Events,Dispatch Plus,0,2,0
+2025Q1,Enterprise,Events,Fleet Suite,2,3,139594.00
+2025Q1,Enterprise,Organic Search,Fleet Suite,1,1,181900.00
+2025Q1,Enterprise,Outbound,Dispatch Plus,3,7,214832.50
+2025Q1,Enterprise,Outbound,Fleet Suite,3,13,285599.00
+2025Q1,Enterprise,Paid Search,Dispatch,0,1,0
+2025Q1,Enterprise,Paid Search,Dispatch Plus,1,4,147525.00
+2025Q1,Enterprise,Paid Search,Fleet Suite,1,2,99900.00
+2025Q1,Enterprise,Paid Social,Dispatch Plus,0,1,0
+2025Q1,Enterprise,Paid Social,Fleet Suite,0,2,0
+2025Q1,Enterprise,Partner Referral,Dispatch,1,1,53532.50
+2025Q1,Enterprise,Partner Referral,Dispatch Plus,0,1,0
+2025Q1,Enterprise,Partner Referral,Fleet Suite,0,2,0
+2025Q1,Enterprise,Webinar,Dispatch Plus,1,2,63121.00
+2025Q1,Enterprise,Webinar,Fleet Suite,0,2,0
+2025Q1,Mid-Market,Content Syndication,Dispatch Plus,0,1,0
+2025Q1,Mid-Market,Events,Dispatch,0,2,0
+2025Q1,Mid-Market,Events,Dispatch Plus,0,2,0
+2025Q1,Mid-Market,Events,Fleet Suite,1,1,17985.00
+2025Q1,Mid-Market,Organic Search,Dispatch,0,2,0
+2025Q1,Mid-Market,Organic Search,Dispatch Plus,1,4,46060.00
+2025Q1,Mid-Market,Organic Search,Fleet Suite,3,4,121576.50
+2025Q1,Mid-Market,Outbound,Dispatch,0,8,0
+2025Q1,Mid-Market,Outbound,Dispatch Plus,5,12,151557.50
+2025Q1,Mid-Market,Outbound,Fleet Suite,3,7,138788.00
+2025Q1,Mid-Market,Paid Search,Dispatch,0,2,0
+2025Q1,Mid-Market,Paid Search,Dispatch Plus,1,5,21645.00
+2025Q1,Mid-Market,Paid Search,Fleet Suite,1,2,36380.50
+2025Q1,Mid-Market,Paid Social,Dispatch,2,2,42985.50
+2025Q1,Mid-Market,Partner Referral,Dispatch,2,7,29200.00
+2025Q1,Mid-Market,Partner Referral,Dispatch Plus,2,2,67095.00
+2025Q1,Mid-Market,Partner Referral,Fleet Suite,1,3,32508.00
+2025Q1,Mid-Market,Webinar,Dispatch,0,1,0
+2025Q1,Mid-Market,Webinar,Dispatch Plus,1,1,23095.00
+2025Q1,Mid-Market,Webinar,Fleet Suite,0,1,0
+2025Q1,SMB,Content Syndication,Dispatch,0,4,0
+2025Q1,SMB,Content Syndication,Dispatch Plus,0,1,0
+2025Q1,SMB,Content Syndication,Fleet Suite,0,1,0
+2025Q1,SMB,Events,Dispatch,1,3,7300.00
+2025Q1,SMB,Events,Dispatch Plus,1,5,12606.00
+2025Q1,SMB,Organic Search,Dispatch,5,15,42101.00
+2025Q1,SMB,Organic Search,Dispatch Plus,0,3,0
+2025Q1,SMB,Organic Search,Fleet Suite,1,4,11033.00
+2025Q1,SMB,Outbound,Dispatch,9,26,86417.00
+2025Q1,SMB,Outbound,Dispatch Plus,2,10,13002.00
+2025Q1,SMB,Outbound,Fleet Suite,1,3,11229.00
+2025Q1,SMB,Paid Search,Dispatch,5,13,46208.00
+2025Q1,SMB,Paid Search,Dispatch Plus,0,6,0
+2025Q1,SMB,Paid Search,Fleet Suite,1,1,14679.50
+2025Q1,SMB,Paid Social,Dispatch,5,8,46748.50
+2025Q1,SMB,Paid Social,Dispatch Plus,1,1,7626.00
+2025Q1,SMB,Paid Social,Fleet Suite,0,1,0
+2025Q1,SMB,Partner Referral,Dispatch,2,5,24019.50
+2025Q1,SMB,Partner Referral,Dispatch Plus,4,4,42444.50
+2025Q1,SMB,Webinar,Dispatch,2,11,16793.00
+2025Q1,SMB,Webinar,Dispatch Plus,2,5,17868.00
+2025Q2,Enterprise,Content Syndication,Dispatch Plus,0,1,0
+2025Q2,Enterprise,Content Syndication,Fleet Suite,0,1,0
+2025Q2,Enterprise,Events,Dispatch Plus,0,1,0
+2025Q2,Enterprise,Events,Fleet Suite,1,5,124440.00
+2025Q2,Enterprise,Organic Search,Dispatch,0,1,0
+2025Q2,Enterprise,Organic Search,Dispatch Plus,1,8,54425.00
+2025Q2,Enterprise,Organic Search,Fleet Suite,2,3,143640.00
+2025Q2,Enterprise,Outbound,Dispatch,0,2,0
+2025Q2,Enterprise,Outbound,Dispatch Plus,2,5,179552.00
+2025Q2,Enterprise,Outbound,Fleet Suite,2,6,203246.00
+2025Q2,Enterprise,Paid Search,Dispatch Plus,0,1,0
+2025Q2,Enterprise,Paid Search,Fleet Suite,1,3,141432.00
+2025Q2,Enterprise,Paid Social,Dispatch Plus,0,1,0
+2025Q2,Enterprise,Paid Social,Fleet Suite,1,2,124141.50
+2025Q2,Enterprise,Partner Referral,Dispatch Plus,2,3,180961.00
+2025Q2,Enterprise,Partner Referral,Fleet Suite,1,1,109850.00
+2025Q2,Enterprise,Webinar,Dispatch Plus,0,1,0
+2025Q2,Enterprise,Webinar,Fleet Suite,0,1,0
+2025Q2,Mid-Market,Content Syndication,Dispatch Plus,1,2,17835.00
+2025Q2,Mid-Market,Events,Dispatch,1,5,12727.00
+2025Q2,Mid-Market,Events,Dispatch Plus,1,3,38773.00
+2025Q2,Mid-Market,Events,Fleet Suite,0,1,0
+2025Q2,Mid-Market,Organic Search,Dispatch,3,3,71094.00
+2025Q2,Mid-Market,Organic Search,Dispatch Plus,2,4,75169.00
+2025Q2,Mid-Market,Organic Search,Fleet Suite,1,4,50424.00
+2025Q2,Mid-Market,Outbound,Dispatch,1,7,31066.00
+2025Q2,Mid-Market,Outbound,Dispatch Plus,3,12,91182.00
+2025Q2,Mid-Market,Outbound,Fleet Suite,2,6,78763.00
+2025Q2,Mid-Market,Paid Search,Dispatch Plus,2,4,77205.50
+2025Q2,Mid-Market,Paid Search,Fleet Suite,0,2,0
+2025Q2,Mid-Market,Paid Social,Dispatch,0,2,0
+2025Q2,Mid-Market,Paid Social,Dispatch Plus,2,3,40954.50
+2025Q2,Mid-Market,Paid Social,Fleet Suite,1,1,46508.50
+2025Q2,Mid-Market,Partner Referral,Dispatch,3,5,133916.50
+2025Q2,Mid-Market,Partner Referral,Dispatch Plus,3,6,74505.50
+2025Q2,Mid-Market,Partner Referral,Fleet Suite,2,5,108657.50
+2025Q2,Mid-Market,Webinar,Dispatch,1,2,27489.00
+2025Q2,Mid-Market,Webinar,Dispatch Plus,1,3,31992.00
+2025Q2,SMB,Content Syndication,Dispatch,0,3,0
+2025Q2,SMB,Content Syndication,Dispatch Plus,0,1,0
+2025Q2,SMB,Content Syndication,Fleet Suite,0,3,0
+2025Q2,SMB,Events,Dispatch,1,11,11746.50
+2025Q2,SMB,Events,Dispatch Plus,2,4,17087.00
+2025Q2,SMB,Events,Fleet Suite,0,1,0
+2025Q2,SMB,Organic Search,Dispatch,7,17,55301.50
+2025Q2,SMB,Organic Search,Dispatch Plus,3,8,37126.00
+2025Q2,SMB,Organic Search,Fleet Suite,0,1,0
+2025Q2,SMB,Outbound,Dispatch,6,26,36466.50
+2025Q2,SMB,Outbound,Dispatch Plus,7,20,80714.00
+2025Q2,SMB,Outbound,Fleet Suite,1,5,11044.50
+2025Q2,SMB,Paid Search,Dispatch,2,14,10020.00
+2025Q2,SMB,Paid Search,Dispatch Plus,1,8,12627.00
+2025Q2,SMB,Paid Search,Fleet Suite,0,2,0
+2025Q2,SMB,Paid Social,Dispatch,1,5,6640.00
+2025Q2,SMB,Paid Social,Dispatch Plus,3,12,31067.00
+2025Q2,SMB,Paid Social,Fleet Suite,0,1,0
+2025Q2,SMB,Partner Referral,Dispatch,5,11,40316.50
+2025Q2,SMB,Partner Referral,Dispatch Plus,3,4,24078.00
+2025Q2,SMB,Partner Referral,Fleet Suite,1,2,7426.00
+2025Q2,SMB,Webinar,Dispatch,1,10,9948.50
+2025Q2,SMB,Webinar,Dispatch Plus,1,4,11016.00
+2025Q3,Enterprise,Content Syndication,Dispatch Plus,0,1,0
+2025Q3,Enterprise,Events,Dispatch,0,1,0
+2025Q3,Enterprise,Events,Fleet Suite,0,2,0
+2025Q3,Enterprise,Organic Search,Dispatch Plus,1,4,34680.00
+2025Q3,Enterprise,Organic Search,Fleet Suite,0,4,0
+2025Q3,Enterprise,Outbound,Dispatch,2,2,105418.00
+2025Q3,Enterprise,Outbound,Dispatch Plus,2,7,135500.50
+2025Q3,Enterprise,Outbound,Fleet Suite,2,9,199154.00
+2025Q3,Enterprise,Paid Search,Dispatch Plus,0,1,0
+2025Q3,Enterprise,Paid Search,Fleet Suite,2,5,194227.00
+2025Q3,Enterprise,Paid Social,Dispatch Plus,1,2,68150.00
+2025Q3,Enterprise,Paid Social,Fleet Suite,1,3,208208.00
+2025Q3,Enterprise,Partner Referral,Dispatch Plus,2,2,165191.50
+2025Q3,Enterprise,Partner Referral,Fleet Suite,1,3,147482.50
+2025Q3,Enterprise,Webinar,Dispatch Plus,0,1,0
+2025Q3,Enterprise,Webinar,Fleet Suite,2,2,179705.00
+2025Q3,Mid-Market,Content Syndication,Dispatch,1,3,17104.50
+2025Q3,Mid-Market,Content Syndication,Dispatch Plus,0,2,0
+2025Q3,Mid-Market,Content Syndication,Fleet Suite,0,2,0
+2025Q3,Mid-Market,Events,Dispatch,4,7,67093.50
+2025Q3,Mid-Market,Events,Dispatch Plus,1,2,83076.00
+2025Q3,Mid-Market,Events,Fleet Suite,0,2,0
+2025Q3,Mid-Market,Organic Search,Dispatch,1,7,16289.00
+2025Q3,Mid-Market,Organic Search,Dispatch Plus,2,8,24601.50
+2025Q3,Mid-Market,Organic Search,Fleet Suite,0,2,0
+2025Q3,Mid-Market,Outbound,Dispatch,6,12,118075.50
+2025Q3,Mid-Market,Outbound,Dispatch Plus,8,19,253041.00
+2025Q3,Mid-Market,Outbound,Fleet Suite,3,7,96003.50
+2025Q3,Mid-Market,Paid Search,Dispatch,2,3,46741.50
+2025Q3,Mid-Market,Paid Search,Dispatch Plus,1,7,40495.00
+2025Q3,Mid-Market,Paid Search,Fleet Suite,0,3,0
+2025Q3,Mid-Market,Paid Social,Dispatch,0,1,0
+2025Q3,Mid-Market,Paid Social,Dispatch Plus,0,3,0
+2025Q3,Mid-Market,Partner Referral,Dispatch,0,1,0
+2025Q3,Mid-Market,Partner Referral,Dispatch Plus,1,3,18721.00
+2025Q3,Mid-Market,Partner Referral,Fleet Suite,1,2,22518.00
+2025Q3,Mid-Market,Webinar,Dispatch,0,2,0
+2025Q3,Mid-Market,Webinar,Dispatch Plus,1,5,22873.00
+2025Q3,Mid-Market,Webinar,Fleet Suite,2,2,55587.50
+2025Q3,SMB,Content Syndication,Dispatch,1,4,6840.00
+2025Q3,SMB,Content Syndication,Fleet Suite,0,2,0
+2025Q3,SMB,Events,Dispatch,3,9,17868.50
+2025Q3,SMB,Events,Dispatch Plus,2,4,22265.50
+2025Q3,SMB,Events,Fleet Suite,0,2,0
+2025Q3,SMB,Organic Search,Dispatch,7,17,68209.50
+2025Q3,SMB,Organic Search,Dispatch Plus,4,8,39758.00
+2025Q3,SMB,Organic Search,Fleet Suite,0,4,0
+2025Q3,SMB,Outbound,Dispatch,9,21,59093.00
+2025Q3,SMB,Outbound,Dispatch Plus,4,17,48108.50
+2025Q3,SMB,Outbound,Fleet Suite,1,4,17721.00
+2025Q3,SMB,Paid Search,Dispatch,1,13,4929.00
+2025Q3,SMB,Paid Search,Dispatch Plus,0,7,0
+2025Q3,SMB,Paid Search,Fleet Suite,2,2,29778.50
+2025Q3,SMB,Paid Social,Dispatch,0,8,0
+2025Q3,SMB,Paid Social,Dispatch Plus,0,1,0
+2025Q3,SMB,Paid Social,Fleet Suite,0,1,0
+2025Q3,SMB,Partner Referral,Dispatch,7,17,72224.50
+2025Q3,SMB,Partner Referral,Dispatch Plus,2,4,19055.00
+2025Q3,SMB,Webinar,Dispatch,1,8,10136.00
+2025Q3,SMB,Webinar,Dispatch Plus,0,5,0
+2025Q4,Enterprise,Content Syndication,Dispatch Plus,0,1,0
+2025Q4,Enterprise,Content Syndication,Fleet Suite,1,1,108072.00
+2025Q4,Enterprise,Events,Dispatch,0,1,0
+2025Q4,Enterprise,Events,Dispatch Plus,0,2,0
+2025Q4,Enterprise,Events,Fleet Suite,0,2,0
+2025Q4,Enterprise,Organic Search,Dispatch,1,2,50580.00
+2025Q4,Enterprise,Organic Search,Dispatch Plus,0,4,0
+2025Q4,Enterprise,Organic Search,Fleet Suite,1,5,150126.00
+2025Q4,Enterprise,Outbound,Dispatch Plus,2,7,145410.50
+2025Q4,Enterprise,Outbound,Fleet Suite,3,14,414806.50
+2025Q4,Enterprise,Paid Search,Dispatch Plus,0,4,0
+2025Q4,Enterprise,Paid Search,Fleet Suite,1,7,75088.00
+2025Q4,Enterprise,Paid Social,Dispatch Plus,0,2,0
+2025Q4,Enterprise,Partner Referral,Dispatch,1,2,88224.00
+2025Q4,Enterprise,Webinar,Dispatch Plus,1,2,62331.00
+2025Q4,Enterprise,Webinar,Fleet Suite,0,4,0
+2025Q4,Mid-Market,Content Syndication,Dispatch,0,2,0
+2025Q4,Mid-Market,Content Syndication,Fleet Suite,0,1,0
+2025Q4,Mid-Market,Events,Dispatch,1,2,18690.00
+2025Q4,Mid-Market,Events,Dispatch Plus,1,2,41328.00
+2025Q4,Mid-Market,Events,Fleet Suite,0,2,0
+2025Q4,Mid-Market,Organic Search,Dispatch,1,1,35399.00
+2025Q4,Mid-Market,Organic Search,Dispatch Plus,2,7,86971.50
+2025Q4,Mid-Market,Organic Search,Fleet Suite,1,4,29133.00
+2025Q4,Mid-Market,Outbound,Dispatch,1,8,33352.00
+2025Q4,Mid-Market,Outbound,Dispatch Plus,5,18,124408.50
+2025Q4,Mid-Market,Outbound,Fleet Suite,4,8,175987.50
+2025Q4,Mid-Market,Paid Search,Dispatch,1,5,35211.00
+2025Q4,Mid-Market,Paid Search,Dispatch Plus,3,7,61247.50
+2025Q4,Mid-Market,Paid Search,Fleet Suite,1,2,51727.50
+2025Q4,Mid-Market,Paid Social,Dispatch,1,5,11028.50
+2025Q4,Mid-Market,Paid Social,Dispatch Plus,0,2,0
+2025Q4,Mid-Market,Partner Referral,Dispatch Plus,2,4,68876.50
+2025Q4,Mid-Market,Partner Referral,Fleet Suite,1,1,32947.50
+2025Q4,Mid-Market,Webinar,Dispatch,2,5,49469.00
+2025Q4,Mid-Market,Webinar,Dispatch Plus,0,1,0
+2025Q4,Mid-Market,Webinar,Fleet Suite,0,2,0
+2025Q4,SMB,Content Syndication,Dispatch,1,5,8160.00
+2025Q4,SMB,Content Syndication,Dispatch Plus,0,2,0
+2025Q4,SMB,Events,Dispatch,5,11,34762.50
+2025Q4,SMB,Events,Dispatch Plus,1,6,13630.00
+2025Q4,SMB,Events,Fleet Suite,1,3,10547.00
+2025Q4,SMB,Organic Search,Dispatch,7,20,55597.50
+2025Q4,SMB,Organic Search,Dispatch Plus,5,13,52606.50
+2025Q4,SMB,Organic Search,Fleet Suite,2,5,20667.00
+2025Q4,SMB,Outbound,Dispatch,6,18,37731.50
+2025Q4,SMB,Outbound,Dispatch Plus,8,22,61719.50
+2025Q4,SMB,Outbound,Fleet Suite,1,2,5940.00
+2025Q4,SMB,Paid Search,Dispatch,3,7,32714.00
+2025Q4,SMB,Paid Search,Dispatch Plus,2,8,16883.00
+2025Q4,SMB,Paid Search,Fleet Suite,0,2,0
+2025Q4,SMB,Paid Social,Dispatch,2,12,14262.00
+2025Q4,SMB,Paid Social,Dispatch Plus,0,2,0
+2025Q4,SMB,Paid Social,Fleet Suite,1,1,10773.00
+2025Q4,SMB,Partner Referral,Dispatch,4,15,42915.00
+2025Q4,SMB,Partner Referral,Dispatch Plus,6,7,56240.00
+2025Q4,SMB,Webinar,Dispatch,7,12,60376.50
+2025Q4,SMB,Webinar,Dispatch Plus,2,6,36218.00
+2025Q4,SMB,Webinar,Fleet Suite,0,2,0
+2026Q1,Enterprise,Content Syndication,Fleet Suite,0,2,0
+2026Q1,Enterprise,Events,Fleet Suite,1,1,73341.00
+2026Q1,Enterprise,Organic Search,Dispatch,0,1,0
+2026Q1,Enterprise,Organic Search,Dispatch Plus,0,3,0
+2026Q1,Enterprise,Outbound,Dispatch,1,3,37538.00
+2026Q1,Enterprise,Outbound,Dispatch Plus,4,13,329221.50
+2026Q1,Enterprise,Outbound,Fleet Suite,5,14,557405.50
+2026Q1,Enterprise,Paid Search,Dispatch,1,3,97400.00
+2026Q1,Enterprise,Paid Search,Dispatch Plus,0,1,0
+2026Q1,Enterprise,Paid Search,Fleet Suite,2,5,166782.50
+2026Q1,Enterprise,Paid Social,Dispatch Plus,0,1,0
+2026Q1,Enterprise,Paid Social,Fleet Suite,0,4,0
+2026Q1,Enterprise,Partner Referral,Dispatch Plus,1,2,145790.50
+2026Q1,Enterprise,Partner Referral,Fleet Suite,0,1,0
+2026Q1,Mid-Market,Content Syndication,Dispatch,0,3,0
+2026Q1,Mid-Market,Content Syndication,Dispatch Plus,1,2,14490.00
+2026Q1,Mid-Market,Content Syndication,Fleet Suite,1,5,23562.00
+2026Q1,Mid-Market,Events,Dispatch,3,5,45716.50
+2026Q1,Mid-Market,Events,Dispatch Plus,0,2,0
+2026Q1,Mid-Market,Events,Fleet Suite,0,3,0
+2026Q1,Mid-Market,Organic Search,Dispatch,3,4,57063.00
+2026Q1,Mid-Market,Organic Search,Dispatch Plus,1,6,31392.00
+2026Q1,Mid-Market,Organic Search,Fleet Suite,2,8,124975.50
+2026Q1,Mid-Market,Outbound,Dispatch,1,11,20034.00
+2026Q1,Mid-Market,Outbound,Dispatch Plus,5,16,158943.50
+2026Q1,Mid-Market,Outbound,Fleet Suite,0,7,0
+2026Q1,Mid-Market,Paid Search,Dispatch,1,3,13846.00
+2026Q1,Mid-Market,Paid Search,Dispatch Plus,0,4,0
+2026Q1,Mid-Market,Paid Search,Fleet Suite,1,4,23562.00
+2026Q1,Mid-Market,Paid Social,Dispatch,0,1,0
+2026Q1,Mid-Market,Paid Social,Dispatch Plus,0,1,0
+2026Q1,Mid-Market,Paid Social,Fleet Suite,0,1,0
+2026Q1,Mid-Market,Partner Referral,Dispatch,4,8,81571.50
+2026Q1,Mid-Market,Partner Referral,Dispatch Plus,1,4,16284.00
+2026Q1,Mid-Market,Partner Referral,Fleet Suite,1,2,41070.00
+2026Q1,Mid-Market,Webinar,Dispatch,0,1,0
+2026Q1,Mid-Market,Webinar,Dispatch Plus,0,2,0
+2026Q1,SMB,Content Syndication,Dispatch,2,4,14335.50
+2026Q1,SMB,Content Syndication,Dispatch Plus,1,3,10982.50
+2026Q1,SMB,Content Syndication,Fleet Suite,1,2,10248.50
+2026Q1,SMB,Events,Dispatch,4,10,44114.00
+2026Q1,SMB,Events,Dispatch Plus,2,4,21133.50
+2026Q1,SMB,Organic Search,Dispatch,3,13,25826.50
+2026Q1,SMB,Organic Search,Dispatch Plus,1,5,11245.50
+2026Q1,SMB,Organic Search,Fleet Suite,0,1,0
+2026Q1,SMB,Outbound,Dispatch,12,42,103701.50
+2026Q1,SMB,Outbound,Dispatch Plus,1,15,16100.00
+2026Q1,SMB,Outbound,Fleet Suite,2,6,38781.00
+2026Q1,SMB,Paid Search,Dispatch,4,11,23286.00
+2026Q1,SMB,Paid Search,Dispatch Plus,0,2,0
+2026Q1,SMB,Paid Search,Fleet Suite,1,2,13452.00
+2026Q1,SMB,Paid Social,Dispatch,1,7,9645.50
+2026Q1,SMB,Paid Social,Dispatch Plus,2,2,18776.00
+2026Q1,SMB,Paid Social,Fleet Suite,0,1,0
+2026Q1,SMB,Partner Referral,Dispatch,5,9,43671.00
+2026Q1,SMB,Partner Referral,Dispatch Plus,1,4,20289.50
+2026Q1,SMB,Partner Referral,Fleet Suite,1,1,25245.00
+2026Q1,SMB,Webinar,Dispatch,4,8,25575.00
+2026Q1,SMB,Webinar,Dispatch Plus,3,4,19191.50
+2026Q1,SMB,Webinar,Fleet Suite,2,4,24068.50
+2026Q2,Enterprise,Content Syndication,Dispatch Plus,1,1,62158.50
+2026Q2,Enterprise,Events,Dispatch,2,2,167507.00
+2026Q2,Enterprise,Events,Dispatch Plus,1,2,209385.00
+2026Q2,Enterprise,Organic Search,Dispatch Plus,1,5,50056.50
+2026Q2,Enterprise,Organic Search,Fleet Suite,1,3,150449.50
+2026Q2,Enterprise,Outbound,Dispatch,1,3,77045.00
+2026Q2,Enterprise,Outbound,Dispatch Plus,2,8,182663.50
+2026Q2,Enterprise,Outbound,Fleet Suite,2,9,224553.00
+2026Q2,Enterprise,Paid Search,Dispatch Plus,0,1,0
+2026Q2,Enterprise,Paid Search,Fleet Suite,1,4,58182.50
+2026Q2,Enterprise,Paid Social,Fleet Suite,0,3,0
+2026Q2,Enterprise,Partner Referral,Dispatch,0,1,0
+2026Q2,Enterprise,Partner Referral,Dispatch Plus,1,4,110080.00
+2026Q2,Enterprise,Partner Referral,Fleet Suite,0,1,0
+2026Q2,Enterprise,Webinar,Fleet Suite,0,1,0
+2026Q2,Mid-Market,Content Syndication,Dispatch,0,1,0
+2026Q2,Mid-Market,Content Syndication,Dispatch Plus,0,1,0
+2026Q2,Mid-Market,Content Syndication,Fleet Suite,1,2,63680.00
+2026Q2,Mid-Market,Events,Dispatch,0,1,0
+2026Q2,Mid-Market,Events,Dispatch Plus,1,5,27565.00
+2026Q2,Mid-Market,Events,Fleet Suite,1,4,31262.00
+2026Q2,Mid-Market,Organic Search,Dispatch,1,4,43392.00
+2026Q2,Mid-Market,Organic Search,Dispatch Plus,1,3,52570.00
+2026Q2,Mid-Market,Organic Search,Fleet Suite,1,8,37310.00
+2026Q2,Mid-Market,Outbound,Dispatch,3,14,59493.00
+2026Q2,Mid-Market,Outbound,Dispatch Plus,3,17,156815.00
+2026Q2,Mid-Market,Outbound,Fleet Suite,4,11,115155.50
+2026Q2,Mid-Market,Paid Search,Dispatch,1,2,10498.00
+2026Q2,Mid-Market,Paid Search,Dispatch Plus,1,6,34028.00
+2026Q2,Mid-Market,Paid Search,Fleet Suite,1,2,18720.00
+2026Q2,Mid-Market,Paid Social,Dispatch,3,4,58087.50
+2026Q2,Mid-Market,Paid Social,Dispatch Plus,1,2,18090.00
+2026Q2,Mid-Market,Partner Referral,Dispatch,3,7,93476.50
+2026Q2,Mid-Market,Partner Referral,Dispatch Plus,3,6,101681.50
+2026Q2,Mid-Market,Partner Referral,Fleet Suite,2,7,98858.50
+2026Q2,Mid-Market,Webinar,Dispatch,1,4,52474.50
+2026Q2,Mid-Market,Webinar,Dispatch Plus,1,4,14186.00
+2026Q2,Mid-Market,Webinar,Fleet Suite,0,1,0
+2026Q2,SMB,Content Syndication,Dispatch,1,3,4692.00
+2026Q2,SMB,Content Syndication,Dispatch Plus,0,1,0
+2026Q2,SMB,Events,Dispatch,2,12,18795.00
+2026Q2,SMB,Events,Dispatch Plus,2,9,13727.00
+2026Q2,SMB,Events,Fleet Suite,0,1,0
+2026Q2,SMB,Organic Search,Dispatch,1,8,8059.50
+2026Q2,SMB,Organic Search,Dispatch Plus,4,7,37614.50
+2026Q2,SMB,Organic Search,Fleet Suite,0,2,0
+2026Q2,SMB,Outbound,Dispatch,8,31,66030.00
+2026Q2,SMB,Outbound,Dispatch Plus,3,17,27328.50
+2026Q2,SMB,Outbound,Fleet Suite,3,6,41823.50
+2026Q2,SMB,Paid Search,Dispatch,3,11,9667.00
+2026Q2,SMB,Paid Search,Dispatch Plus,2,4,43993.50
+2026Q2,SMB,Paid Social,Dispatch,1,6,2798.50
+2026Q2,SMB,Paid Social,Dispatch Plus,2,3,18852.50
+2026Q2,SMB,Paid Social,Fleet Suite,0,1,0
+2026Q2,SMB,Partner Referral,Dispatch,3,11,13481.50
+2026Q2,SMB,Partner Referral,Dispatch Plus,0,2,0
+2026Q2,SMB,Webinar,Dispatch,4,6,37257.00
+2026Q2,SMB,Webinar,Dispatch Plus,0,7,0
+2026Q2,SMB,Webinar,Fleet Suite,0,2,0
+2026Q3,Enterprise,Content Syndication,Dispatch,0,1,0
+2026Q3,Enterprise,Content Syndication,Fleet Suite,0,4,0
+2026Q3,Enterprise,Events,Dispatch,1,1,41532.50
+2026Q3,Enterprise,Events,Dispatch Plus,0,3,0
+2026Q3,Enterprise,Events,Fleet Suite,1,2,117103.50
+2026Q3,Enterprise,Organic Search,Dispatch Plus,2,4,112092.50
+2026Q3,Enterprise,Organic Search,Fleet Suite,1,3,78416.00
+2026Q3,Enterprise,Outbound,Dispatch,0,2,0
+2026Q3,Enterprise,Outbound,Dispatch Plus,2,7,169535.00
+2026Q3,Enterprise,Outbound,Fleet Suite,2,10,210553.00
+2026Q3,Enterprise,Paid Search,Dispatch,1,1,66734.50
+2026Q3,Enterprise,Paid Search,Dispatch Plus,0,1,0
+2026Q3,Enterprise,Paid Social,Dispatch,0,2,0
+2026Q3,Enterprise,Partner Referral,Dispatch,0,2,0
+2026Q3,Enterprise,Partner Referral,Dispatch Plus,2,3,195830.00
+2026Q3,Enterprise,Partner Referral,Fleet Suite,1,1,78384.00
+2026Q3,Enterprise,Webinar,Fleet Suite,0,1,0
+2026Q3,Mid-Market,Content Syndication,Dispatch,0,1,0
+2026Q3,Mid-Market,Content Syndication,Dispatch Plus,0,2,0
+2026Q3,Mid-Market,Content Syndication,Fleet Suite,1,2,38570.00
+2026Q3,Mid-Market,Events,Dispatch,2,4,47683.00
+2026Q3,Mid-Market,Events,Dispatch Plus,0,9,0
+2026Q3,Mid-Market,Events,Fleet Suite,0,2,0
+2026Q3,Mid-Market,Organic Search,Dispatch,1,9,11987.50
+2026Q3,Mid-Market,Organic Search,Dispatch Plus,2,7,40995.50
+2026Q3,Mid-Market,Organic Search,Fleet Suite,3,6,117154.00
+2026Q3,Mid-Market,Outbound,Dispatch,8,18,219725.50
+2026Q3,Mid-Market,Outbound,Dispatch Plus,2,18,46869.00
+2026Q3,Mid-Market,Outbound,Fleet Suite,1,9,29929.00
+2026Q3,Mid-Market,Paid Search,Dispatch,2,3,42213.00
+2026Q3,Mid-Market,Paid Search,Dispatch Plus,3,4,113595.00
+2026Q3,Mid-Market,Paid Search,Fleet Suite,3,5,151843.50
+2026Q3,Mid-Market,Paid Social,Dispatch,0,1,0
+2026Q3,Mid-Market,Paid Social,Dispatch Plus,0,3,0
+2026Q3,Mid-Market,Paid Social,Fleet Suite,1,6,20020.00
+2026Q3,Mid-Market,Partner Referral,Dispatch,2,2,39217.00
+2026Q3,Mid-Market,Partner Referral,Dispatch Plus,2,4,68604.50
+2026Q3,Mid-Market,Partner Referral,Fleet Suite,0,4,0
+2026Q3,Mid-Market,Webinar,Dispatch,0,3,0
+2026Q3,Mid-Market,Webinar,Dispatch Plus,1,4,28896.00
+2026Q3,Mid-Market,Webinar,Fleet Suite,1,1,23496.00
+2026Q3,SMB,Content Syndication,Dispatch,1,4,12969.00
+2026Q3,SMB,Content Syndication,Dispatch Plus,0,3,0
+2026Q3,SMB,Content Syndication,Fleet Suite,0,1,0
+2026Q3,SMB,Events,Dispatch,1,14,7857.00
+2026Q3,SMB,Events,Dispatch Plus,2,11,32419.00
+2026Q3,SMB,Events,Fleet Suite,0,2,0
+2026Q3,SMB,Organic Search,Dispatch,6,15,42790.00
+2026Q3,SMB,Organic Search,Dispatch Plus,1,4,8143.50
+2026Q3,SMB,Organic Search,Fleet Suite,0,1,0
+2026Q3,SMB,Outbound,Dispatch,5,29,37498.00
+2026Q3,SMB,Outbound,Dispatch Plus,5,16,56894.50
+2026Q3,SMB,Outbound,Fleet Suite,1,3,10197.00
+2026Q3,SMB,Paid Search,Dispatch,5,9,31620.50
+2026Q3,SMB,Paid Search,Dispatch Plus,6,10,72973.50
+2026Q3,SMB,Paid Social,Dispatch,1,6,5544.00
+2026Q3,SMB,Paid Social,Dispatch Plus,1,3,13524.00
+2026Q3,SMB,Partner Referral,Dispatch,8,11,49089.00
+2026Q3,SMB,Partner Referral,Dispatch Plus,0,4,0
+2026Q3,SMB,Webinar,Dispatch,5,15,37413.00
+2026Q3,SMB,Webinar,Dispatch Plus,1,5,9086.00
+2026Q3,SMB,Webinar,Fleet Suite,1,3,16380.00
+2026Q4,Enterprise,Events,Fleet Suite,0,2,0
+2026Q4,Enterprise,Organic Search,Dispatch,0,1,0
+2026Q4,Enterprise,Organic Search,Fleet Suite,0,2,0
+2026Q4,Enterprise,Outbound,Dispatch,0,2,0
+2026Q4,Enterprise,Outbound,Dispatch Plus,0,1,0
+2026Q4,Enterprise,Outbound,Fleet Suite,1,1,44659.00
+2026Q4,Enterprise,Paid Search,Dispatch Plus,0,2,0
+2026Q4,Enterprise,Paid Search,Fleet Suite,0,1,0
+2026Q4,Enterprise,Paid Social,Dispatch,0,1,0
+2026Q4,Enterprise,Partner Referral,Dispatch Plus,0,1,0
+2026Q4,Enterprise,Webinar,Dispatch Plus,0,1,0
+2026Q4,Enterprise,Webinar,Fleet Suite,0,1,0
+2026Q4,Mid-Market,Events,Dispatch,0,1,0
+2026Q4,Mid-Market,Events,Dispatch Plus,0,3,0
+2026Q4,Mid-Market,Events,Fleet Suite,1,1,36334.00
+2026Q4,Mid-Market,Organic Search,Dispatch,1,1,25088.00
+2026Q4,Mid-Market,Organic Search,Dispatch Plus,0,2,0
+2026Q4,Mid-Market,Outbound,Dispatch,0,1,0
+2026Q4,Mid-Market,Outbound,Dispatch Plus,2,7,74724.00
+2026Q4,Mid-Market,Outbound,Fleet Suite,1,2,37462.50
+2026Q4,Mid-Market,Paid Search,Dispatch,0,1,0
+2026Q4,Mid-Market,Paid Search,Dispatch Plus,2,2,109094.00
+2026Q4,Mid-Market,Paid Social,Dispatch,0,1,0
+2026Q4,Mid-Market,Paid Social,Dispatch Plus,2,2,51411.00
+2026Q4,Mid-Market,Paid Social,Fleet Suite,0,2,0
+2026Q4,Mid-Market,Partner Referral,Dispatch,0,1,0
+2026Q4,Mid-Market,Partner Referral,Dispatch Plus,2,2,51006.00
+2026Q4,Mid-Market,Partner Referral,Fleet Suite,0,1,0
+2026Q4,Mid-Market,Webinar,Dispatch,0,1,0
+2026Q4,Mid-Market,Webinar,Dispatch Plus,1,2,40940.00
+2026Q4,SMB,Content Syndication,Dispatch,1,2,3805.50
+2026Q4,SMB,Events,Dispatch,3,8,27833.50
+2026Q4,SMB,Events,Dispatch Plus,0,1,0
+2026Q4,SMB,Events,Fleet Suite,0,1,0
+2026Q4,SMB,Organic Search,Dispatch,1,5,5520.00
+2026Q4,SMB,Organic Search,Dispatch Plus,3,6,43732.50
+2026Q4,SMB,Outbound,Dispatch,3,11,22337.00
+2026Q4,SMB,Outbound,Dispatch Plus,1,5,6534.00
+2026Q4,SMB,Outbound,Fleet Suite,1,1,22041.00
+2026Q4,SMB,Paid Search,Dispatch,1,4,6880.00
+2026Q4,SMB,Paid Search,Dispatch Plus,0,1,0
+2026Q4,SMB,Paid Search,Fleet Suite,0,1,0
+2026Q4,SMB,Paid Social,Dispatch,0,2,0
+2026Q4,SMB,Partner Referral,Dispatch,3,6,22755.00
+2026Q4,SMB,Partner Referral,Dispatch Plus,1,4,7885.00
+2026Q4,SMB,Webinar,Dispatch,1,3,6599.50
+2026Q4,SMB,Webinar,Dispatch Plus,3,3,26500.00

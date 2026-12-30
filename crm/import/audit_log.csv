@@ -1,0 +1,185 @@
+source_row,deal_id,field,issue,hygiene_rule,before,after,fixed_from,note
+2,D02774,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 279. Also on this row: company name variant"
+3,D02527,stage,stage not in the pipeline,stage,PROPOSAL ,Solution Fit,source system,
+9,D01999,create_date,date in US format,,04/13/2026,2026-04-13,file,
+10,D02787,close_date,close date in the past,close date,2026-06-13,2026-11-30,source system,
+15,D02648,amount,amount is zero,amount,0,8557.00,source system,
+15,D02648,create_date,date in US format,,09/17/2026,2026-09-17,file,
+17,D02805,owner,owner missing,owner,,Chloe Okafor,source system,
+18,D02769,owner,owner missing,owner,,Chloe Okafor,source system,
+22,D02800,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 300. Also on this row: company name variant"
+25,D02781,create_date,date in US format,,10/20/2026,2026-10-20,file,
+31,D02589,amount,amount is zero,amount,0,17500.00,source system,
+31,D02589,lead_source,lead source unknown,,unknown,Events,source system,
+34,D02617,owner,owner missing,owner,,Quinn Novak,source system,
+36,D02807,create_date,date in US format,,10/28/2026,2026-10-28,file,
+36,D02807,close_date,close date in the past,close date,2026-09-29,2026-12-07,source system,
+37,D02041,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 172. Also on this row: company name variant"
+38,D02689,amount,amount missing,amount,,128900.00,source system,
+39,D02797,lead_source,lead source spelled differently,,Organic_Search,Organic Search,file,
+40,D02366,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 181. Also on this row: company name variant; email in capitals"
+41,D02404,stage,stage not in the pipeline,stage,PROPOSAL ,Proposal,source system,
+42,D02793,amount,amount is zero,amount,0,55100.00,source system,
+44,D02432,close_date,close date in the past,close date,2026-09-15,2026-12-08,source system,
+46,D02704,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 141. Also on this row: company name variant"
+48,D02638,create_date,date in US format,,09/15/2026,2026-09-15,file,
+51,D02552,owner,owner missing,owner,,Imani Whitlock,source system,
+51,D02552,amount,amount stored as text,,"$8,970",8970.00,file,
+51,D02552,create_date,date in US format,,08/28/2026,2026-08-28,file,
+55,D02565,create_date,date in US format,,09/01/2026,2026-09-01,file,
+56,D02412,contact_email,email invalid,,umar.greer at driftwatersystems.example,umar.greer@driftwatersystems.example,file,
+56,D02412,close_date,close date in the past,close date,2026-08-03,2027-01-18,source system,
+58,D02623,create_date,date in US format,,09/11/2026,2026-09-11,file,
+59,D02798,amount,amount stored as text,,"$4,000",4000.00,file,
+62,D02579,amount,amount missing,amount,,28199.00,source system,
+65,D02277,close_date,close date in the past,close date,2026-10-26,2026-10-26,not fixed,the source system also has a past date; the seller must set it
+70,D02509,contact_email,email invalid,,farid.kaplan at prairielandscapingsolutions.example,farid.kaplan@prairielandscapingsolutions.example,file,
+71,D02376,stage,stage not in the pipeline,stage,Qualified,Proposal,file,"copied from its duplicate, row 291"
+71,D02376,amount,amount stored as text,,"$84,545",84545.00,file,
+73,D02187,contact_email,email invalid,,grace.ivers,grace.ivers@driftfiregroup.example,source system,
+74,D02809,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 209. Also on this row: company name variant"
+75,D02801,stage,stage missing,stage,,Discovery,source system,
+75,D02801,lead_source,lead source spelled differently,,events,Events,file,
+76,D02745,lead_source,lead source unknown,,unknown,Paid Search,source system,
+80,D02725,contact_email,email invalid,,umar.sato at unionsecuritypartners.example,umar.sato@unionsecuritypartners.example,file,
+80,D02725,close_date,close date in the past,close date,2026-06-21,2026-11-16,file,"copied from its duplicate, row 280"
+80,D02725,lead_source,lead source unknown,,unknown,Organic Search,source system,
+81,D02261,amount,amount stored as text,,"$82,100",82100.00,file,
+82,D02612,close_date,close date in the past,close date,2026-09-15,2026-12-31,source system,
+83,D02610,amount,amount is zero,amount,0,83500.00,source system,
+86,D02676,owner,owner missing,owner,,Oscar Varga,source system,
+87,D01815,owner,owner missing,owner,,Wes Fontaine,source system,
+87,D01815,amount,amount missing,amount,,47942.50,source system,
+87,D01815,close_date,close date in the past,close date,2026-06-25,2026-11-30,source system,
+88,D02804,stage,stage not in the pipeline,stage,contract sent,Discovery,source system,
+89,D02300,close_date,close date in the past,close date,2026-10-26,2026-10-26,not fixed,the source system also has a past date; the seller must set it
+93,D02763,close_date,close date in the past,close date,2026-08-26,2026-11-09,source system,
+97,D02417,stage,stage not in the pipeline,stage,contract sent,Negotiation,source system,
+98,D02597,amount,amount stored as text,,"$40,900",40900.00,file,
+99,D02565,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 55. Also on this row: company name variant"
+100,D02780,create_date,date in US format,,10/20/2026,2026-10-20,file,
+103,D02764,owner,owner missing,owner,,Umar Greer,source system,
+108,D02682,owner,owner missing,owner,,Rosa Zamora,source system,
+110,D02724,create_date,date in US format,,10/07/2026,2026-10-07,file,
+111,D02144,amount,amount stored as text,,"$210,100",210100.00,file,
+114,D02656,create_date,date in US format,,09/21/2026,2026-09-21,file,
+114,D02656,lead_source,lead source spelled differently,,organic search,Organic Search,file,
+115,D02715,owner,owner missing,owner,,Samir Nakamura,source system,
+118,D01511,contact_email,email missing,,,jonas.lindqvist@quarryhvacsystems.example,source system,
+119,D02493,stage,stage not in the pipeline,stage,Demo,Negotiation,source system,
+123,D02741,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 12. Also on this row: company name variant"
+126,D02756,amount,amount is zero,amount,0,9400.00,source system,
+130,D02632,contact_email,email invalid,,ximena.juarez at ridgefacilitiesworks.example,ximena.juarez@ridgefacilitiesworks.example,file,
+130,D02632,close_date,close date in the past,close date,2026-10-27,2026-10-27,not fixed,the source system also has a past date; the seller must set it
+132,D02021,create_date,date in US format,,04/17/2026,2026-04-17,file,
+135,D02635,close_date,close date in the past,close date,2026-10-26,2026-10-26,not fixed,the source system also has a past date; the seller must set it
+139,D02762,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 150. Also on this row: company name variant"
+140,D02260,owner,owner missing,owner,,Jonas Abara,source system,
+140,D02260,amount,amount stored as text,,"$15,778",15778.00,file,
+141,D02704,owner,owner missing,owner,,Wes Fontaine,file,"copied from its duplicate, row 46"
+143,D02700,stage,stage not in the pipeline,stage,contract sent,Solution Fit,source system,
+144,D02643,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 278. Also on this row: company name variant; email in capitals"
+146,D02602,lead_source,lead source spelled differently,,outbound,Outbound,file,
+148,D02628,close_date,close date in the past,close date,2026-10-23,2026-10-23,not fixed,the source system also has a past date; the seller must set it
+149,D02719,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 30. Also on this row: company name variant; email in capitals"
+153,D02685,owner,owner missing,owner,,Bruno Sato,source system,
+153,D02685,stage,stage not in the pipeline,stage,contract sent,Discovery,source system,
+153,D02685,close_date,close date in the past,close date,2026-09-22,2026-12-18,source system,
+156,D02754,owner,owner missing,owner,,Felix Kowal,source system,
+156,D02754,stage,stage not in the pipeline,stage,Negociation,Discovery,source system,
+156,D02754,amount,amount stored as text,,"$127,000",127000.00,file,
+157,D02624,create_date,date in US format,,09/11/2026,2026-09-11,file,
+157,D02624,close_date,close date in the past,close date,2026-10-08,2026-11-03,source system,
+158,D02693,stage,stage not in the pipeline,stage,PROPOSAL ,Proposal,source system,
+159,D02123,amount,amount stored as text,,"$83,785",83785.00,file,
+159,D02123,create_date,date in US format,,05/13/2026,2026-05-13,file,
+161,D02753,owner,owner missing,owner,,Umar Greer,source system,
+161,D02753,close_date,close date in the past,close date,2026-06-27,2026-11-11,source system,
+165,D02289,owner,owner missing,owner,,Samir Nakamura,source system,
+166,D02623,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 58. Also on this row: company name variant"
+168,D02526,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 11. Also on this row: company name variant"
+171,D02405,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 169. Also on this row: company name variant"
+172,D02041,close_date,close date in the past,close date,2026-06-06,2026-11-03,file,"copied from its duplicate, row 37"
+177,D02794,create_date,date in US format,,10/23/2026,2026-10-23,file,
+180,D02587,stage,stage not in the pipeline,stage,Demo,Solution Fit,source system,
+181,D02366,owner,owner missing,owner,,Oscar Varga,file,"copied from its duplicate, row 40"
+181,D02366,close_date,close date in the past,close date,2026-07-21,2026-11-09,file,"copied from its duplicate, row 40"
+183,D02408,close_date,close date in the past,close date,2026-10-26,2026-10-26,not fixed,the source system also has a past date; the seller must set it
+184,D02411,amount,amount stored as text,,"$15,124",15124.00,file,
+185,D02604,create_date,date in US format,,09/07/2026,2026-09-07,file,
+187,D02324,owner,owner missing,owner,,Samir Nakamura,source system,
+188,D02746,owner,owner missing,owner,,Kira Kaplan,source system,
+188,D02746,create_date,date in US format,,10/12/2026,2026-10-12,file,
+188,D02746,close_date,close date in the past,close date,2026-07-29,2027-01-22,source system,
+189,D02321,owner,owner missing,owner,,Felix Kowal,source system,
+190,D02768,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 162. Also on this row: company name variant; email in capitals"
+191,D02574,contact_email,email invalid,,joel.jansen,joel.jansen@falconelevatornetwork.example,source system,
+191,D02574,owner,owner missing,owner,,Bruno Sato,source system,
+194,D02688,owner,owner missing,owner,,Rosa Zamora,source system,
+195,D02356,create_date,date in US format,,07/13/2026,2026-07-13,file,
+200,D02629,close_date,close date in the past,close date,2026-08-06,2026-12-31,source system,
+201,D02474,owner,owner missing,owner,,Oscar Varga,source system,
+201,D02474,stage,stage not in the pipeline,stage,Demo,Negotiation,source system,
+201,D02474,amount,amount stored as text,,"$21,483",21483.00,file,
+201,D02474,close_date,close date in the past,close date,2026-07-26,2026-11-23,source system,
+205,D02653,close_date,close date in the past,close date,2026-09-25,2026-11-04,source system,
+207,D02734,owner,owner missing,owner,,Imani Whitlock,source system,
+208,D02618,amount,amount is zero,amount,0,38037.00,source system,
+212,D02695,stage,stage not in the pipeline,stage,PROPOSAL ,Proposal,source system,
+212,D02695,amount,amount is zero,amount,0,20974.50,source system,
+213,D02747,amount,amount missing,amount,,35600.00,source system,
+215,D02532,owner,owner missing,owner,,Felix Kowal,source system,
+216,D02674,stage,stage not in the pipeline,stage,PROPOSAL ,Solution Fit,source system,
+221,D02630,lead_source,lead source spelled differently,,organic search,Organic Search,file,
+224,D02664,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 263. Also on this row: company name variant; email in capitals"
+225,D02736,amount,amount stored as text,,"$38,000",38000.00,file,
+226,D02723,contact_email,email invalid,,ben.abara,ben.abara@alderlandscapingsystems.example,source system,
+227,D02708,create_date,date in US format,,10/05/2026,2026-10-05,file,
+228,D02536,amount,amount stored as text,,"$41,900",41900.00,file,
+232,D02550,close_date,close date in the past,close date,2026-09-30,2027-02-05,source system,
+233,D02771,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 220. Also on this row: company name variant; email in capitals"
+234,D02679,amount,amount stored as text,,"$107,600",107600.00,file,
+235,D02651,amount,amount stored as text,,"$27,300",27300.00,file,
+236,D02702,contact_email,email invalid,,elena.petrov,elena.petrov@birchhvacco.example,source system,
+236,D02702,create_date,date in US format,,10/01/2026,2026-10-01,file,
+237,D02668,stage,stage not in the pipeline,stage,contract sent,Solution Fit,source system,
+238,D02515,close_date,close date in the past,close date,2026-08-22,2026-12-21,source system,
+243,D02462,create_date,date in US format,,08/07/2026,2026-08-07,file,
+244,D02275,close_date,close date in the past,close date,2026-10-27,2026-10-27,not fixed,the source system also has a past date; the seller must set it
+245,D02559,amount,amount stored as text,,"$3,500",3500.00,file,
+249,D02791,lead_source,lead source spelled differently,,outbound,Outbound,file,
+250,D02657,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 269. Also on this row: company name variant"
+252,D02340,create_date,date in US format,,07/06/2026,2026-07-06,file,
+253,D02429,amount,amount missing,amount,,10934.00,source system,
+255,D02564,close_date,close date in the past,close date,2026-10-27,2026-10-27,not fixed,the source system also has a past date; the seller must set it
+256,D02751,owner,owner missing,owner,,Oscar Varga,source system,
+258,D02713,amount,amount missing,amount,,8400.00,source system,
+259,D02773,create_date,date in US format,,10/19/2026,2026-10-19,file,
+261,D02729,owner,owner missing,owner,,Kira Kaplan,source system,
+268,D02752,owner,owner missing,owner,,Jonas Abara,source system,
+272,D02711,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 127. Also on this row: company name variant"
+273,D02193,lead_source,lead source spelled differently,,Paid_Search,Paid Search,file,
+276,D02562,owner,owner missing,owner,,Felix Kowal,source system,
+277,D02334,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 96. Also on this row: company name variant; email in capitals"
+278,D02643,lead_source,lead source spelled differently,,Organic_Search,Organic Search,file,
+279,D02774,amount,amount stored as text,,"$8,200",8200.00,file,
+280,D02725,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 80. Also on this row: company name variant; email in capitals"
+281,D02422,owner,owner missing,owner,,Samir Nakamura,source system,
+281,D02422,amount,amount stored as text,,"$131,500",131500.00,file,
+281,D02422,close_date,close date in the past,close date,2026-06-27,2026-12-04,source system,
+283,D02796,amount,amount stored as text,,"$49,800",49800.00,file,
+284,D02772,amount,amount is zero,amount,0,3800.00,source system,
+285,D02770,close_date,close date in the past,close date,2026-06-13,2026-12-29,source system,
+286,D02755,amount,amount missing,amount,,163700.00,source system,
+287,D02731,lead_source,lead source spelled differently,,organic search,Organic Search,file,
+288,D02616,owner,owner missing,owner,,Samir Nakamura,source system,
+288,D02616,stage,stage not in the pipeline,stage,PROPOSAL ,Solution Fit,source system,
+289,D02733,close_date,close date in the past,close date,2026-08-12,2026-12-17,source system,
+291,D02376,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 71. Also on this row: company name variant; email in capitals"
+292,D02524,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 77. Also on this row: company name variant"
+293,D02631,amount,amount stored as text,,"$3,360",3360.00,file,
+293,D02631,close_date,close date in the past,close date,2026-10-27,2026-10-27,not fixed,the source system also has a past date; the seller must set it
+297,D02563,amount,amount stored as text,,"$140,400",140400.00,file,
+298,D02799,deal,duplicate deal,duplicate,,merged,file,"same company, domain and deal name as row 5. Also on this row: company name variant"
+299,D02650,amount,amount is zero,amount,0,85200.00,source system,
+299,D02650,close_date,close date in the past,close date,2026-06-07,2027-02-22,source system,

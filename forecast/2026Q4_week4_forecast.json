@@ -1,0 +1,25 @@
+{
+  "quarter": "2026Q4",
+  "as_of": "2026-10-28",
+  "written_before_release": true,
+  "recommended_method": "Run rate",
+  "forecast_usd": 2595184,
+  "range_90pct_usd": [
+    2361646,
+    2828722
+  ],
+  "target_usd": 3070000,
+  "all_methods_usd": {
+    "Stage-weighted": 5542317,
+    "Run rate": 2595184,
+    "Logistic": 3251492
+  },
+  "parts_usd": {
+    "booked": 673142,
+    "open_stage_weighted": 4869176,
+    "open_model": 2447678,
+    "late_created": 130672,
+    "pipeline_due": 10467494,
+    "n_train": 1656
+  }
+}

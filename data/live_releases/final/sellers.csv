@@ -1,0 +1,14 @@
+seller_id,seller_name,team_id,hire_date,end_date,base_salary_usd,target_variable_usd,applicant_id
+R01,Oscar Varga,T2,2021-04-28,,72000,68000,
+R02,Chloe Okafor,T2,2021-05-20,,72000,68000,
+R03,Bruno Sato,T2,2022-03-30,,72000,68000,
+R04,Umar Greer,T1,2022-06-17,,52000,48000,
+R05,Samir Nakamura,T3,2022-08-17,,98000,95000,
+R06,Imani Whitlock,T1,2022-08-21,,52000,48000,
+R07,Wes Fontaine,T3,2022-09-23,,98000,95000,
+R08,Rosa Zamora,T1,2022-10-17,,52000,48000,
+R09,Quinn Novak,T1,2022-11-17,,52000,48000,
+R10,Jonas Abara,T2,2023-02-18,,72000,68000,
+R11,Mina Eriksen,T3,2023-09-03,2025-02-16,98000,95000,
+R12,Felix Kowal,T3,2023-09-17,,98000,95000,
+R13,Kira Kaplan,T3,2025-04-22,,98000,95000,T0145

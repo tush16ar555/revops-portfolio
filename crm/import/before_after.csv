@@ -1,0 +1,10 @@
+rule,before_rows,after_deals
+Duplicate of another open deal,24,0
+"No owner, or owner has left",30,0
+"No amount, or zero",16,0
+Close date missing or in the past,32,9
+Stage missing or not in the pipeline,17,0
+No activity in the last 30 days,3,3
+Fails at least one rule,107,12
+Open deals checked,300,276
+Failure rate,35.7%,4.3%

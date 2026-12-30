@@ -1,0 +1,95 @@
+{
+ "seed": 122458757516326,
+ "attempt": 270,
+ "planted": {
+  "A_surge": {
+   "source": "Events",
+   "start_q": 6,
+   "volume_x": 2.266242138782469,
+   "win_logit": -0.909854469673711
+  },
+  "B_stage": {
+   "segment": "Enterprise",
+   "stage": 1,
+   "start_q": 6,
+   "slow_x": 1.5037448792896453,
+   "win_logit": -0.4176055694599903
+  },
+  "C_response": {
+   "segment": "SMB",
+   "start_q": 5,
+   "hours_x": 5.765074095764835
+  },
+  "D_discount": {
+   "segment": "Enterprise",
+   "start_q": 5,
+   "extra": 0.05593983323166643
+  },
+  "E_departures": {
+   "segment": "Enterprise",
+   "n": 0
+  },
+  "F_retention": {
+   "source": "Events",
+   "churn_logit": 0.8170704079120366
+  },
+  "G_stale": {
+   "n_sellers": 2,
+   "lag_days": 38.630797456167755
+  }
+ },
+ "sellers": {
+  "R01": {
+   "skill": 0.21217470238237324,
+   "close_date_lag": 38.630797456167755
+  },
+  "R02": {
+   "skill": -0.04099201559225338,
+   "close_date_lag": 3.2468709379606557
+  },
+  "R03": {
+   "skill": 0.33257497774470524,
+   "close_date_lag": 3.127269519550327
+  },
+  "R04": {
+   "skill": -0.13750151645615957,
+   "close_date_lag": 38.630797456167755
+  },
+  "R05": {
+   "skill": 0.37400084850969345,
+   "close_date_lag": 2.465312216272649
+  },
+  "R06": {
+   "skill": -0.32475433421787375,
+   "close_date_lag": 2.7302631100891417
+  },
+  "R07": {
+   "skill": 0.21085990160962761,
+   "close_date_lag": 5.801660261540741
+  },
+  "R08": {
+   "skill": 0.2634382170028524,
+   "close_date_lag": 5.482392151245637
+  },
+  "R09": {
+   "skill": 0.15556469267818976,
+   "close_date_lag": 4.923644023297213
+  },
+  "R10": {
+   "skill": 0.20774492345941475,
+   "close_date_lag": 4.503315532882429
+  },
+  "R11": {
+   "skill": 0.002031210312102472,
+   "close_date_lag": 2.1812083999276433
+  },
+  "R12": {
+   "skill": 0.2652167296459865,
+   "close_date_lag": 4.737757306009124
+  },
+  "R13": {
+   "skill": -0.0645333286954088,
+   "close_date_lag": 4.296260927280794
+  }
+ }
+}

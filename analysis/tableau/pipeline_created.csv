@@ -1,0 +1,212 @@
+quarter_id,segment,source,deals,pipeline_usd
+2024Q4,Enterprise,Events,5,474411.00
+2024Q4,Enterprise,Organic Search,5,340997.00
+2024Q4,Enterprise,Outbound,17,1726878.50
+2024Q4,Enterprise,Paid Search,7,791146.50
+2024Q4,Enterprise,Paid Social,3,380200.00
+2024Q4,Enterprise,Partner Referral,5,313262.50
+2024Q4,Enterprise,Webinar,4,604080.00
+2024Q4,Mid-Market,Content Syndication,3,106200.00
+2024Q4,Mid-Market,Events,7,162198.50
+2024Q4,Mid-Market,Organic Search,13,435533.00
+2024Q4,Mid-Market,Outbound,24,743290.50
+2024Q4,Mid-Market,Paid Search,8,213505.50
+2024Q4,Mid-Market,Paid Social,4,98885.50
+2024Q4,Mid-Market,Partner Referral,10,286309.00
+2024Q4,Mid-Market,Webinar,6,156495.00
+2024Q4,SMB,Content Syndication,7,45138.50
+2024Q4,SMB,Events,11,124283.50
+2024Q4,SMB,Organic Search,25,250419.50
+2024Q4,SMB,Outbound,45,423296.50
+2024Q4,SMB,Paid Search,20,191520.00
+2024Q4,SMB,Paid Social,9,106186.50
+2024Q4,SMB,Partner Referral,9,91740.00
+2024Q4,SMB,Webinar,12,103678.00
+2025Q1,Enterprise,Content Syndication,1,386500.00
+2025Q1,Enterprise,Events,3,258965.50
+2025Q1,Enterprise,Organic Search,10,1133163.00
+2025Q1,Enterprise,Outbound,17,1952595.00
+2025Q1,Enterprise,Paid Search,3,292968.50
+2025Q1,Enterprise,Paid Social,2,190430.50
+2025Q1,Enterprise,Partner Referral,7,987133.00
+2025Q1,Enterprise,Webinar,4,496250.50
+2025Q1,Mid-Market,Content Syndication,4,106400.50
+2025Q1,Mid-Market,Events,9,312102.50
+2025Q1,Mid-Market,Organic Search,10,362552.00
+2025Q1,Mid-Market,Outbound,29,983037.00
+2025Q1,Mid-Market,Paid Search,6,186202.50
+2025Q1,Mid-Market,Paid Social,3,87463.00
+2025Q1,Mid-Market,Partner Referral,18,544758.00
+2025Q1,Mid-Market,Webinar,5,128630.50
+2025Q1,SMB,Content Syndication,6,70599.50
+2025Q1,SMB,Events,10,115178.50
+2025Q1,SMB,Organic Search,27,241462.00
+2025Q1,SMB,Outbound,39,398611.00
+2025Q1,SMB,Paid Search,20,234968.50
+2025Q1,SMB,Paid Social,14,137384.50
+2025Q1,SMB,Partner Referral,11,113154.50
+2025Q1,SMB,Webinar,17,171561.50
+2025Q2,Enterprise,Content Syndication,3,135330.50
+2025Q2,Enterprise,Events,3,282200.00
+2025Q2,Enterprise,Organic Search,6,694865.00
+2025Q2,Enterprise,Outbound,13,1693077.00
+2025Q2,Enterprise,Paid Search,9,1017202.00
+2025Q2,Enterprise,Paid Social,6,790902.00
+2025Q2,Enterprise,Partner Referral,3,297728.00
+2025Q2,Enterprise,Webinar,4,400467.00
+2025Q2,Mid-Market,Content Syndication,3,100796.00
+2025Q2,Mid-Market,Events,9,249511.50
+2025Q2,Mid-Market,Organic Search,13,432463.00
+2025Q2,Mid-Market,Outbound,36,1143026.50
+2025Q2,Mid-Market,Paid Search,13,402152.00
+2025Q2,Mid-Market,Paid Social,7,204488.50
+2025Q2,Mid-Market,Partner Referral,6,210480.00
+2025Q2,Mid-Market,Webinar,6,164057.50
+2025Q2,SMB,Content Syndication,6,92031.00
+2025Q2,SMB,Events,16,138673.00
+2025Q2,SMB,Organic Search,29,298740.50
+2025Q2,SMB,Outbound,47,483299.00
+2025Q2,SMB,Paid Search,22,204226.00
+2025Q2,SMB,Paid Social,17,165818.00
+2025Q2,SMB,Partner Referral,13,97886.50
+2025Q2,SMB,Webinar,14,137443.50
+2025Q3,Enterprise,Content Syndication,1,108072.00
+2025Q3,Enterprise,Events,3,185983.00
+2025Q3,Enterprise,Organic Search,9,883253.50
+2025Q3,Enterprise,Outbound,24,2575639.50
+2025Q3,Enterprise,Paid Search,6,625031.50
+2025Q3,Enterprise,Paid Social,4,441866.50
+2025Q3,Enterprise,Partner Referral,3,422805.50
+2025Q3,Enterprise,Webinar,2,241400.00
+2025Q3,Mid-Market,Content Syndication,3,130100.00
+2025Q3,Mid-Market,Events,10,343674.00
+2025Q3,Mid-Market,Organic Search,16,483412.00
+2025Q3,Mid-Market,Outbound,36,1220193.50
+2025Q3,Mid-Market,Paid Search,7,261104.50
+2025Q3,Mid-Market,Paid Social,6,195853.50
+2025Q3,Mid-Market,Partner Referral,7,195928.00
+2025Q3,Mid-Market,Webinar,10,347844.00
+2025Q3,SMB,Content Syndication,8,100124.50
+2025Q3,SMB,Events,23,248852.00
+2025Q3,SMB,Organic Search,30,274994.50
+2025Q3,SMB,Outbound,49,410299.00
+2025Q3,SMB,Paid Search,23,285825.00
+2025Q3,SMB,Paid Social,10,78257.50
+2025Q3,SMB,Partner Referral,24,247353.50
+2025Q3,SMB,Webinar,17,148637.50
+2025Q4,Enterprise,Content Syndication,1,87382.50
+2025Q4,Enterprise,Events,7,775993.00
+2025Q4,Enterprise,Organic Search,6,567537.50
+2025Q4,Enterprise,Outbound,26,2540380.50
+2025Q4,Enterprise,Paid Search,11,1053613.00
+2025Q4,Enterprise,Paid Social,4,665016.00
+2025Q4,Enterprise,Partner Referral,4,576408.00
+2025Q4,Enterprise,Webinar,2,128200.00
+2025Q4,Mid-Market,Content Syndication,12,365513.00
+2025Q4,Mid-Market,Events,7,192260.00
+2025Q4,Mid-Market,Organic Search,18,762269.50
+2025Q4,Mid-Market,Outbound,34,1071042.50
+2025Q4,Mid-Market,Paid Search,16,485512.50
+2025Q4,Mid-Market,Paid Social,3,182252.00
+2025Q4,Mid-Market,Partner Referral,10,280157.00
+2025Q4,Mid-Market,Webinar,3,94300.00
+2025Q4,SMB,Content Syndication,10,98082.50
+2025Q4,SMB,Events,11,105420.00
+2025Q4,SMB,Organic Search,39,374437.50
+2025Q4,SMB,Outbound,51,501655.50
+2025Q4,SMB,Paid Search,17,159276.00
+2025Q4,SMB,Paid Social,15,154692.00
+2025Q4,SMB,Partner Referral,23,213281.00
+2025Q4,SMB,Webinar,23,240275.00
+2026Q1,Enterprise,Content Syndication,3,343423.50
+2026Q1,Enterprise,Events,2,162933.50
+2026Q1,Enterprise,Organic Search,10,846759.50
+2026Q1,Enterprise,Outbound,24,2315956.00
+2026Q1,Enterprise,Paid Search,8,752726.50
+2026Q1,Enterprise,Partner Referral,5,413835.00
+2026Q1,Mid-Market,Content Syndication,5,224859.00
+2026Q1,Mid-Market,Events,6,254663.00
+2026Q1,Mid-Market,Organic Search,15,648735.00
+2026Q1,Mid-Market,Outbound,37,1389153.50
+2026Q1,Mid-Market,Paid Search,9,255852.00
+2026Q1,Mid-Market,Paid Social,5,138987.50
+2026Q1,Mid-Market,Partner Referral,19,672221.50
+2026Q1,Mid-Market,Webinar,9,253242.50
+2026Q1,SMB,Content Syndication,4,25805.00
+2026Q1,SMB,Events,18,156531.00
+2026Q1,SMB,Organic Search,10,104383.00
+2026Q1,SMB,Outbound,57,545103.50
+2026Q1,SMB,Paid Search,11,117146.00
+2026Q1,SMB,Paid Social,9,88729.50
+2026Q1,SMB,Partner Referral,9,69274.50
+2026Q1,SMB,Webinar,11,104670.50
+2026Q2,Enterprise,Content Syndication,3,330374.00
+2026Q2,Enterprise,Events,7,726947.00
+2026Q2,Enterprise,Organic Search,7,850550.00
+2026Q2,Enterprise,Outbound,27,3213840.50
+2026Q2,Enterprise,Paid Search,4,370535.00
+2026Q2,Enterprise,Paid Social,3,387318.50
+2026Q2,Enterprise,Partner Referral,6,414624.00
+2026Q2,Enterprise,Webinar,1,83785.00
+2026Q2,Mid-Market,Content Syndication,3,125550.00
+2026Q2,Mid-Market,Events,13,605205.00
+2026Q2,Mid-Market,Organic Search,19,471023.50
+2026Q2,Mid-Market,Outbound,45,1485319.00
+2026Q2,Mid-Market,Paid Search,14,508188.00
+2026Q2,Mid-Market,Paid Social,11,448881.50
+2026Q2,Mid-Market,Partner Referral,15,460388.00
+2026Q2,Mid-Market,Webinar,8,180198.50
+2026Q2,SMB,Content Syndication,5,42246.00
+2026Q2,SMB,Events,25,235603.00
+2026Q2,SMB,Organic Search,20,200373.00
+2026Q2,SMB,Outbound,47,452901.50
+2026Q2,SMB,Paid Search,20,217338.50
+2026Q2,SMB,Paid Social,9,74353.50
+2026Q2,SMB,Partner Referral,18,145816.00
+2026Q2,SMB,Webinar,18,199067.00
+2026Q3,Enterprise,Content Syndication,3,196514.00
+2026Q3,Enterprise,Events,11,1367995.00
+2026Q3,Enterprise,Organic Search,7,1198587.50
+2026Q3,Enterprise,Outbound,26,3095584.50
+2026Q3,Enterprise,Paid Search,5,860662.50
+2026Q3,Enterprise,Paid Social,5,387200.00
+2026Q3,Enterprise,Partner Referral,3,206100.00
+2026Q3,Enterprise,Webinar,8,944835.50
+2026Q3,Mid-Market,Content Syndication,8,231282.50
+2026Q3,Mid-Market,Events,20,687430.50
+2026Q3,Mid-Market,Organic Search,18,631074.00
+2026Q3,Mid-Market,Outbound,36,995068.50
+2026Q3,Mid-Market,Paid Search,13,516110.00
+2026Q3,Mid-Market,Paid Social,9,332619.00
+2026Q3,Mid-Market,Partner Referral,15,454019.50
+2026Q3,Mid-Market,Webinar,8,330798.00
+2026Q3,SMB,Content Syndication,10,75804.50
+2026Q3,SMB,Events,32,323738.50
+2026Q3,SMB,Organic Search,25,249259.50
+2026Q3,SMB,Outbound,56,484665.50
+2026Q3,SMB,Paid Search,17,145960.00
+2026Q3,SMB,Paid Social,10,71586.00
+2026Q3,SMB,Partner Referral,19,163434.00
+2026Q3,SMB,Webinar,22,207275.50
+2026Q4,Enterprise,Content Syndication,2,180300.00
+2026Q4,Enterprise,Events,4,574300.00
+2026Q4,Enterprise,Organic Search,8,989900.00
+2026Q4,Enterprise,Outbound,4,394900.00
+2026Q4,Enterprise,Paid Search,2,166400.00
+2026Q4,Enterprise,Paid Social,2,122400.00
+2026Q4,Enterprise,Partner Referral,1,128200.00
+2026Q4,Mid-Market,Content Syndication,2,68800.00
+2026Q4,Mid-Market,Events,5,195400.00
+2026Q4,Mid-Market,Organic Search,4,108100.00
+2026Q4,Mid-Market,Outbound,15,624400.00
+2026Q4,Mid-Market,Paid Search,2,74900.00
+2026Q4,Mid-Market,Paid Social,1,21500.00
+2026Q4,Mid-Market,Partner Referral,2,53100.00
+2026Q4,Mid-Market,Webinar,5,135700.00
+2026Q4,SMB,Content Syndication,3,22572.50
+2026Q4,SMB,Events,8,89420.00
+2026Q4,SMB,Organic Search,8,58436.00
+2026Q4,SMB,Outbound,21,231404.00
+2026Q4,SMB,Paid Search,7,61536.00
+2026Q4,SMB,Paid Social,3,24300.00
+2026Q4,SMB,Partner Referral,2,24700.00

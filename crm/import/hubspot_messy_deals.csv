@@ -1,0 +1,301 @@
+tallowmere_id,dealname,dealstage,amount,closedate,assigned_seller,segment,lead_source,product,source_created_date,last_activity_src,hygiene_issue,_company,_contact
+D02732,Orchard Roofing Works - Dispatch Plus,Proposal,8308.5,2026-12-31T12:00:00Z,Umar Greer,SMB,Outbound,Dispatch Plus,2026-10-08,2026-10-22,,A02257,C04260
+ROW-2,Harbor Solar Partners - Dispatch Plus,Solution Fit,8200.0,2026-11-27T12:00:00Z,Rosa Zamora,SMB,Paid Search,Dispatch Plus,2026-10-19,2026-10-26,duplicate deal; company name variant,ROW-2,C04322
+D02527,Juniper Elevator Services - Dispatch Plus,Discovery,29100.0,2026-10-28T12:00:00Z,Oscar Varga,Mid-Market,Events,Dispatch Plus,2026-08-24,2026-10-27,stage not in the pipeline (PROPOSAL),A00359,C00695
+D02601,Drift Plumbing Systems - Dispatch,Negotiation,29934.5,2026-11-20T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch,2026-09-07,2026-10-27,,A01322,C02500
+D02799,Falcon Water Partners - Dispatch,Discovery,14700.0,2027-02-01T12:00:00Z,Oscar Varga,Mid-Market,Webinar,Dispatch,2026-10-26,,,A01414,C02663
+D02619,Timber Plumbing Services - Fleet Suite,Discovery,98600.0,2026-12-23T12:00:00Z,Samir Nakamura,Enterprise,Outbound,Fleet Suite,2026-09-10,2026-10-14,,A00407,C00786
+D02528,Harbor Electric Partners - Fleet Suite,Proposal,71114.0,2026-11-20T12:00:00Z,Kira Kaplan,Enterprise,Content Syndication,Fleet Suite,2026-08-24,2026-10-22,,A02122,C04014
+D02672,Ridge Glass Systems - Dispatch Plus,Negotiation,18690.0,2026-12-31T12:00:00Z,Rosa Zamora,SMB,Outbound,Dispatch Plus,2026-09-22,2026-10-23,,A02221,C04195
+D01999,Timber Solar Services - Dispatch Plus,Negotiation,49335.0,2026-12-31T12:00:00Z,Wes Fontaine,Enterprise,Events,Dispatch Plus,2026-04-13,2026-10-26,date in US format,A01296,C02448
+D02787,Birch Telecom Works - Dispatch,Discovery,19200.0,2026-06-13T12:00:00Z,Quinn Novak,SMB,Outbound,Dispatch,2026-10-21,2026-10-28,close date in the past,A02297,C04340
+D02526,Alder Roofing Group - Dispatch Plus,Solution Fit,120800.0,2026-12-25T12:00:00Z,Kira Kaplan,Enterprise,Events,Dispatch Plus,2026-08-24,2026-10-28,,A02121,C04012
+D02741,Pioneer Roofing Network - Dispatch,Proposal,12760.5,2026-11-13T12:00:00Z,Quinn Novak,SMB,Outbound,Dispatch,2026-10-09,2026-10-22,,A02263,C04277
+D02698,Ridge Pest Group - Fleet Suite,Discovery,102700.0,2027-03-22T12:00:00Z,Wes Fontaine,Enterprise,Outbound,Fleet Suite,2026-09-30,2026-10-16,,A02238,C04226
+D02517,Kestrel Landscaping Co - Dispatch Plus,Proposal,218247.0,2026-12-04T12:00:00Z,Wes Fontaine,Enterprise,Organic Search,Dispatch Plus,2026-08-20,2026-10-28,,A02114,C04000
+D02648,Yarrow Plumbing Works - Dispatch,Proposal,0.0,2026-11-09T12:00:00Z,Umar Greer,SMB,Webinar,Dispatch,2026-09-17,2026-10-02,amount is zero; date in US format,A02205,C04166
+D02717,Juniper HVAC Co - Dispatch,Proposal,6536.0,2026-11-04T12:00:00Z,Quinn Novak,SMB,Organic Search,Dispatch,2026-10-05,2026-10-28,,A02245,C04239
+D02805,Falcon Plumbing Solutions - Fleet Suite,Discovery,39100.0,2027-01-06T12:00:00Z,,Mid-Market,Partner Referral,Fleet Suite,2026-10-27,2026-10-28,owner missing,A02309,C04363
+D02769,Cobalt Roofing Systems - Dispatch Plus,Discovery,18900.0,2026-12-08T12:00:00Z,,Mid-Market,Events,Dispatch Plus,2026-10-16,,owner missing,A02285,C04315
+D02709,Redwood Landscaping Network - Fleet Suite,Discovery,108600.0,2027-02-04T12:00:00Z,Felix Kowal,Enterprise,Organic Search,Fleet Suite,2026-10-05,2026-10-28,,A00277,C00533
+D02461,Prairie Elevator Solutions - Dispatch,Negotiation,14388.0,2026-11-12T12:00:00Z,Jonas Abara,Mid-Market,Paid Social,Dispatch,2026-08-06,2026-10-27,,A02078,C03929
+D02600,Northgate Telecom Co - Fleet Suite,Discovery,52300.0,2026-12-08T12:00:00Z,Oscar Varga,Mid-Market,Webinar,Fleet Suite,2026-09-07,2026-10-16,,A01729,C03260
+ROW-22,Pioneer Fire Systems - Fleet Suite,Discovery,34300.0,2027-03-26T12:00:00Z,Bruno Sato,Mid-Market,Events,Fleet Suite,2026-10-26,,duplicate deal; company name variant,ROW-22,C04356
+D02758,Lantern Electric Solutions - Fleet Suite,Discovery,75600.0,2027-04-13T12:00:00Z,Wes Fontaine,Enterprise,Outbound,Fleet Suite,2026-10-13,2026-10-28,,A02275,C04296
+D02547,Union Solar Works - Fleet Suite,Proposal,27930.0,2026-12-31T12:00:00Z,Jonas Abara,Mid-Market,Partner Referral,Fleet Suite,2026-08-26,2026-10-28,,A01655,C03125
+D02781,Union Landscaping Co - Dispatch,Solution Fit,8500.0,2026-11-19T12:00:00Z,Umar Greer,SMB,Outbound,Dispatch,2026-10-20,2026-10-20,date in US format,A02293,C04332
+D02501,Vista HVAC Services - Fleet Suite,Negotiation,46644.0,2026-11-19T12:00:00Z,Jonas Abara,Mid-Market,Webinar,Fleet Suite,2026-08-17,2026-10-19,,A02103,C03979
+D02353,Cobalt Security Systems - Fleet Suite,Solution Fit,103900.0,2026-11-09T12:00:00Z,Felix Kowal,Enterprise,Outbound,Fleet Suite,2026-07-09,2026-10-23,,A02008,C03791
+D02427,Northgate Facilities Network - Dispatch,Proposal,35530.0,2026-11-30T12:00:00Z,Samir Nakamura,Enterprise,Outbound,Dispatch,2026-07-27,2026-10-28,,A02051,C03879
+D01922,Harbor Electric Systems - Fleet Suite,Negotiation,143980.0,2026-10-28T12:00:00Z,Kira Kaplan,Enterprise,Paid Search,Fleet Suite,2026-03-18,2026-10-16,,A01690,C03190
+D02719,Silver HVAC Group - Dispatch Plus,Solution Fit,77900.0,2027-01-12T12:00:00Z,Kira Kaplan,Enterprise,Paid Search,Dispatch Plus,2026-10-05,2026-10-26,,A01269,C02398
+D02589,Harbor HVAC Solutions - Dispatch Plus,Negotiation,0.0,2026-11-02T12:00:00Z,Rosa Zamora,SMB,,Dispatch Plus,2026-09-07,2026-10-23,amount is zero; lead source unknown,A02160,C04085
+D02649,Copper Elevator Solutions - Dispatch,Discovery,51900.0,2026-11-30T12:00:00Z,Oscar Varga,Mid-Market,Content Syndication,Dispatch,2026-09-17,2026-10-26,,A02206,C04167
+D02782,Northgate Water Group - Dispatch,Discovery,5500.0,2026-12-02T12:00:00Z,Quinn Novak,SMB,Paid Social,Dispatch,2026-10-21,2026-10-28,,A02294,C04334
+D02617,Union Solar Network - Dispatch,Negotiation,8258.5,2026-12-31T12:00:00Z,,SMB,Events,Dispatch,2026-09-10,2026-10-16,owner missing,A02181,C04123
+D02595,Willow Plumbing Partners - Dispatch,Proposal,22176.0,2026-12-01T12:00:00Z,Jonas Abara,Mid-Market,Events,Dispatch,2026-09-07,2026-10-01,,A01231,C02331
+D02807,Kestrel Elevator Systems - Dispatch,Discovery,10400.0,2026-09-29T12:00:00Z,Imani Whitlock,SMB,Paid Social,Dispatch,2026-10-28,,date in US format; close date in the past,A02311,C04367
+ROW-37,Drift Security Group - Fleet Suite,Solution Fit,192900.0,2026-11-03T12:00:00Z,Felix Kowal,Enterprise,Outbound,Fleet Suite,2026-04-22,2026-10-28,duplicate deal; company name variant,ROW-37,C03365
+D02689,Yarrow HVAC Systems - Fleet Suite,Solution Fit,,2026-12-09T12:00:00Z,Felix Kowal,Enterprise,Outbound,Fleet Suite,2026-09-28,2026-10-27,amount missing,A00578,C01116
+D02797,Redwood Facilities Solutions - Dispatch,Discovery,13500.0,2026-12-04T12:00:00Z,Imani Whitlock,SMB,,Dispatch,2026-10-26,,lead source spelled differently,A01251,C02365
+ROW-40,Ridge Electric Network - Dispatch,Negotiation,17852.5,2026-11-09T12:00:00Z,Oscar Varga,Mid-Market,Outbound,Dispatch,2026-07-14,2026-10-05,duplicate deal; company name variant; email in capitals,ROW-40,C03804
+D02404,Prairie Elevator Systems - Dispatch Plus,Discovery,38319.5,2026-11-03T12:00:00Z,Jonas Abara,Mid-Market,Partner Referral,Dispatch Plus,2026-07-22,2026-10-13,stage not in the pipeline (PROPOSAL),A02037,C03854
+D02793,Iron Telecom Works - Dispatch Plus,Discovery,0.0,2026-12-28T12:00:00Z,Chloe Okafor,Mid-Market,Content Syndication,Dispatch Plus,2026-10-23,2026-10-26,amount is zero,A00581,C01122
+D02680,Summit Landscaping Services - Dispatch,Solution Fit,33300.0,2026-12-02T12:00:00Z,Oscar Varga,Mid-Market,Webinar,Dispatch,2026-09-24,2026-10-20,,A02228,C04208
+D02432,Northgate Plumbing Partners - Fleet Suite,Solution Fit,135300.0,2026-09-15T12:00:00Z,Wes Fontaine,Enterprise,Webinar,Fleet Suite,2026-07-29,2026-10-27,close date in the past,A02054,C03884
+D02522,Willow Security Partners - Dispatch,Solution Fit,76800.0,2026-12-11T12:00:00Z,Felix Kowal,Enterprise,Outbound,Dispatch,2026-08-21,2026-10-26,,A02118,C04005
+ROW-46,Tidewater Elevator Co - Dispatch,Solution Fit,35000.0,2027-02-01T12:00:00Z,Wes Fontaine,Enterprise,Paid Social,Dispatch,2026-10-02,2026-10-23,duplicate deal; company name variant,ROW-46,C01108
+D02341,Summit HVAC Co - Fleet Suite,Discovery,140400.0,2026-11-04T12:00:00Z,Kira Kaplan,Enterprise,Outbound,Fleet Suite,2026-07-06,2026-10-23,,A00885,C01693
+D02638,Ridge Pest Network - Fleet Suite,Discovery,125700.0,2026-12-28T12:00:00Z,Kira Kaplan,Enterprise,Webinar,Fleet Suite,2026-09-15,2026-10-27,date in US format,A02197,C04151
+D02806,Juniper Electric Group - Dispatch Plus,Discovery,69900.0,2027-01-11T12:00:00Z,Chloe Okafor,Mid-Market,Outbound,Dispatch Plus,2026-10-27,2026-10-27,,A02310,C04365
+D02760,Timber Pest Works - Dispatch,Discovery,13700.0,2027-01-18T12:00:00Z,Jonas Abara,Mid-Market,Content Syndication,Dispatch,2026-10-14,2026-10-27,,A02277,C04298
+D02552,Prairie Facilities Systems - Dispatch Plus,Proposal,8970.0,2026-12-31T12:00:00Z,,SMB,Content Syndication,Dispatch Plus,2026-08-28,2026-10-16,owner missing; amount stored as text; date in US format,A01346,C02540
+D02681,Granite Security Solutions - Dispatch Plus,Negotiation,35672.0,2026-11-12T12:00:00Z,Jonas Abara,Mid-Market,Paid Search,Dispatch Plus,2026-09-25,2026-10-27,,A02229,C04210
+D02603,Maple Plumbing Group - Dispatch,Proposal,10145.5,2026-12-31T12:00:00Z,Imani Whitlock,SMB,Outbound,Dispatch,2026-09-07,2026-10-08,,A02170,C04104
+D02784,Yarrow Water Solutions - Dispatch,Discovery,7900.0,2026-11-19T12:00:00Z,Umar Greer,SMB,Paid Search,Dispatch,2026-10-21,2026-10-23,,A02296,C04339
+D02565,Maple Solar Works - Dispatch,Proposal,16400.0,2026-11-18T12:00:00Z,Jonas Abara,Mid-Market,Paid Social,Dispatch,2026-09-01,2026-10-26,date in US format,A02148,C04062
+D02412,Drift Water Systems - Dispatch Plus,Solution Fit,121700.0,2026-08-03T12:00:00Z,Samir Nakamura,Enterprise,Outbound,Dispatch Plus,2026-07-23,2026-10-26,email invalid; close date in the past,A02042,C03862
+D02788,Timber Plumbing Network - Fleet Suite,Solution Fit,10000.0,2026-11-16T12:00:00Z,Rosa Zamora,SMB,Events,Fleet Suite,2026-10-22,,,A02298,C04342
+D02623,Summit Glass Partners - Dispatch,Proposal,11874.5,2026-12-09T12:00:00Z,Jonas Abara,Mid-Market,Content Syndication,Dispatch,2026-09-11,2026-10-13,date in US format,A00405,C00782
+D02798,Northgate Solar Services - Dispatch Plus,Discovery,4000.0,2026-11-16T12:00:00Z,Imani Whitlock,SMB,Organic Search,Dispatch Plus,2026-10-26,2026-10-27,amount stored as text,A01949,C03681
+D02659,Birch Telecom Co - Dispatch,Proposal,12772.5,2026-12-31T12:00:00Z,Imani Whitlock,SMB,Events,Dispatch,2026-09-21,2026-10-23,,A01701,C03207
+D02722,Redwood Pest Co - Dispatch,Proposal,9847.5,2026-11-13T12:00:00Z,Rosa Zamora,SMB,Outbound,Dispatch,2026-10-06,2026-10-21,,A02248,C04245
+D02579,Iron Facilities Partners - Dispatch Plus,Negotiation,,2026-11-09T12:00:00Z,Oscar Varga,Mid-Market,Paid Search,Dispatch Plus,2026-09-03,2026-10-26,amount missing,A02153,C04070
+D02808,Willow Water Systems - Fleet Suite,Discovery,88500.0,2027-05-25T12:00:00Z,Samir Nakamura,Enterprise,Paid Search,Fleet Suite,2026-10-28,2026-10-28,,A00752,C01446
+D02718,Vista Plumbing Solutions - Dispatch Plus,Solution Fit,39600.0,2027-01-04T12:00:00Z,Oscar Varga,Mid-Market,Paid Search,Dispatch Plus,2026-10-05,2026-10-22,,A02246,C04241
+D02277,Zenith Refrigeration Solutions - Dispatch Plus,Solution Fit,167800.0,2026-10-26T12:00:00Z,Felix Kowal,Enterprise,Events,Dispatch Plus,2026-06-22,2026-10-20,close date in the past,A01955,C03691
+D02545,Orchard Electric Group - Fleet Suite,Proposal,35883.0,2026-12-31T12:00:00Z,Chloe Okafor,Mid-Market,Paid Search,Fleet Suite,2026-08-26,2026-10-19,,A01283,C02423
+D02322,Prairie Electric Solutions - Dispatch Plus,Proposal,160650.0,2027-02-02T12:00:00Z,Felix Kowal,Enterprise,Events,Dispatch Plus,2026-07-03,2026-10-06,,A01205,C02282
+D02145,Harbor Fire Co - Fleet Suite,Proposal,69784.0,2026-12-21T12:00:00Z,Felix Kowal,Enterprise,Outbound,Fleet Suite,2026-05-20,2026-10-26,,A01863,C03519
+D02645,Kestrel Water Partners - Fleet Suite,Solution Fit,56300.0,2026-12-01T12:00:00Z,Jonas Abara,Mid-Market,Paid Social,Fleet Suite,2026-09-16,2026-10-13,,A02202,C04160
+D02509,Prairie Landscaping Solutions - Fleet Suite,Solution Fit,265200.0,2026-11-24T12:00:00Z,Kira Kaplan,Enterprise,Outbound,Fleet Suite,2026-08-17,2026-10-19,email invalid,A01255,C02372
+D02376,Yarrow Roofing Works - Dispatch Plus,Discovery,84545.0,2026-12-31T12:00:00Z,Kira Kaplan,Enterprise,Events,Dispatch Plus,2026-07-16,2026-10-13,stage not in the pipeline (Qualified); amount stored as text,A01331,C02517
+D02706,Iron Solar Group - Fleet Suite,Proposal,10267.5,2026-11-26T12:00:00Z,Imani Whitlock,SMB,Outbound,Fleet Suite,2026-10-02,2026-10-27,,A01052,C02006
+D02187,Drift Fire Group - Fleet Suite,Negotiation,79992.0,2026-12-03T12:00:00Z,Kira Kaplan,Enterprise,Outbound,Fleet Suite,2026-05-29,2026-10-13,email invalid,A00644,C01245
+ROW-74,Lantern Roofing Solutions - Dispatch Plus,Discovery,35200.0,2026-12-22T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch Plus,2026-10-28,,duplicate deal; company name variant,ROW-74,C00914
+D02801,Granite Security Co - Fleet Suite,Discovery,56500.0,2027-02-08T12:00:00Z,Wes Fontaine,Enterprise,,Fleet Suite,2026-10-26,,stage missing; lead source spelled differently,A02306,C04357
+D02745,Redwood Glass Network - Dispatch Plus,Solution Fit,10700.0,2026-11-16T12:00:00Z,Rosa Zamora,SMB,,Dispatch Plus,2026-10-12,2026-10-27,lead source unknown,A02267,C04281
+D02524,Timber Pest Solutions - Fleet Suite,Solution Fit,183800.0,2026-12-15T12:00:00Z,Kira Kaplan,Enterprise,Organic Search,Fleet Suite,2026-08-24,2026-10-28,,A01686,C03182
+D02634,Lantern Pest Solutions - Dispatch Plus,Negotiation,31120.0,2026-11-17T12:00:00Z,Bruno Sato,Mid-Market,Partner Referral,Dispatch Plus,2026-09-14,2026-10-26,,A02193,C04145
+D02730,Falcon Security Systems - Dispatch Plus,Discovery,54900.0,2027-01-01T12:00:00Z,Jonas Abara,Mid-Market,Events,Dispatch Plus,2026-10-08,2026-10-19,,A02255,C04257
+D02725,Union Security Partners - Dispatch,Discovery,7700.0,2026-06-21T12:00:00Z,Umar Greer,SMB,,Dispatch,2026-10-07,2026-10-26,email invalid; close date in the past; lead source unknown,A02251,C04250
+D02261,Prairie HVAC Partners - Dispatch Plus,Solution Fit,82100.0,2026-11-09T12:00:00Z,Wes Fontaine,Enterprise,Outbound,Dispatch Plus,2026-06-17,2026-09-29,amount stored as text,A00566,C01099
+D02612,Falcon Refrigeration Services - Dispatch,Negotiation,17860.0,2026-09-15T12:00:00Z,Chloe Okafor,Mid-Market,Organic Search,Dispatch,2026-09-09,2026-10-26,close date in the past,A02178,C04118
+D02610,Iron HVAC Services - Fleet Suite,Discovery,0.0,2026-12-16T12:00:00Z,Kira Kaplan,Enterprise,Outbound,Fleet Suite,2026-09-08,2026-10-27,amount is zero,A02177,C04115
+D02671,Ember Glass Co - Dispatch Plus,Proposal,7179.5,2026-12-31T12:00:00Z,Imani Whitlock,SMB,Outbound,Dispatch Plus,2026-09-22,,,A01953,C03688
+D02761,Copper Refrigeration Partners - Dispatch,Discovery,14000.0,2026-12-10T12:00:00Z,Bruno Sato,Mid-Market,Partner Referral,Dispatch,2026-10-14,2026-10-14,,A00679,C01313
+D02676,Ember Water Group - Dispatch,Solution Fit,17200.0,2026-11-30T12:00:00Z,,Mid-Market,Content Syndication,Dispatch,2026-09-23,2026-10-14,owner missing,A02224,C04200
+D01815,Kestrel Telecom Solutions - Dispatch,Negotiation,,2026-06-25T12:00:00Z,,Enterprise,Outbound,Dispatch,2026-02-13,2026-10-26,owner missing; amount missing; close date in the past,A01610,C03037
+D02804,Birch Refrigeration Solutions - Dispatch,Discovery,6800.0,2026-12-03T12:00:00Z,Imani Whitlock,SMB,Paid Search,Dispatch,2026-10-27,,stage not in the pipeline (contract sent),A00983,C01868
+D02300,Alder Landscaping Network - Fleet Suite,Negotiation,39217.5,2026-10-26T12:00:00Z,Wes Fontaine,Enterprise,Outbound,Fleet Suite,2026-06-26,2026-10-27,close date in the past,A01971,C03719
+D02789,Cobalt Facilities Systems - Dispatch,Discovery,65100.0,2027-02-18T12:00:00Z,Samir Nakamura,Enterprise,Events,Dispatch,2026-10-22,2026-10-27,,A02299,C04343
+D02539,Northgate Pest Systems - Dispatch Plus,Solution Fit,39100.0,2026-11-03T12:00:00Z,Jonas Abara,Mid-Market,Partner Referral,Dispatch Plus,2026-08-25,2026-10-14,,A01518,C02860
+D02302,Willow Fire Co - Fleet Suite,Solution Fit,103300.0,2026-12-31T12:00:00Z,Kira Kaplan,Enterprise,Outbound,Fleet Suite,2026-06-26,2026-10-28,,A00736,C01420
+D02763,Iron Solar Solutions - Dispatch Plus,Discovery,16100.0,2026-08-26T12:00:00Z,Imani Whitlock,SMB,Outbound,Dispatch Plus,2026-10-14,,close date in the past,A02279,C04303
+D02707,Harbor Electric Group - Dispatch Plus,Discovery,26600.0,2027-02-03T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch Plus,2026-10-02,2026-10-02,,A01568,C02960
+D02737,Falcon Landscaping Partners - Fleet Suite,Discovery,87400.0,2027-03-04T12:00:00Z,Kira Kaplan,Enterprise,Paid Social,Fleet Suite,2026-10-09,2026-10-21,,A01323,C02501
+D02334,Willow Refrigeration Works - Dispatch Plus,Solution Fit,300700.0,2026-11-09T12:00:00Z,Kira Kaplan,Enterprise,Paid Search,Dispatch Plus,2026-07-06,2026-10-16,,A01620,C03058
+D02417,Union Plumbing Group - Dispatch,Discovery,10835.0,2026-11-13T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch,2026-07-24,2026-10-14,stage not in the pipeline (contract sent),A02046,C03870
+D02597,Vista Elevator Group - Dispatch Plus,Solution Fit,40900.0,2026-12-14T12:00:00Z,Bruno Sato,Mid-Market,Content Syndication,Dispatch Plus,2026-09-07,2026-10-20,amount stored as text,A02166,C04097
+ROW-99,Maple Solar Works - Dispatch,Proposal,16400.0,2026-11-18T12:00:00Z,Jonas Abara,Mid-Market,Paid Social,Dispatch,2026-09-01,2026-10-26,duplicate deal; company name variant,ROW-99,C04062
+D02780,Summit Plumbing Systems - Dispatch,Discovery,15600.0,2026-12-17T12:00:00Z,Umar Greer,SMB,Outbound,Dispatch,2026-10-20,2026-10-27,date in US format,A02292,C04331
+D02542,Willow Plumbing Systems - Dispatch Plus,Solution Fit,32400.0,2026-11-02T12:00:00Z,Chloe Okafor,Mid-Market,Organic Search,Dispatch Plus,2026-08-26,2026-10-05,,A02135,C04037
+D02523,Granite Glass Co - Fleet Suite,Solution Fit,148600.0,2026-12-03T12:00:00Z,Samir Nakamura,Enterprise,Outbound,Fleet Suite,2026-08-21,2026-10-23,,A02119,C04007
+D02764,Pioneer Glass Network - Dispatch,Solution Fit,2700.0,2026-11-13T12:00:00Z,,SMB,Outbound,Dispatch,2026-10-14,2026-10-19,owner missing,A02280,C04305
+D02778,Silver Fire Systems - Fleet Suite,Solution Fit,9400.0,2026-11-30T12:00:00Z,Umar Greer,SMB,Events,Fleet Suite,2026-10-20,2026-10-21,,A02022,C03822
+D02424,Tidewater Water Network - Dispatch Plus,Proposal,117315.0,2026-12-31T12:00:00Z,Kira Kaplan,Enterprise,Outbound,Dispatch Plus,2026-07-27,2026-10-28,,A00500,C00972
+D02663,Willow Solar Systems - Fleet Suite,Solution Fit,30400.0,2026-11-17T12:00:00Z,Bruno Sato,Mid-Market,Partner Referral,Fleet Suite,2026-09-22,2026-10-28,,A01662,C03140
+D02380,Drift Electric Systems - Dispatch Plus,Solution Fit,71300.0,2026-11-18T12:00:00Z,Chloe Okafor,Mid-Market,Organic Search,Dispatch Plus,2026-07-17,2026-10-20,,A01242,C02348
+D02682,Cobalt Water Systems - Dispatch,Negotiation,8106.0,2026-11-04T12:00:00Z,,SMB,Content Syndication,Dispatch,2026-09-25,2026-10-26,owner missing,A00916,C01749
+D02776,Birch Roofing Systems - Fleet Suite,Discovery,20600.0,2026-12-03T12:00:00Z,Rosa Zamora,SMB,Outbound,Fleet Suite,2026-10-19,2026-10-27,,A00773,C01486
+D02724,Falcon Electric Works - Dispatch,Discovery,15600.0,2026-12-09T12:00:00Z,Imani Whitlock,SMB,Partner Referral,Dispatch,2026-10-07,2026-10-27,date in US format,A02250,C04247
+D02144,Orchard Electric Co - Fleet Suite,Solution Fit,210100.0,2026-11-25T12:00:00Z,Kira Kaplan,Enterprise,Outbound,Fleet Suite,2026-05-19,2026-10-15,amount stored as text,A00275,C00528
+D02665,Falcon Water Network - Dispatch,Solution Fit,18300.0,2026-12-14T12:00:00Z,Chloe Okafor,Mid-Market,Webinar,Dispatch,2026-09-22,2026-10-28,,A01350,C02547
+D02759,Copper Fire Solutions - Dispatch,Solution Fit,22900.0,2026-12-24T12:00:00Z,Jonas Abara,Mid-Market,Webinar,Dispatch,2026-10-14,2026-10-23,,A02276,C04297
+D02656,Ember Electric Partners - Dispatch,Proposal,9801.0,2026-10-28T12:00:00Z,Quinn Novak,SMB,,Dispatch,2026-09-21,2026-10-21,date in US format; lead source spelled differently,A01995,C03766
+D02715,Tidewater Pest Partners - Fleet Suite,Discovery,128200.0,2027-03-01T12:00:00Z,,Enterprise,Partner Referral,Fleet Suite,2026-10-05,2026-10-27,owner missing,A02244,C04237
+D02742,Northgate Electric Partners - Dispatch,Discovery,55400.0,2026-12-23T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch,2026-10-09,2026-10-20,,A02264,C04278
+D02720,Lantern Landscaping Services - Dispatch Plus,Discovery,46100.0,2027-03-08T12:00:00Z,Kira Kaplan,Enterprise,Organic Search,Dispatch Plus,2026-10-06,2026-10-19,,A00570,C01104
+D01511,Quarry HVAC Systems - Dispatch Plus,Negotiation,69960.0,2026-11-02T12:00:00Z,Wes Fontaine,Enterprise,Outbound,Dispatch Plus,2025-11-20,2026-10-19,email missing,A01401,C02638
+D02493,Northgate Elevator Works - Dispatch Plus,Discovery,19178.0,2026-11-06T12:00:00Z,Bruno Sato,Mid-Market,Partner Referral,Dispatch Plus,2026-08-14,2026-10-14,stage not in the pipeline (Demo),A02096,C03965
+D02433,Juniper Pest Partners - Fleet Suite,Negotiation,40868.0,2026-11-10T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Fleet Suite,2026-07-30,2026-10-22,,A02055,C03887
+D02479,Summit Water Solutions - Fleet Suite,Negotiation,17556.0,2026-12-31T12:00:00Z,Bruno Sato,Mid-Market,Content Syndication,Fleet Suite,2026-08-11,2026-10-09,,A02089,C03950
+D02767,Cobalt Solar Network - Dispatch,Solution Fit,24000.0,2026-12-14T12:00:00Z,Jonas Abara,Mid-Market,Organic Search,Dispatch,2026-10-15,,,A02283,C04312
+ROW-123,Pioneer Roofing Network - Dispatch,Proposal,12760.5,2026-11-13T12:00:00Z,Quinn Novak,SMB,Outbound,Dispatch,2026-10-09,2026-10-22,duplicate deal; company name variant,ROW-123,C04277
+D02735,Timber Plumbing Partners - Dispatch,Proposal,5124.0,2026-12-31T12:00:00Z,Quinn Novak,SMB,Outbound,Dispatch,2026-10-08,2026-10-27,,A02259,C04266
+D02116,Drift Water Works - Fleet Suite,Solution Fit,63800.0,2026-12-11T12:00:00Z,Samir Nakamura,Enterprise,Paid Search,Fleet Suite,2026-05-12,2026-10-08,,A01841,C03480
+D02756,Granite Roofing Group - Dispatch Plus,Solution Fit,0.0,2026-12-09T12:00:00Z,Rosa Zamora,SMB,Outbound,Dispatch Plus,2026-10-13,2026-10-19,amount is zero,A00476,C00926
+D02711,Cobalt Roofing Network - Dispatch,Solution Fit,5700.0,2026-11-16T12:00:00Z,Rosa Zamora,SMB,Content Syndication,Dispatch,2026-10-05,2026-10-28,,A02242,C04233
+D02646,Kestrel Fire Network - Dispatch Plus,Negotiation,5516.0,2026-11-03T12:00:00Z,Rosa Zamora,SMB,Outbound,Dispatch Plus,2026-09-16,2026-10-19,,A02203,C04162
+D02013,Zenith Fire Solutions - Fleet Suite,Negotiation,65520.0,2026-10-30T12:00:00Z,Felix Kowal,Enterprise,Events,Fleet Suite,2026-04-16,2026-10-15,,A01758,C03319
+D02632,Ridge Facilities Works - Dispatch,Negotiation,7266.0,2026-10-27T12:00:00Z,Rosa Zamora,SMB,Paid Social,Dispatch,2026-09-14,2026-10-27,email invalid; close date in the past,A01426,C02686
+D02710,Ridge Roofing Solutions - Dispatch Plus,Discovery,69600.0,2027-03-02T12:00:00Z,Samir Nakamura,Enterprise,Organic Search,Dispatch Plus,2026-10-05,2026-10-23,,A02241,C04230
+D02021,Iron Roofing Services - Dispatch Plus,Negotiation,138069.0,2026-11-12T12:00:00Z,Wes Fontaine,Enterprise,Outbound,Dispatch Plus,2026-04-17,2026-10-20,date in US format,A01764,C03331
+D02739,Northgate Elevator Co - Fleet Suite,Discovery,349600.0,2027-01-04T12:00:00Z,Kira Kaplan,Enterprise,Events,Fleet Suite,2026-10-09,2026-10-28,,A02262,C04274
+D02703,Granite Landscaping Group - Dispatch Plus,Solution Fit,8200.0,2026-11-12T12:00:00Z,Rosa Zamora,SMB,Paid Search,Dispatch Plus,2026-10-02,2026-10-13,,A01720,C03241
+D02635,Pioneer Water Network - Dispatch,Proposal,3700.0,2026-10-26T12:00:00Z,Imani Whitlock,SMB,Outbound,Dispatch,2026-09-14,2026-10-23,close date in the past,A02194,C04146
+D02301,Copper HVAC Services - Dispatch Plus,Solution Fit,159600.0,2027-01-12T12:00:00Z,Wes Fontaine,Enterprise,Outbound,Dispatch Plus,2026-06-26,2026-10-22,,A01972,C03721
+D02439,Falcon Security Solutions - Fleet Suite,Solution Fit,154700.0,2026-11-13T12:00:00Z,Wes Fontaine,Enterprise,Outbound,Fleet Suite,2026-07-31,2026-10-26,,A02060,C03895
+D02691,Lantern Water Works - Fleet Suite,Solution Fit,31400.0,2026-12-17T12:00:00Z,Chloe Okafor,Mid-Market,Events,Fleet Suite,2026-09-29,2026-10-26,,A02233,C04218
+ROW-139,Redwood Water Works - Dispatch Plus,Solution Fit,7700.0,2026-12-01T12:00:00Z,Quinn Novak,SMB,Organic Search,Dispatch Plus,2026-10-14,,duplicate deal; company name variant,ROW-139,C04299
+D02260,Drift Telecom Group - Dispatch Plus,Negotiation,15778.0,2026-12-31T12:00:00Z,,Mid-Market,Organic Search,Dispatch Plus,2026-06-17,2026-10-28,owner missing; amount stored as text,A01948,C03680
+D02704,Tidewater Elevator Co - Dispatch,Solution Fit,35000.0,2027-02-01T12:00:00Z,,Enterprise,Paid Social,Dispatch,2026-10-02,2026-10-23,owner missing,A00573,C01108
+D02803,Ember Security Solutions - Dispatch Plus,Discovery,81900.0,2027-03-24T12:00:00Z,Kira Kaplan,Enterprise,Outbound,Dispatch Plus,2026-10-26,2026-10-27,,A02308,C04362
+D02700,Ridge HVAC Group - Dispatch Plus,Discovery,12600.0,2026-11-02T12:00:00Z,Umar Greer,SMB,Outbound,Dispatch Plus,2026-10-01,2026-10-19,stage not in the pipeline (contract sent),A01452,C02736
+ROW-144,Harbor Security Services - Fleet Suite,Discovery,209200.0,2027-03-01T12:00:00Z,Samir Nakamura,Enterprise,Organic Search,Fleet Suite,2026-09-16,2026-10-22,duplicate deal; company name variant; email in capitals,ROW-144,C04156
+D02667,Union Refrigeration Works - Dispatch Plus,Solution Fit,29200.0,2026-12-04T12:00:00Z,Oscar Varga,Mid-Market,Organic Search,Dispatch Plus,2026-09-22,2026-10-09,,A02217,C04188
+D02602,Cobalt Glass Services - Dispatch,Negotiation,5762.0,2026-11-04T12:00:00Z,Imani Whitlock,SMB,,Dispatch,2026-09-07,2026-10-28,lead source spelled differently,A02169,C04103
+D02748,Zenith Glass Partners - Dispatch,Solution Fit,11600.0,2026-11-05T12:00:00Z,Imani Whitlock,SMB,Content Syndication,Dispatch,2026-10-12,,,A02270,C04287
+D02628,Zenith Solar Group - Dispatch,Solution Fit,13300.0,2026-10-23T12:00:00Z,Umar Greer,SMB,Events,Dispatch,2026-09-14,2026-10-13,close date in the past,A02189,C04136
+ROW-149,Silver HVAC Group - Dispatch Plus,Solution Fit,77900.0,2027-01-12T12:00:00Z,Kira Kaplan,Enterprise,Paid Search,Dispatch Plus,2026-10-05,2026-10-26,duplicate deal; company name variant; email in capitals,ROW-149,C02398
+D02762,Redwood Water Works - Dispatch Plus,Solution Fit,7700.0,2026-12-01T12:00:00Z,Quinn Novak,SMB,Organic Search,Dispatch Plus,2026-10-14,,,A02278,C04299
+D02728,Birch Roofing Works - Dispatch,Discovery,16600.0,2026-12-31T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch,2026-10-07,,,A00496,C00963
+D02795,Orchard Roofing Partners - Dispatch,Discovery,14100.0,2026-11-23T12:00:00Z,Umar Greer,SMB,Outbound,Dispatch,2026-10-23,,,A02304,C04355
+D02685,Northgate Fire Solutions - Fleet Suite,Discovery,27400.0,2026-09-22T12:00:00Z,,Mid-Market,Content Syndication,Fleet Suite,2026-09-28,2026-10-28,owner missing; stage not in the pipeline (contract sent); close date in the past,A00796,C01528
+D02705,Copper Electric Services - Dispatch Plus,Discovery,132800.0,2026-12-29T12:00:00Z,Samir Nakamura,Enterprise,Content Syndication,Dispatch Plus,2026-10-02,2026-10-14,,A02240,C04229
+D02655,Cobalt Water Works - Fleet Suite,Negotiation,7695.0,2026-11-02T12:00:00Z,Quinn Novak,SMB,Partner Referral,Fleet Suite,2026-09-21,2026-10-22,,A02211,C04178
+D02754,Maple Electric Services - Fleet Suite,Discovery,127000.0,2027-01-19T12:00:00Z,,Enterprise,Organic Search,Fleet Suite,2026-10-13,2026-10-28,owner missing; stage not in the pipeline (Negociation); amount stored as text,A02274,C04292
+D02624,Redwood Fire Partners - Dispatch Plus,Negotiation,32697.0,2026-10-08T12:00:00Z,Bruno Sato,Mid-Market,Events,Dispatch Plus,2026-09-11,2026-10-23,date in US format; close date in the past,A02185,C04129
+D02693,Falcon Solar Works - Dispatch,Discovery,4826.5,2026-11-02T12:00:00Z,Umar Greer,SMB,Paid Social,Dispatch,2026-09-29,2026-10-22,stage not in the pipeline (PROPOSAL),A02235,C04220
+D02123,Drift Facilities Services - Dispatch,Proposal,83785.0,2026-11-19T12:00:00Z,Kira Kaplan,Enterprise,Webinar,Dispatch,2026-05-13,2026-10-26,amount stored as text; date in US format,A01277,C02413
+D02765,Quarry Landscaping Group - Dispatch,Solution Fit,12000.0,2026-11-18T12:00:00Z,Quinn Novak,SMB,Events,Dispatch,2026-10-15,2026-10-20,,A02281,C04308
+D02753,Prairie Roofing Group - Dispatch,Proposal,6440.0,2026-06-27T12:00:00Z,,SMB,Outbound,Dispatch,2026-10-12,2026-10-28,owner missing; close date in the past,A02273,C04291
+D02768,Timber Water Services - Dispatch,Solution Fit,9700.0,2026-11-24T12:00:00Z,Rosa Zamora,SMB,Events,Dispatch,2026-10-16,,,A02284,C04314
+D02669,Maple Elevator Solutions - Dispatch Plus,Solution Fit,81600.0,2027-02-25T12:00:00Z,Wes Fontaine,Enterprise,Partner Referral,Dispatch Plus,2026-09-22,2026-10-28,,A02219,C04193
+D02350,Silver Solar Group - Dispatch Plus,Proposal,73822.5,2026-11-11T12:00:00Z,Samir Nakamura,Enterprise,Outbound,Dispatch Plus,2026-07-08,2026-10-06,,A01319,C02494
+D02289,Maple Water Group - Dispatch Plus,Solution Fit,50500.0,2026-12-08T12:00:00Z,,Enterprise,Outbound,Dispatch Plus,2026-06-24,2026-09-14,owner missing,A01963,C03702
+ROW-166,Summit Glass Partners - Dispatch,Proposal,11874.5,2026-12-09T12:00:00Z,Jonas Abara,Mid-Market,Content Syndication,Dispatch,2026-09-11,2026-10-13,duplicate deal; company name variant,ROW-166,C00782
+D02409,Falcon Plumbing Group - Dispatch Plus,Solution Fit,155200.0,2026-12-03T12:00:00Z,Wes Fontaine,Enterprise,Events,Dispatch Plus,2026-07-23,2026-10-21,,A02041,C03860
+ROW-168,Alder Roofing Group - Dispatch Plus,Solution Fit,120800.0,2026-12-25T12:00:00Z,Kira Kaplan,Enterprise,Events,Dispatch Plus,2026-08-24,2026-10-28,duplicate deal; company name variant,ROW-168,C04012
+D02405,Prairie Fire Co - Dispatch Plus,Proposal,46832.5,2027-01-07T12:00:00Z,Wes Fontaine,Enterprise,Paid Search,Dispatch Plus,2026-07-22,2026-10-22,,A00861,C01653
+D02543,Northgate Fire Network - Fleet Suite,Proposal,28660.5,2026-11-17T12:00:00Z,Oscar Varga,Mid-Market,Paid Search,Fleet Suite,2026-08-26,2026-10-28,,A01403,C02644
+ROW-171,Prairie Fire Co - Dispatch Plus,Proposal,46832.5,2027-01-07T12:00:00Z,Wes Fontaine,Enterprise,Paid Search,Dispatch Plus,2026-07-22,2026-10-22,duplicate deal; company name variant,ROW-171,C01653
+D02041,Drift Security Group - Fleet Suite,Solution Fit,192900.0,2026-06-06T12:00:00Z,Felix Kowal,Enterprise,Outbound,Fleet Suite,2026-04-22,2026-10-28,close date in the past,A01781,C03365
+D02375,Drift Refrigeration Systems - Fleet Suite,Solution Fit,181700.0,2026-11-13T12:00:00Z,Felix Kowal,Enterprise,Webinar,Fleet Suite,2026-07-16,2026-10-28,,A02021,C03819
+D02436,Silver Refrigeration Partners - Dispatch Plus,Negotiation,72300.0,2026-11-17T12:00:00Z,Samir Nakamura,Enterprise,Paid Search,Dispatch Plus,2026-07-31,2026-10-27,,A02057,C03889
+D02318,Iron Security Network - Fleet Suite,Solution Fit,70500.0,2026-11-02T12:00:00Z,Samir Nakamura,Enterprise,Outbound,Fleet Suite,2026-07-02,2026-10-28,,A01984,C03748
+D02694,Northgate Solar Solutions - Fleet Suite,Solution Fit,70900.0,2026-11-30T12:00:00Z,Oscar Varga,Mid-Market,Outbound,Fleet Suite,2026-09-29,2026-10-27,,A02236,C04223
+D02794,Vista Water Services - Dispatch Plus,Discovery,15700.0,2027-01-18T12:00:00Z,Chloe Okafor,Mid-Market,Outbound,Dispatch Plus,2026-10-23,2026-10-28,date in US format,A02303,C04353
+D02598,Orchard Landscaping Co - Dispatch Plus,Solution Fit,48300.0,2027-03-08T12:00:00Z,Samir Nakamura,Enterprise,Content Syndication,Dispatch Plus,2026-09-07,2026-10-19,,A02167,C04098
+D02721,Falcon Electric Systems - Fleet Suite,Discovery,103100.0,2027-01-19T12:00:00Z,Samir Nakamura,Enterprise,Events,Fleet Suite,2026-10-06,2026-10-26,,A02247,C04243
+D02587,Copper Elevator Systems - Fleet Suite,Discovery,61400.0,2026-11-18T12:00:00Z,Bruno Sato,Mid-Market,Organic Search,Fleet Suite,2026-09-07,2026-10-16,stage not in the pipeline (Demo),A01244,C02352
+D02366,Ridge Electric Network - Dispatch,Negotiation,17852.5,2026-07-21T12:00:00Z,,Mid-Market,Outbound,Dispatch,2026-07-14,2026-10-05,owner missing; close date in the past,A02014,C03804
+D02697,Timber Solar Partners - Dispatch,Solution Fit,5900.0,2026-11-20T12:00:00Z,Umar Greer,SMB,Partner Referral,Dispatch,2026-09-30,2026-10-20,,A01667,C03150
+D02408,Quarry Plumbing Network - Dispatch,Solution Fit,21000.0,2026-10-26T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch,2026-07-22,2026-10-28,close date in the past,A02040,C03858
+D02411,Maple Telecom Network - Dispatch,Negotiation,15124.0,2026-11-16T12:00:00Z,Bruno Sato,Mid-Market,Partner Referral,Dispatch,2026-07-23,2026-10-19,amount stored as text,A00851,C01634
+D02604,Alder Refrigeration Group - Dispatch Plus,Solution Fit,21700.0,2026-11-02T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch Plus,2026-09-07,2026-10-22,date in US format,A02171,C04106
+D02490,Drift Pest Group - Dispatch Plus,Proposal,24735.0,2026-11-23T12:00:00Z,Chloe Okafor,Mid-Market,Organic Search,Dispatch Plus,2026-08-13,2026-10-22,,A02095,C03964
+D02324,Tidewater Plumbing Systems - Dispatch,Solution Fit,79200.0,2026-11-16T12:00:00Z,,Enterprise,Paid Social,Dispatch,2026-07-03,2026-10-27,owner missing,A01988,C03754
+D02746,Juniper HVAC Systems - Fleet Suite,Discovery,254800.0,2026-07-29T12:00:00Z,,Enterprise,Organic Search,Fleet Suite,2026-10-12,2026-10-20,owner missing; date in US format; close date in the past,A02268,C04283
+D02321,Northgate HVAC Systems - Fleet Suite,Solution Fit,86200.0,2026-11-30T12:00:00Z,,Enterprise,Outbound,Fleet Suite,2026-07-02,2026-10-27,owner missing,A01986,C03751
+ROW-190,Timber Water Services - Dispatch,Solution Fit,9700.0,2026-11-24T12:00:00Z,Rosa Zamora,SMB,Events,Dispatch,2026-10-16,,duplicate deal; company name variant; email in capitals,ROW-190,C04314
+D02574,Falcon Elevator Network - Fleet Suite,Solution Fit,44200.0,2026-11-30T12:00:00Z,,Mid-Market,Outbound,Fleet Suite,2026-09-02,2026-10-06,email invalid; owner missing,A02151,C04068
+D02647,Summit Glass Solutions - Dispatch Plus,Discovery,99700.0,2027-03-01T12:00:00Z,Samir Nakamura,Enterprise,Outbound,Dispatch Plus,2026-09-16,2026-09-29,,A02204,C04164
+D02423,Juniper Solar Group - Fleet Suite,Solution Fit,39300.0,2027-01-11T12:00:00Z,Kira Kaplan,Enterprise,Partner Referral,Fleet Suite,2026-07-27,2026-10-23,,A01046,C01992
+D02688,Orchard Security Group - Dispatch,Proposal,6264.0,2026-12-31T12:00:00Z,,SMB,Partner Referral,Dispatch,2026-09-28,2026-10-27,owner missing,A01358,C02560
+D02356,Union Roofing Solutions - Dispatch Plus,Proposal,51030.0,2026-11-25T12:00:00Z,Felix Kowal,Enterprise,Paid Search,Dispatch Plus,2026-07-13,2026-10-07,date in US format,A01220,C02311
+D02662,Falcon Plumbing Co - Dispatch Plus,Solution Fit,20700.0,2026-11-20T12:00:00Z,Jonas Abara,Mid-Market,Partner Referral,Dispatch Plus,2026-09-21,2026-10-21,,A02215,C04186
+D02790,Redwood Security Partners - Dispatch Plus,Discovery,97000.0,2027-01-20T12:00:00Z,Wes Fontaine,Enterprise,Organic Search,Dispatch Plus,2026-10-22,2026-10-26,,A02300,C04346
+D02785,Kestrel Solar Works - Fleet Suite,Discovery,144500.0,2027-04-19T12:00:00Z,Wes Fontaine,Enterprise,Organic Search,Fleet Suite,2026-10-21,2026-10-23,,A00280,C00536
+D02217,Yarrow Electric Group - Dispatch Plus,Proposal,46488.0,2026-11-23T12:00:00Z,Wes Fontaine,Enterprise,Partner Referral,Dispatch Plus,2026-06-08,2026-10-21,,A01919,C03623
+D02629,Juniper Fire Group - Dispatch Plus,Negotiation,4042.0,2026-08-06T12:00:00Z,Umar Greer,SMB,Organic Search,Dispatch Plus,2026-09-14,2026-10-22,close date in the past,A02190,C04137
+D02474,Iron Landscaping Works - Dispatch Plus,Discovery,21483.0,2026-07-26T12:00:00Z,,Mid-Market,Outbound,Dispatch Plus,2026-08-10,2026-10-19,owner missing; stage not in the pipeline (Demo); amount stored as text; close date in the past,A02085,C03942
+D02358,Northgate Refrigeration Works - Dispatch Plus,Solution Fit,171500.0,2026-11-02T12:00:00Z,Kira Kaplan,Enterprise,Events,Dispatch Plus,2026-07-13,2026-10-20,,A02010,C03795
+D02696,Alder Glass Systems - Fleet Suite,Discovery,89700.0,2027-01-12T12:00:00Z,Felix Kowal,Enterprise,Events,Fleet Suite,2026-09-30,2026-10-21,,A01130,C02152
+D02093,Iron Security Solutions - Dispatch Plus,Negotiation,82218.5,2026-12-18T12:00:00Z,Samir Nakamura,Enterprise,Paid Social,Dispatch Plus,2026-05-07,2026-10-21,,A01821,C03442
+D02653,Summit Solar Solutions - Dispatch,Proposal,5221.5,2026-09-25T12:00:00Z,Rosa Zamora,SMB,Outbound,Dispatch,2026-09-18,2026-10-19,close date in the past,A02209,C04173
+D02390,Union Facilities Works - Dispatch Plus,Proposal,51858.0,2026-11-11T12:00:00Z,Chloe Okafor,Mid-Market,Paid Search,Dispatch Plus,2026-07-20,2026-10-15,,A01302,C02459
+D02734,Yarrow Electric Works - Dispatch,Proposal,7626.0,2026-11-17T12:00:00Z,,SMB,Outbound,Dispatch,2026-10-08,2026-10-28,owner missing,A02258,C04262
+D02618,Ridge Plumbing Solutions - Fleet Suite,Proposal,0.0,2026-11-16T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Fleet Suite,2026-09-10,2026-10-07,amount is zero,A00702,C01357
+D02809,Lantern Roofing Solutions - Dispatch Plus,Discovery,35200.0,2026-12-22T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch Plus,2026-10-28,,,A00471,C00914
+D02712,Alder Facilities Solutions - Dispatch Plus,Proposal,5272.5,2026-12-31T12:00:00Z,Rosa Zamora,SMB,Content Syndication,Dispatch Plus,2026-10-05,2026-10-27,,A00713,C01379
+D02714,Juniper Elevator Solutions - Dispatch,Solution Fit,47500.0,2027-04-12T12:00:00Z,Wes Fontaine,Enterprise,Content Syndication,Dispatch,2026-10-05,2026-10-28,,A01209,C02288
+D02695,Union Water Works - Dispatch,Discovery,0.0,2026-12-31T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch,2026-09-29,2026-10-28,stage not in the pipeline (PROPOSAL); amount is zero,A02237,C04225
+D02747,Willow Fire Group - Dispatch Plus,Discovery,,2026-11-20T12:00:00Z,Oscar Varga,Mid-Market,Webinar,Dispatch Plus,2026-10-12,2026-10-27,amount missing,A02269,C04285
+D02738,Alder Security Group - Dispatch Plus,Solution Fit,24500.0,2026-12-02T12:00:00Z,Jonas Abara,Mid-Market,Webinar,Dispatch Plus,2026-10-09,2026-10-28,,A02261,C04272
+D02532,Maple Glass Services - Dispatch,Solution Fit,99700.0,2026-12-28T12:00:00Z,,Enterprise,Events,Dispatch,2026-08-24,2026-10-28,owner missing,A02126,C04022
+D02674,Harbor Water Partners - Fleet Suite,Discovery,118700.0,2027-03-18T12:00:00Z,Wes Fontaine,Enterprise,Outbound,Fleet Suite,2026-09-22,2026-10-28,stage not in the pipeline (PROPOSAL),A02222,C04197
+D02303,Timber Refrigeration Systems - Dispatch Plus,Negotiation,71766.0,2026-11-16T12:00:00Z,Samir Nakamura,Enterprise,Outbound,Dispatch Plus,2026-06-26,2026-10-26,,A01973,C03723
+D02594,Orchard Pest Group - Dispatch Plus,Solution Fit,96000.0,2027-01-21T12:00:00Z,Wes Fontaine,Enterprise,Organic Search,Dispatch Plus,2026-09-07,2026-10-20,,A02164,C04092
+D02458,Pioneer Roofing Systems - Dispatch Plus,Negotiation,13559.0,2026-11-02T12:00:00Z,Chloe Okafor,Mid-Market,Paid Search,Dispatch Plus,2026-08-06,2026-10-21,,A02076,C03925
+D02771,Timber Landscaping Systems - Dispatch Plus,Discovery,31300.0,2027-01-12T12:00:00Z,Oscar Varga,Mid-Market,Outbound,Dispatch Plus,2026-10-16,2026-10-22,,A02287,C04319
+D02630,Granite Pest Systems - Dispatch,Solution Fit,32400.0,2026-11-10T12:00:00Z,Bruno Sato,Mid-Market,,Dispatch,2026-09-14,2026-10-19,lead source spelled differently,A02191,C04140
+D02783,Birch Glass Systems - Fleet Suite,Discovery,19600.0,2026-12-21T12:00:00Z,Chloe Okafor,Mid-Market,Organic Search,Fleet Suite,2026-10-21,2026-10-28,,A02295,C04336
+D02749,Kestrel Roofing Systems - Dispatch,Solution Fit,23600.0,2027-01-15T12:00:00Z,Jonas Abara,Mid-Market,Organic Search,Dispatch,2026-10-12,2026-10-20,,A02271,C04288
+ROW-224,Ridge HVAC Co - Fleet Suite,Discovery,389800.0,2027-03-19T12:00:00Z,Samir Nakamura,Enterprise,Paid Search,Fleet Suite,2026-09-22,2026-10-26,duplicate deal; company name variant; email in capitals,ROW-224,C04187
+D02736,Vista Security Network - Fleet Suite,Solution Fit,38000.0,2026-12-14T12:00:00Z,Bruno Sato,Mid-Market,Webinar,Fleet Suite,2026-10-09,2026-10-23,amount stored as text,A02260,C04269
+D02723,Alder Landscaping Systems - Dispatch Plus,Negotiation,18430.0,2026-10-30T12:00:00Z,Imani Whitlock,SMB,Outbound,Dispatch Plus,2026-10-06,2026-10-14,email invalid,A02249,C04246
+D02708,Summit Plumbing Group - Dispatch Plus,Proposal,8736.0,2026-11-05T12:00:00Z,Imani Whitlock,SMB,Paid Search,Dispatch Plus,2026-10-05,2026-10-22,date in US format,A01663,C03143
+D02536,Yarrow Pest Works - Fleet Suite,Solution Fit,41900.0,2027-02-22T12:00:00Z,Kira Kaplan,Enterprise,Outbound,Fleet Suite,2026-08-24,2026-10-26,amount stored as text,A02130,C04028
+D02584,Alder Roofing Partners - Dispatch Plus,Proposal,17568.0,2026-11-10T12:00:00Z,Chloe Okafor,Mid-Market,Outbound,Dispatch Plus,2026-09-04,2026-10-22,,A02157,C04079
+D02556,Iron Facilities Systems - Fleet Suite,Solution Fit,110900.0,2026-12-14T12:00:00Z,Felix Kowal,Enterprise,Paid Social,Fleet Suite,2026-08-31,2026-10-26,,A02142,C04053
+D02757,Alder Glass Services - Dispatch Plus,Solution Fit,26800.0,2026-12-08T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch Plus,2026-10-13,2026-10-19,,A01747,C03297
+D02550,Copper Elevator Co - Fleet Suite,Proposal,72917.0,2026-09-30T12:00:00Z,Felix Kowal,Enterprise,Outbound,Fleet Suite,2026-08-26,2026-10-28,close date in the past,A02138,C04044
+ROW-233,Timber Landscaping Systems - Dispatch Plus,Discovery,31300.0,2027-01-12T12:00:00Z,Oscar Varga,Mid-Market,Outbound,Dispatch Plus,2026-10-16,2026-10-22,duplicate deal; company name variant; email in capitals,ROW-233,C04319
+D02679,Quarry Plumbing Co - Dispatch Plus,Discovery,107600.0,2027-01-05T12:00:00Z,Samir Nakamura,Enterprise,Outbound,Dispatch Plus,2026-09-23,2026-10-28,amount stored as text,A02227,C04206
+D02651,Timber Water Partners - Dispatch,Solution Fit,27300.0,2026-12-09T12:00:00Z,Bruno Sato,Mid-Market,Partner Referral,Dispatch,2026-09-18,2026-10-20,amount stored as text,A02208,C04172
+D02702,Birch HVAC Co - Dispatch Plus,Discovery,73700.0,2027-01-28T12:00:00Z,Felix Kowal,Enterprise,Outbound,Dispatch Plus,2026-10-01,2026-10-28,email invalid; date in US format,A01148,C02186
+D02668,Cobalt Fire Partners - Dispatch,Discovery,31600.0,2026-12-03T12:00:00Z,Oscar Varga,Mid-Market,Organic Search,Dispatch,2026-09-22,2026-10-22,stage not in the pipeline (contract sent),A02218,C04192
+D02515,Willow Roofing Co - Fleet Suite,Proposal,83356.5,2026-08-22T12:00:00Z,Kira Kaplan,Enterprise,Organic Search,Fleet Suite,2026-08-19,2026-10-07,close date in the past,A02112,C03996
+D02692,Alder Facilities Co - Dispatch,Proposal,3663.0,2026-12-31T12:00:00Z,Rosa Zamora,SMB,Events,Dispatch,2026-09-29,2026-10-21,,A02234,C04219
+D02483,Ember Fire Services - Fleet Suite,Negotiation,47242.0,2026-11-04T12:00:00Z,Oscar Varga,Mid-Market,Partner Referral,Fleet Suite,2026-08-12,2026-10-23,,A02091,C03956
+D02727,Iron Telecom Network - Dispatch Plus,Discovery,50900.0,2027-01-11T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch Plus,2026-10-07,2026-10-23,,A02253,C04254
+D02230,Maple Glass Co - Dispatch Plus,Proposal,107920.0,2026-12-11T12:00:00Z,Samir Nakamura,Enterprise,Organic Search,Dispatch Plus,2026-06-09,2026-10-22,,A00652,C01261
+D02462,Granite Pest Group - Dispatch Plus,Proposal,50084.0,2027-01-18T12:00:00Z,Samir Nakamura,Enterprise,Organic Search,Dispatch Plus,2026-08-07,2026-10-23,date in US format,A01014,C01930
+D02275,Zenith Elevator Partners - Dispatch,Negotiation,14670.0,2026-10-27T12:00:00Z,Oscar Varga,Mid-Market,Partner Referral,Dispatch,2026-06-22,2026-10-28,close date in the past,A01954,C03690
+D02559,Harbor HVAC Partners - Dispatch,Solution Fit,3500.0,2026-12-31T12:00:00Z,Quinn Novak,SMB,Events,Dispatch,2026-08-31,2026-10-20,amount stored as text,A00890,C01701
+D02786,Tidewater Elevator Solutions - Dispatch Plus,Discovery,12100.0,2026-11-26T12:00:00Z,Quinn Novak,SMB,Outbound,Dispatch Plus,2026-10-21,2026-10-26,,A02192,C04144
+D02395,Falcon Pest Co - Dispatch,Negotiation,51337.5,2026-11-09T12:00:00Z,Bruno Sato,Mid-Market,Events,Dispatch,2026-07-20,2026-10-26,,A02029,C03834
+D02792,Northgate Refrigeration Network - Dispatch Plus,Discovery,18900.0,2026-11-20T12:00:00Z,Imani Whitlock,SMB,Events,Dispatch Plus,2026-10-23,,,A02302,C04351
+D02791,Ridge Telecom Co - Dispatch,Discovery,59700.0,2027-02-15T12:00:00Z,Jonas Abara,Mid-Market,,Dispatch,2026-10-22,2026-10-26,lead source spelled differently,A02301,C04348
+ROW-250,Redwood Glass Partners - Dispatch,Proposal,5723.0,2026-12-31T12:00:00Z,Imani Whitlock,SMB,Organic Search,Dispatch,2026-09-21,2026-10-27,duplicate deal; company name variant,ROW-250,C04179
+D02541,Iron Elevator Works - Dispatch,Negotiation,23112.0,2026-11-17T12:00:00Z,Jonas Abara,Mid-Market,Events,Dispatch,2026-08-25,2026-10-16,,A02134,C04034
+D02340,Kestrel Landscaping Systems - Fleet Suite,Solution Fit,391700.0,2026-11-11T12:00:00Z,Samir Nakamura,Enterprise,Outbound,Fleet Suite,2026-07-06,2026-10-21,date in US format,A02001,C03780
+D02429,Summit Water Services - Fleet Suite,Negotiation,,2026-11-09T12:00:00Z,Chloe Okafor,Mid-Market,Events,Fleet Suite,2026-07-28,2026-10-21,amount missing,A00685,C01326
+D02779,Kestrel Electric Solutions - Fleet Suite,Discovery,11700.0,2026-12-16T12:00:00Z,Rosa Zamora,SMB,Outbound,Fleet Suite,2026-10-20,,,A02291,C04327
+D02564,Juniper Fire Works - Dispatch,Proposal,8640.0,2026-10-27T12:00:00Z,Umar Greer,SMB,Outbound,Dispatch,2026-08-31,2026-10-01,close date in the past,A00630,C01219
+D02751,Union HVAC Group - Dispatch Plus,Solution Fit,35300.0,2026-12-18T12:00:00Z,,Mid-Market,Paid Search,Dispatch Plus,2026-10-12,2026-10-28,owner missing,A00791,C01517
+D02743,Union Telecom Systems - Fleet Suite,Discovery,75200.0,2027-01-04T12:00:00Z,Jonas Abara,Mid-Market,Outbound,Fleet Suite,2026-10-09,2026-10-15,,A02265,C04279
+D02713,Orchard Plumbing Systems - Dispatch Plus,Solution Fit,,2026-10-28T12:00:00Z,Umar Greer,SMB,Paid Social,Dispatch Plus,2026-10-05,2026-10-22,amount missing,A02243,C04236
+D02773,Prairie Refrigeration Group - Dispatch,Discovery,21500.0,2026-12-14T12:00:00Z,Jonas Abara,Mid-Market,Paid Social,Dispatch,2026-10-19,2026-10-19,date in US format,A01362,C02567
+D02481,Union Pest Systems - Dispatch Plus,Solution Fit,33100.0,2026-11-04T12:00:00Z,Kira Kaplan,Enterprise,Outbound,Dispatch Plus,2026-08-11,2026-10-27,,A00745,C01435
+D02729,Ridge HVAC Network - Fleet Suite,Discovery,142300.0,2026-12-16T12:00:00Z,,Enterprise,Organic Search,Fleet Suite,2026-10-08,2026-10-28,owner missing,A02254,C04255
+D02766,Redwood Security Systems - Dispatch,Discovery,14600.0,2026-12-07T12:00:00Z,Umar Greer,SMB,Events,Dispatch,2026-10-15,2026-10-21,,A02282,C04309
+D02664,Ridge HVAC Co - Fleet Suite,Discovery,389800.0,2027-03-19T12:00:00Z,Samir Nakamura,Enterprise,Paid Search,Fleet Suite,2026-09-22,2026-10-26,,A02216,C04187
+D02775,Vista Elevator Works - Dispatch Plus,Solution Fit,7000.0,2026-11-13T12:00:00Z,Umar Greer,SMB,Organic Search,Dispatch Plus,2026-10-19,,,A02289,C04323
+D02802,Timber Plumbing Solutions - Dispatch,Discovery,7100.0,2026-12-14T12:00:00Z,Imani Whitlock,SMB,Outbound,Dispatch,2026-10-26,,,A02307,C04359
+D02777,Drift Glass Group - Dispatch,Discovery,8200.0,2026-12-09T12:00:00Z,Quinn Novak,SMB,Organic Search,Dispatch,2026-10-20,2026-10-26,,A02290,C04326
+D02297,Prairie Electric Co - Dispatch Plus,Solution Fit,183700.0,2026-11-02T12:00:00Z,Kira Kaplan,Enterprise,Organic Search,Dispatch Plus,2026-06-26,2026-10-27,,A01969,C03715
+D02752,Cobalt Water Network - Dispatch,Solution Fit,20500.0,2026-12-31T12:00:00Z,,Mid-Market,Outbound,Dispatch,2026-10-12,2026-10-28,owner missing,A02272,C04289
+D02657,Redwood Glass Partners - Dispatch,Proposal,5723.0,2026-12-31T12:00:00Z,Imani Whitlock,SMB,Organic Search,Dispatch,2026-09-21,2026-10-27,,A02212,C04179
+D02701,Prairie Roofing Network - Fleet Suite,Solution Fit,87900.0,2026-12-07T12:00:00Z,Jonas Abara,Mid-Market,Outbound,Fleet Suite,2026-10-01,2026-10-23,,A02239,C04228
+D02566,Timber Glass Works - Dispatch,Negotiation,19479.0,2026-11-10T12:00:00Z,Chloe Okafor,Mid-Market,Paid Search,Dispatch,2026-09-01,2026-10-22,,A02149,C04064
+ROW-272,Cobalt Roofing Network - Dispatch,Solution Fit,5700.0,2026-11-16T12:00:00Z,Rosa Zamora,SMB,Content Syndication,Dispatch,2026-10-05,2026-10-28,duplicate deal; company name variant,ROW-272,C04233
+D02193,Juniper Landscaping Solutions - Fleet Suite,Solution Fit,87800.0,2026-12-28T12:00:00Z,Felix Kowal,Enterprise,,Fleet Suite,2026-06-01,2026-08-18,lead source spelled differently,A01903,C03593
+D02420,Pioneer Plumbing Works - Dispatch Plus,Proposal,92935.5,2026-12-18T12:00:00Z,Felix Kowal,Enterprise,Webinar,Dispatch Plus,2026-07-27,2026-10-26,,A02048,C03874
+D02378,Yarrow Pest Group - Dispatch Plus,Proposal,11584.0,2026-12-31T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch Plus,2026-07-16,2026-10-20,,A01601,C03021
+D02562,Northgate Plumbing Works - Dispatch,Solution Fit,69100.0,2026-12-14T12:00:00Z,,Enterprise,Events,Dispatch,2026-08-31,2026-10-19,owner missing,A02146,C04059
+ROW-277,Willow Refrigeration Works - Dispatch Plus,Solution Fit,300700.0,2026-11-09T12:00:00Z,Kira Kaplan,Enterprise,Paid Search,Dispatch Plus,2026-07-06,2026-10-16,duplicate deal; company name variant; email in capitals,ROW-277,C03058
+D02643,Harbor Security Services - Fleet Suite,Discovery,209200.0,2027-03-01T12:00:00Z,Samir Nakamura,Enterprise,,Fleet Suite,2026-09-16,2026-10-22,lead source spelled differently,A02200,C04156
+D02774,Harbor Solar Partners - Dispatch Plus,Solution Fit,8200.0,2026-11-27T12:00:00Z,Rosa Zamora,SMB,Paid Search,Dispatch Plus,2026-10-19,2026-10-26,amount stored as text,A02288,C04322
+ROW-280,Union Security Partners - Dispatch,Discovery,7700.0,2026-11-16T12:00:00Z,Umar Greer,SMB,Organic Search,Dispatch,2026-10-07,2026-10-26,duplicate deal; company name variant; email in capitals,ROW-280,C04250
+D02422,Kestrel Refrigeration Network - Dispatch Plus,Solution Fit,131500.0,2026-06-27T12:00:00Z,,Enterprise,Events,Dispatch Plus,2026-07-27,2026-10-27,owner missing; amount stored as text; close date in the past,A01117,C02132
+D02750,Juniper Telecom Network - Dispatch Plus,Proposal,7320.0,2026-11-09T12:00:00Z,Imani Whitlock,SMB,Events,Dispatch Plus,2026-10-12,2026-10-27,,A01466,C02758
+D02796,Alder HVAC Group - Fleet Suite,Discovery,49800.0,2026-12-24T12:00:00Z,Bruno Sato,Mid-Market,Events,Fleet Suite,2026-10-26,,amount stored as text,A01650,C03117
+D02772,Maple Pest Network - Dispatch,Discovery,0.0,2026-11-12T12:00:00Z,Quinn Novak,SMB,Organic Search,Dispatch,2026-10-19,2026-10-28,amount is zero,A00675,C01305
+D02770,Ember Roofing Group - Dispatch Plus,Discovery,37500.0,2026-06-13T12:00:00Z,Chloe Okafor,Mid-Market,Events,Dispatch Plus,2026-10-16,2026-10-23,close date in the past,A02286,C04316
+D02755,Redwood Elevator Co - Fleet Suite,Discovery,,2027-04-07T12:00:00Z,Wes Fontaine,Enterprise,Outbound,Fleet Suite,2026-10-13,2026-10-27,amount missing,A01366,C02573
+D02731,Prairie Security Partners - Fleet Suite,Discovery,40900.0,2026-12-07T12:00:00Z,Chloe Okafor,Mid-Market,,Fleet Suite,2026-10-08,2026-10-22,lead source spelled differently,A02256,C04258
+D02616,Redwood Elevator Partners - Fleet Suite,Discovery,130700.0,2027-02-01T12:00:00Z,,Enterprise,Webinar,Fleet Suite,2026-09-10,2026-10-26,owner missing; stage not in the pipeline (PROPOSAL),A00976,C01856
+D02733,Maple Glass Network - Dispatch,Solution Fit,24500.0,2026-08-12T12:00:00Z,Chloe Okafor,Mid-Market,Outbound,Dispatch,2026-10-08,2026-10-28,close date in the past,A01313,C02480
+D02480,Copper Plumbing Solutions - Dispatch,Solution Fit,67700.0,2026-12-10T12:00:00Z,Kira Kaplan,Enterprise,Paid Social,Dispatch,2026-08-11,2026-10-27,,A02090,C03953
+ROW-291,Yarrow Roofing Works - Dispatch Plus,Proposal,84545.0,2026-12-31T12:00:00Z,Kira Kaplan,Enterprise,Events,Dispatch Plus,2026-07-16,2026-10-13,duplicate deal; company name variant; email in capitals,ROW-291,C02517
+ROW-292,Timber Pest Solutions - Fleet Suite,Solution Fit,183800.0,2026-12-15T12:00:00Z,Kira Kaplan,Enterprise,Organic Search,Fleet Suite,2026-08-24,2026-10-28,duplicate deal; company name variant,ROW-292,C03182
+D02631,Pioneer Solar Co - Dispatch,Negotiation,3360.0,2026-10-27T12:00:00Z,Imani Whitlock,SMB,Paid Search,Dispatch,2026-09-14,2026-10-27,amount stored as text; close date in the past,A01647,C03111
+D02183,Pioneer Water Group - Fleet Suite,Proposal,85832.5,2026-11-09T12:00:00Z,Kira Kaplan,Enterprise,Outbound,Fleet Suite,2026-05-28,2026-10-27,,A00657,C01272
+D02186,Summit Pest Partners - Dispatch Plus,Negotiation,21338.0,2026-10-28T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch Plus,2026-05-29,2026-10-27,,A01898,C03584
+D02699,Falcon Pest Group - Dispatch Plus,Solution Fit,28200.0,2026-12-17T12:00:00Z,Bruno Sato,Mid-Market,Outbound,Dispatch Plus,2026-10-01,,,A00326,C00631
+D02563,Ridge Fire Works - Dispatch Plus,Solution Fit,140400.0,2027-03-08T12:00:00Z,Wes Fontaine,Enterprise,Outbound,Dispatch Plus,2026-08-31,2026-10-27,amount stored as text,A02147,C04060
+ROW-298,Falcon Water Partners - Dispatch,Discovery,14700.0,2027-02-01T12:00:00Z,Oscar Varga,Mid-Market,Webinar,Dispatch,2026-10-26,,duplicate deal; company name variant,ROW-298,C02663
+D02650,Willow Facilities Services - Fleet Suite,Discovery,0.0,2026-06-07T12:00:00Z,Kira Kaplan,Enterprise,Partner Referral,Fleet Suite,2026-09-18,2026-10-27,amount is zero; close date in the past,A02207,C04169
+D02800,Pioneer Fire Systems - Fleet Suite,Discovery,34300.0,2027-03-26T12:00:00Z,Bruno Sato,Mid-Market,Events,Fleet Suite,2026-10-26,,,A02305,C04356

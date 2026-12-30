@@ -1,0 +1,201 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.tl{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-lg)}
+.tl h1{font:400 var(--cds-font-size-title)/1.2 var(--font-anthropic-serif);margin:0}
+.tl h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0;line-height:1.3}
+.tl p{margin:0;font-size:var(--cds-font-size-body);line-height:1.5}
+.tl .mut{color:var(--color-fg-muted)}
+.tl .cap{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.45}
+.tl .bar{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);align-items:center;justify-content:space-between}
+.tl .tabs{display:flex;flex-wrap:wrap;gap:4px}
+.tl .tabs button{font:inherit;font-size:var(--cds-font-size-body);background:none;border:0;border-bottom:2px solid transparent;color:var(--color-fg-muted);padding:6px 10px;cursor:pointer}
+.tl .tabs button[aria-selected="true"]{color:var(--color-fg);border-bottom-color:var(--color-fg)}
+.tl .tabs button:focus-visible{outline:2px solid var(--color-fg);outline-offset:-2px}
+.tl .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
+.tl .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-sm);min-width:0}
+.tl .k{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.tl .v{font:400 28px/1.15 var(--font-anthropic-serif);font-variant-numeric:tabular-nums}
+.tl .good{color:var(--color-ok)}.tl .bad{color:var(--color-bad)}
+.tl .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:var(--cds-gap-lg)}
+.tl .wide{grid-column:1/-1}
+.tl section{display:flex;flex-direction:column;gap:var(--cds-gap-lg)}
+.tl section[hidden]{display:none}
+.tl .ch{position:relative;min-height:230px}
+.tl .ch.sm{min-height:170px}
+.tl .ch svg{display:block;width:100%}
+.tl .ch text{font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-caption);fill:var(--cds-text-secondary)}
+.tl .ch text.val{fill:var(--color-fg)}
+.tl .ch text.halo{stroke:var(--color-panel);stroke-width:4px;paint-order:stroke}
+.tl .lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:6px}
+.tl .lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.tl .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:6px 9px;font-size:var(--cds-font-size-caption);line-height:1.45;white-space:pre-line;z-index:3;max-width:220px}
+.tl .scroll{overflow-x:auto}
+.tl table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.tl th,.tl td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.tl th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.tl th:first-child,.tl td:first-child,.tl .l{text-align:left}
+@media print{.tl section{break-before:page}}
+</style>
+<div class="tl">
+<header>
+<h1 id="title">Tallowmere sales performance</h1>
+<p class="mut">Tallowmere Systems is a simulated company and all of its data is generated. Figures run to 28 October 2026.</p>
+</header>
+<p id="headline">In Q3 2026 the company created <b data-draw="fact" data-source="facts" data-field="created" data-row="0" data-fmt="usd">—</b> of pipeline, the most of any quarter in the data, and booked <b data-draw="fact" data-source="facts" data-field="booked" data-row="0" data-fmt="usd">—</b> against a <b data-draw="fact" data-source="facts" data-field="target" data-row="0" data-fmt="usd">—</b> target. Only <b data-draw="fact" data-source="facts" data-field="same_q" data-row="0" data-fmt="pct1">—</b> of that pipeline was won within the quarter.</p>
+<div class="bar">
+<div class="tabs" role="tablist" aria-label="Views">
+<button role="tab" data-tab="pipeline" aria-selected="true">Pipeline health</button>
+<button role="tab" data-tab="conversion" aria-selected="false">Conversion</button>
+<button role="tab" data-tab="productivity" aria-selected="false">Seller productivity</button>
+<button role="tab" data-tab="quota" aria-selected="false">Quota attainment</button>
+<button role="tab" data-tab="sources" aria-selected="false">Lead sources</button>
+</div>
+<label class="cap">Quarter <select class="dash-select" data-draw="quarter" aria-label="Quarter" data-source="kpi"></select></label>
+</div>
+<div class="kpis" data-draw="tiles" data-source="kpi_view" id="kpi-tiles"></div>
+
+<section id="pipeline">
+<div class="grid">
+<div class="card wide" id="created-card" data-embeddable><h2>Pipeline created reached a record, mostly in Enterprise</h2><p class="cap">Value of new deals by the quarter they were created. 2026 Q4 covers four weeks.</p><div class="ch" data-draw="created" data-source="created"></div></div>
+<div class="card" id="stall-card" data-embeddable><h2>Enterprise deals now sit in Solution Fit</h2><p class="cap">Share of Enterprise deals still in Solution Fit after 50 days, by the quarter they entered it. 2026 Q3 covers entries up to 8 September.</p><div class="ch" data-draw="stall" data-source="stall"></div></div>
+<div class="card" id="weekly-card" data-embeddable><h2>Open pipeline by stage, week by week</h2><p class="cap">Open deals at each weekly snapshot of the selected quarter.</p><div class="ch" data-draw="weekly" data-source="weekly"></div></div>
+</div>
+</section>
+
+<section id="conversion" hidden>
+<div class="grid">
+<div class="card" id="events-card" data-embeddable><h2>Events deals created since April win half as often</h2><p class="cap">Win rate of deals that have closed, by when they were created. Number of closed deals in brackets.</p><div class="ch sm" data-draw="events" data-source="events"></div></div>
+<div class="card" id="winrate-card" data-embeddable><h2>Win rate by quarter closed</h2><p class="cap">Won deals as a share of won plus lost. Enterprise closes about 50 deals a quarter, so it swings.</p><div class="ch" data-draw="winrate" data-source="closed"></div></div>
+<div class="card" id="response-card" data-embeddable><h2>SMB leads wait over a day for a first reply since January</h2><p class="cap">Median hours from lead arrival to first response, by month.</p><div class="ch" data-draw="response" data-source="response"></div></div>
+<div class="card" id="leadconv-card" data-embeddable><h2>And fewer SMB leads become deals</h2><p class="cap">Share of leads that became a deal within 45 days, by month. Later months are too recent to judge.</p><div class="ch" data-draw="leadconv" data-source="response"></div></div>
+<div class="card wide" id="funnel-card" data-embeddable><h2>Stage conversion in the selected quarter</h2><p class="cap">Of the deals that left each stage in the quarter, the share that moved forward, against the four quarters before.</p><div class="ch sm" data-draw="funnel" data-source="conv"></div></div>
+</div>
+</section>
+
+<section id="productivity" hidden>
+<div class="grid">
+<div class="card wide" id="seller-card" data-embeddable><h2>Sellers in the selected quarter</h2><p class="cap">Most Enterprise sellers close fewer than 20 deals a quarter, so one quarter says little about one person.</p><div class="scroll"><table data-source="seller_view" data-row-key="seller_name,quarter_id"><thead><tr><th data-field="seller_name">Seller</th><th class="l" data-field="segment">Team</th><th data-field="bookings_usd">Bookings</th><th data-field="won">Won</th><th data-field="closed">Closed</th><th data-field="win_rate">Win rate</th><th data-field="discount_rate">Discount on wins</th><th data-field="activities_per_week">Activities a week</th><th data-field="open_deals">Open deals</th></tr></thead><tbody data-draw="sellers"></tbody></table></div></div>
+<div class="card" id="discount-card" data-embeddable><h2>Discounts stepped up in Q3 2026</h2><p class="cap">Average discount on deals priced in each quarter, whether won, lost or still open.</p><div class="ch" data-draw="discount" data-source="discount"></div></div>
+<div class="card" id="activity-card" data-embeddable><h2>Activity per seller has risen</h2><p class="cap">Logged calls, emails and meetings per seller and week worked.</p><div class="ch" data-draw="activity" data-source="sellers"></div></div>
+</div>
+</section>
+
+<section id="quota" hidden>
+<div class="grid">
+<div class="card wide" id="target-card" data-embeddable><h2>Bookings have stayed flat while the target kept rising</h2><p class="cap">Bar: bookings. Line mark: company target. 2026 Q4 covers four weeks.</p><div class="ch" data-draw="target" data-source="kpi"></div></div>
+<div class="card" id="team-card" data-embeddable><h2>Enterprise is furthest from quota</h2><p class="cap">Team bookings as a share of team quota, closed quarters.</p><div class="ch" data-draw="teams" data-source="sellers"></div></div>
+<div class="card" id="attain-card" data-embeddable><h2>Quota attainment by seller</h2><p class="cap">Selected quarter. The line marks 100%.</p><div class="ch" data-draw="attain" data-source="sellers"></div></div>
+</div>
+</section>
+
+<section id="sources" hidden>
+<div class="grid">
+<div class="card" id="srcrev-card" data-embeddable><h2>Outbound and Partner Referral bring in the most revenue</h2><p class="cap">Revenue won, October 2024 to 28 October 2026.</p><div class="ch" data-draw="srcrev" data-source="sources"></div></div>
+<div class="card" id="srcret-card" data-embeddable><h2>Retention differs little between sources</h2><p class="cap">Gross revenue retention at renewal, same order. Number of renewals in brackets. Gaps this size are within the noise.</p><div class="ch" data-draw="srcret" data-source="sources"></div></div>
+<div class="card wide" id="srctab-card"><h2>Lead source ranking</h2><p class="cap">Outbound has no leads and Organic Search has no campaign cost, so those cells are blank. Campaign cost excludes salaries.</p><div class="scroll"><table data-source="sources" data-row-key="source"><thead><tr><th data-field="source">Source</th><th data-field="revenue_usd">Revenue won</th><th data-field="won">Won</th><th data-field="win_rate">Win rate</th><th data-field="leads">Leads</th><th data-field="revenue_per_lead">Revenue per lead</th><th data-field="campaign_usd">Campaign cost</th><th data-field="gross_retention">Retention</th><th data-field="retention_rank">Retention rank</th><th data-field="renewals">Renewals</th></tr></thead><tbody data-draw="srctab"></tbody></table></div></div>
+</div>
+</section>
+</div>
+<script>
+const SEG=['SMB','Mid-Market','Enterprise'], STG=[['S1','Discovery'],['S2','Solution Fit'],['S3','Proposal'],['S4','Negotiation']];
+const usd=v=>v==null?'':(Math.abs(v)>=1e6?'$'+(v/1e6).toFixed(2)+'M':Math.abs(v)>=1e3?'$'+Math.round(v/1e3)+'K':'$'+Math.round(v));
+const pct=v=>v==null?'':Math.round(v*100)+'%', pct1=v=>v==null?'':(v*100).toFixed(1)+'%', num=v=>v==null?'':d3.format(',')(v), one=v=>v==null?'':v.toFixed(1);
+const tick=f=>v=>f(v).replace(/\.00(?=M)/,'').replace(/(\.\d)0(?=M)/,'$1');
+const F={usd,pct,pct1,num,one}, ql=q=>q.slice(0,4)+' '+q.slice(4);
+const toNum=rs=>rs.map(r=>{const o={};for(const k in r)o[k]=r[k]!==null&&r[k]!==''&&isFinite(r[k])?+r[k]:r[k]===''?null:r[k];return o});
+let Q='2026Q3';
+
+dash.calc('facts',{inputs:['kpi'],title:'Q3 2026 headline figures',description:'Pipeline created, bookings, target and the share of pipeline won inside the quarter, for 2026 Q3.',
+ fn:(kpi)=>{const r=kpi.find(k=>k.quarter_id==='2026Q3');return [{created:+r.pipeline_created_usd,booked:+r.bookings_usd,target:+r.target_usd,same_q:r.won_same_quarter_usd/r.pipeline_created_usd}]}});
+dash.calc('kpi_view',{inputs:['kpi'],title:'KPI tiles with change on the quarter before',description:'Each KPI by quarter, with its change from the previous quarter.',
+ fn:(kpi)=>kpi.map((r,i)=>{const p=kpi[i-1],o={quarter_id:r.quarter_id};
+  for(const k of ['bookings_usd','attainment','pipeline_created_usd','win_rate','coverage_wk4','median_cycle_days']){o[k]=+r[k];o[k+'_chg']=p?r[k]-p[k]:null}return o})});
+dash.calc('seller_view',{inputs:['sellers'],title:'Sellers with win rate',description:'Seller results for the quarter chosen on the page, with win rate as won over closed deals.',
+ fn:(sellers)=>sellers.map(s=>({...s,win_rate:+s.closed?s.won/s.closed:null}))});
+
+const ok=(el,id)=>{const d=dash.data(id);if(d.status!=='ok'){el.textContent=d.status==='error'?'This chart could not load its data.':'—';return null}return toNum(d.data)};
+dash.draw('fact',el=>{const r=ok(el,'facts');if(r)el.textContent=F[el.dataset.fmt](r[0][el.dataset.field])});
+const REDRAW=['tiles','weekly','funnel','sellers','attain'];
+dash.draw('quarter',sel=>{const d=dash.data('kpi');sel.replaceChildren(...(d.status==='ok'?d.data:[]).map(r=>new Option(ql(r.quarter_id)+(r.status==='live'?' (to 28 Oct)':''),r.quarter_id)));sel.value=Q;
+ sel.onchange=()=>{Q=sel.value;REDRAW.forEach(n=>dash.draw(n))}});
+dash.draw('tiles',el=>{const r=ok(el,'kpi_view');if(!r)return;const x=r.find(k=>k.quarter_id===Q);
+ const T=[['Bookings','bookings_usd',usd,1],['Target attainment','attainment',pct1,1],['Pipeline created','pipeline_created_usd',usd,1],['Win rate','win_rate',pct1,1],['Week-4 pipeline coverage','coverage_wk4',v=>v.toFixed(1)+'x',1],['Median sales cycle','median_cycle_days',v=>v+' days',-1]];
+ el.replaceChildren(...T.map(([n,k,f,dir])=>{const c=document.createElement('div');c.className='card';
+  const a=document.createElement('div');a.className='k';a.textContent=n;const v=document.createElement('div');v.className='v';v.textContent=f(x[k]);
+  v.dataset.source='kpi_view';v.dataset.field=k;v.dataset.where='quarter_id='+Q;
+  const g=x[k+'_chg'],s=document.createElement('div');s.className='k';
+  if(g!=null&&Q!=='2026Q4'){const t=k==='attainment'||k==='win_rate'?(g*100).toFixed(1)+' pts':k==='coverage_wk4'?g.toFixed(1)+'x':k==='median_cycle_days'?g+' days':usd(g).replace('$-','-$');
+   const b=document.createElement('span');b.className=Math.abs(g)<1e-9?'':(g*dir>0?'good':'bad');b.textContent=(g>0?'+':'')+t;s.append(b,' on the quarter before')}else s.textContent=Q==='2026Q4'?'First four weeks':'First quarter in the data';
+  c.append(a,v,s);return c}))});
+
+/* chart helpers */
+function base(el,h,legend){el.replaceChildren();if(legend){const l=document.createElement('div');l.className='lg';legend.forEach(([n,c])=>{const s=document.createElement('span'),i=document.createElement('i');i.style.background=c;s.append(i,n);l.append(s)});el.append(l)}
+ const w=Math.max(el.clientWidth,260),svg=d3.select(el).append('svg').attr('viewBox',`0 0 ${w} ${h}`).attr('height',h).attr('role','img');
+ const card=el.closest('.card');svg.attr('aria-label',card?card.querySelector('h2')?.textContent||'Chart':'Chart');
+ const tip=d3.select(el).append('div').attr('class','tip').attr('hidden',true);
+ const show=(e,t)=>{tip.attr('hidden',null).text(t);const b=el.getBoundingClientRect(),n=tip.node();let x=e.clientX-b.left+12,y=e.clientY-b.top+12;if(x+n.offsetWidth>el.clientWidth)x=Math.max(0,x-n.offsetWidth-24);if(y+n.offsetHeight>el.clientHeight)y=Math.max(0,y-n.offsetHeight-24);tip.style('left',x+'px').style('top',y+'px')};
+ return {w,h,svg,show,hide:()=>tip.attr('hidden',true)}}
+function yAxis(c,y,fmt,l,r){y.ticks(4).forEach(t=>{c.svg.append('line').attr('x1',l).attr('x2',c.w-r).attr('y1',y(t)).attr('y2',y(t)).style('stroke','var(--cds-chart-grid)');c.svg.append('text').attr('x',l-6).attr('y',y(t)+4).attr('text-anchor','end').text(tick(fmt)(t))})}
+const thin=(a,w)=>{const s=Math.ceil(a.length*52/w);return a.filter((_,i)=>(a.length-1-i)%s===0)};
+function xLab(c,x,dom,f,pos){const s=thin(dom,c.w-60);dom.forEach(d=>{if(s.includes(d))c.svg.append('text').attr('x',pos(d)).attr('y',c.h-6).attr('text-anchor','middle').text(f(d))})}
+function stacked(el,cats,keys,get,fmt,lab,tipHead,total){const c=base(el,260,keys.map((k,i)=>[k,dash.colors[i]])),l=48,r=6,x=d3.scaleBand(cats,[l,c.w-r]).padding(.28),
+ y=d3.scaleLinear([0,d3.max(cats,q=>d3.sum(keys,k=>get(q,k)))*1.08],[c.h-26,14]);yAxis(c,y,fmt,l,r);
+ cats.forEach(q=>{let b=0;keys.forEach((k,i)=>{const v=get(q,k);if(!v)return;const y1=y(b+v),h=y(b)-y1;c.svg.append('rect').attr('x',x(q)).attr('width',x.bandwidth()).attr('y',y1+(i?0:0)).attr('height',Math.max(0,h-2)).attr('rx',i===keys.length-1?3:0).style('fill',dash.colors[i]);b+=v});
+  if(total&&x.bandwidth()>34)c.svg.append('text').attr('class','val').attr('x',x(q)+x.bandwidth()/2).attr('y',y(b)-5).attr('text-anchor','middle').text(fmt(b));
+  c.svg.append('rect').attr('x',x(q)-x.step()*.14).attr('width',x.step()).attr('y',0).attr('height',c.h-22).style('fill','transparent').on('pointermove',e=>c.show(e,tipHead(q)+'\n'+keys.slice().reverse().map(k=>k+': '+fmt(get(q,k))).join('\n')+'\nTotal: '+fmt(b))).on('pointerleave',c.hide)});
+ xLab(c,x,cats,lab,d=>x(d)+x.bandwidth()/2)}
+function lines(el,cats,series,fmt,lab,yMax,ref){const c=base(el,250,series.length>1?series.map(s=>[s.name,s.color]):null),l=44,r=28,x=d3.scalePoint(cats,[l+8,c.w-r]),vals=series.flatMap(s=>cats.map(s.get)).filter(v=>v!=null),y=d3.scaleLinear([0,(yMax||d3.max(vals))*1.1],[c.h-26,10]);yAxis(c,y,fmt,l,r);
+ if(ref!=null)c.svg.append('line').attr('x1',l).attr('x2',c.w-r).attr('y1',y(ref)).attr('y2',y(ref)).style('stroke','var(--cds-chart-reference)').style('stroke-dasharray','4 3');
+ series.forEach(s=>{const p=cats.filter(q=>s.get(q)!=null);c.svg.append('path').attr('d',d3.line(q=>x(q),q=>y(s.get(q)))(p)).style('fill','none').style('stroke',s.color).style('stroke-width',2);
+  c.svg.selectAll(null).data(p).join('circle').attr('cx',q=>x(q)).attr('cy',q=>y(s.get(q))).attr('r',4).style('fill',s.color).style('stroke','var(--color-panel)').style('stroke-width',2)});
+ const cur=c.svg.append('line').attr('y1',10).attr('y2',c.h-26).style('stroke','var(--cds-chart-reference)').attr('visibility','hidden');
+ c.svg.append('rect').attr('x',l).attr('width',c.w-l).attr('height',c.h).style('fill','transparent').on('pointermove',e=>{const m=d3.pointer(e)[0]*1,q=cats.reduce((a,b)=>Math.abs(x(a)-m)<Math.abs(x(b)-m)?a:b);cur.attr('x1',x(q)).attr('x2',x(q)).attr('visibility','visible');c.show(e,lab(q)+'\n'+series.map(s=>(s.name?s.name+': ':'')+(s.get(q)==null?'too recent':fmt(s.get(q)))).join('\n'))}).on('pointerleave',()=>{c.hide();cur.attr('visibility','hidden')});
+ xLab(c,x,cats,lab,q=>x(q))}
+function hbars(el,rows,fmt,{color=()=>dash.colors[0],ref,max,tip,legend}={}){const rh=26,c=base(el,rows.length*rh+8,legend);const t=c.svg.append('g');rows.forEach((r,i)=>t.append('text').attr('x',0).attr('y',i*rh+18).text(r.label));
+ const l=Math.min(d3.max(t.selectAll('text').nodes(),n=>n.getComputedTextLength())+10,c.w*.62),x=d3.scaleLinear([0,max||d3.max(rows,r=>r.v)],[l,c.w-52]);
+ rows.forEach((r,i)=>{const y=i*rh+6;c.svg.append('rect').attr('x',l).attr('y',y).attr('width',Math.max(1,x(r.v)-l)).attr('height',16).attr('rx',3).style('fill',color(r));});
+ if(ref!=null)c.svg.append('line').attr('x1',x(ref)).attr('x2',x(ref)).attr('y1',0).attr('y2',rows.length*rh+4).style('stroke','var(--color-fg)').style('stroke-width',1).style('stroke-dasharray','4 3').style('pointer-events','none')
+ rows.forEach((r,i)=>{const y=i*rh+6;c.svg.append('text').attr('class','val halo').attr('x',Math.max(l+1,x(r.v))+6).attr('y',y+12).text(fmt(r.v));
+  c.svg.append('rect').attr('x',0).attr('y',i*rh).attr('width',c.w).attr('height',rh).style('fill','transparent').on('pointermove',e=>c.show(e,tip?tip(r):r.label+': '+fmt(r.v))).on('pointerleave',c.hide)});}
+function columns(el,cats,get,fmt,lab,tip,{color=()=>dash.colors[0],mark}={}){const c=base(el,250),l=48,r=6,x=d3.scaleBand(cats,[l,c.w-r]).padding(.3),y=d3.scaleLinear([0,d3.max(cats,q=>Math.max(get(q),mark?mark(q):0))*1.1],[c.h-26,14]);yAxis(c,y,fmt,l,r);
+ cats.forEach(q=>{c.svg.append('rect').attr('x',x(q)).attr('width',x.bandwidth()).attr('y',y(get(q))).attr('height',c.h-26-y(get(q))).attr('rx',3).style('fill',color(q));if(x.bandwidth()>30)c.svg.append('text').attr('class','val').attr('x',x(q)+x.bandwidth()/2).attr('y',mark?c.h-34:y(get(q))-5).attr('text-anchor','middle').style('fill',mark?'var(--color-bg)':null).text(fmt(get(q)));
+  if(mark)c.svg.append('line').attr('x1',x(q)-4).attr('x2',x(q)+x.bandwidth()+4).attr('y1',y(mark(q))).attr('y2',y(mark(q))).style('stroke','var(--color-fg)').style('stroke-width',2.5);
+  c.svg.append('rect').attr('x',x(q)-5).attr('width',x.step()).attr('height',c.h-22).style('fill','transparent').on('pointermove',e=>c.show(e,tip(q))).on('pointerleave',c.hide)});xLab(c,x,cats,lab,d=>x(d)+x.bandwidth()/2)}
+const uniq=(r,k)=>[...new Set(r.map(d=>d[k]))].sort(), sum=(r,k)=>d3.sum(r,d=>d[k]);
+
+/* pipeline */
+dash.draw('created',el=>{const r=ok(el,'created');if(!r)return;const m=d3.rollup(r,v=>sum(v,'pipeline_usd'),d=>d.quarter_id,d=>d.segment);stacked(el,uniq(r,'quarter_id'),SEG,(q,k)=>m.get(q)?.get(k)||0,usd,ql,ql,true)});
+dash.draw('stall',el=>{let r=ok(el,'stall');if(!r)return;r=r.filter(d=>d.segment==='Enterprise'&&d.stage_id==='S2');const m=new Map(r.map(d=>[d.quarter_id,d]));columns(el,uniq(r,'quarter_id'),q=>m.get(q).stayed_long/m.get(q).entered,pct,ql,q=>ql(q)+'\n'+m.get(q).stayed_long+' of '+m.get(q).entered+' deals',{color:q=>q>='2026Q2'?dash.colors[0]:'var(--cds-chart-muted)'})});
+dash.draw('weekly',el=>{let r=ok(el,'weekly');if(!r)return;r=r.filter(d=>d.quarter_id===Q);const m=d3.rollup(r,v=>sum(v,'open_usd'),d=>d.week_of_quarter,d=>d.stage_name);stacked(el,[...m.keys()].sort((a,b)=>a-b),STG.map(s=>s[1]),(w,k)=>m.get(w).get(k)||0,usd,w=>'Wk '+w,w=>ql(Q)+', week '+w)});
+/* conversion */
+dash.draw('events',el=>{const r=ok(el,'events');if(!r)return;hbars(el,r.slice().sort((a,b)=>d3.ascending(a.grp,b.grp)||d3.ascending(a.period,b.period)).map(d=>({label:d.grp+', '+(d.period.includes('since')?'since Apr 2026':'before')+' ('+d.closed+')',v:d.won/d.closed,d})),pct,{color:x=>x.d.grp==='Events'&&x.d.period.includes('since')?dash.colors[0]:'var(--cds-chart-muted)',max:.45,tip:x=>x.d.grp+'\n'+x.d.period+'\n'+x.d.won+' won of '+x.d.closed+' closed'})});
+dash.draw('winrate',el=>{const r=ok(el,'closed');if(!r)return;const m=d3.rollup(r,v=>sum(v,'won')/sum(v,'closed'),d=>d.quarter_id,d=>d.segment);lines(el,uniq(r,'quarter_id').filter(q=>q<'2026Q4'),SEG.map((s,i)=>({name:s,color:dash.colors[i],get:q=>m.get(q).get(s)})),pct,ql)});
+const mon=d3.utcFormat('%b %y'),ml=d=>mon(new Date(d));
+const resp=(el,get,fmt)=>{const r=ok(el,'response');if(!r)return;const m=new Map(r.map(d=>[d.grp+d.month,d]));lines(el,uniq(r,'month'),['SMB','Mid-Market and Enterprise'].map((g,i)=>({name:g,color:dash.colors[i],get:q=>get(m.get(g+q))})),fmt,ml)};
+dash.draw('response',el=>resp(el,d=>d.median_hours,v=>v.toFixed(0)+'h'));
+dash.draw('leadconv',el=>resp(el,d=>d.mature==='t'?d.deals_45d/d.leads:null,pct));
+dash.draw('funnel',el=>{const r=ok(el,'conv');if(!r)return;const qs=uniq(r,'quarter_id'),i=qs.indexOf(Q),prev=qs.slice(Math.max(0,i-4),i);const rate=(set,s)=>{const v=r.filter(d=>set.includes(d.quarter_id)&&d.stage_id===s);return v.length?sum(v,'advanced')/sum(v,'exits'):null};
+ const rows=STG.flatMap(([s,n],j)=>[{label:n+(j===3?' to won':' to '+STG[j+1][1]),v:rate([Q],s),a:1},...(prev.length?[{label:'  before',v:rate(prev,s)}]:[])]);hbars(el,rows,pct,{color:x=>x.a?dash.colors[0]:'var(--cds-chart-muted)',max:1,legend:[[ql(Q),dash.colors[0]],...(prev.length?[['Previous '+(prev.length>1?prev.length+' quarters':'quarter'),'var(--cds-chart-muted)']]:[])]})});
+/* productivity */
+const cells=(tb,rows,key,cols)=>{tb.replaceChildren(...rows.map(r=>{const t=document.createElement('tr');t.dataset.key=key.split(',').map(k=>encodeURIComponent(r[k])).join(',');cols.forEach(([k,f,cl])=>{const d=document.createElement('td');d.textContent=f?f(r[k]):r[k];if(cl)d.className=cl;t.append(d)});return t}))};
+dash.draw('sellers',el=>{const d=dash.data('seller_view');if(d.status!=='ok'){el.replaceChildren();return}const r=toNum(d.data).filter(s=>s.quarter_id===Q).sort((a,b)=>SEG.indexOf(b.segment)-SEG.indexOf(a.segment)||b.bookings_usd-a.bookings_usd);
+ cells(el,r,'seller_name,quarter_id',[['seller_name'],['segment',null,'l'],['bookings_usd',usd],['won'],['closed'],['win_rate',pct],['discount_rate',pct1],['activities_per_week',one],['open_deals']])});
+dash.draw('discount',el=>{const r=ok(el,'discount');if(!r)return;const m=new Map(r.map(d=>[d.segment+d.quarter_id,d]));lines(el,uniq(r,'quarter_id'),SEG.map((s,i)=>({name:s,color:dash.colors[i],get:q=>m.get(s+q)?m.get(s+q).sum_discount/m.get(s+q).deals:null})),pct,ql)});
+dash.draw('activity',el=>{const r=ok(el,'sellers');if(!r)return;const m=d3.rollup(r,v=>sum(v,'activities')/sum(v,'weeks_worked'),d=>d.quarter_id,d=>d.segment);lines(el,uniq(r,'quarter_id'),SEG.map((s,i)=>({name:s,color:dash.colors[i],get:q=>m.get(q).get(s)})),v=>v.toFixed(0),ql)});
+/* quota */
+dash.draw('target',el=>{const r=ok(el,'kpi');if(!r)return;const m=new Map(r.map(d=>[d.quarter_id,d]));columns(el,uniq(r,'quarter_id'),q=>m.get(q).bookings_usd,usd,ql,q=>ql(q)+'\nBookings: '+usd(m.get(q).bookings_usd)+'\nTarget: '+usd(m.get(q).target_usd)+'\nAttainment: '+pct1(m.get(q).attainment),{mark:q=>m.get(q).target_usd})});
+dash.draw('teams',el=>{const r=ok(el,'sellers');if(!r)return;const m=d3.rollup(r,v=>sum(v,'bookings_usd')/sum(v,'quota_usd'),d=>d.quarter_id,d=>d.segment);lines(el,uniq(r,'quarter_id').filter(q=>q<'2026Q4'),SEG.map((s,i)=>({name:s,color:dash.colors[i],get:q=>m.get(q).get(s)})),pct,ql,null,1)});
+dash.draw('attain',el=>{const r=ok(el,'sellers');if(!r)return;const x=r.filter(d=>d.quarter_id===Q).sort((a,b)=>b.attainment-a.attainment);hbars(el,x.map(d=>({label:d.seller_name,v:d.attainment,d})),pct,{ref:1,max:Math.max(1.1,d3.max(x,d=>d.attainment)),color:d=>dash.colors[SEG.indexOf(d.d.segment)],legend:SEG.map((s,i)=>[s,dash.colors[i]]),tip:d=>d.label+' ('+d.d.segment+')\n'+usd(d.d.bookings_usd)+' of '+usd(d.d.quota_usd)+' quota'})});
+/* sources */
+dash.draw('srcrev',el=>{const r=ok(el,'sources');if(r)hbars(el,r.map(d=>({label:d.source,v:d.revenue_usd,d})),usd,{tip:x=>x.label+'\n'+usd(x.v)+' from '+x.d.won+' wins'})});
+dash.draw('srcret',el=>{const r=ok(el,'sources');if(r)hbars(el,r.map(d=>({label:d.source+' ('+d.renewals+')',v:d.gross_retention,d})),pct,{max:1,tip:x=>x.d.source+'\n'+pct1(x.v)+' kept, rank '+x.d.retention_rank+'\n'+x.d.churned+' of '+x.d.renewals+' churned'})});
+dash.draw('srctab',el=>{const d=dash.data('sources');if(d.status!=='ok'){el.replaceChildren();return}cells(el,toNum(d.data),'source',[['source'],['revenue_usd',usd],['won'],['win_rate',pct],['leads',num],['revenue_per_lead',v=>v==null?'':'$'+num(Math.round(v))],['campaign_usd',usd],['gross_retention',pct1],['retention_rank'],['renewals']])});
+
+/* tabs */
+const tabs=[...document.querySelectorAll('.tl [data-tab]')],secs=[...document.querySelectorAll('.tl section')];
+const open=id=>{if(!secs.some(s=>s.id===id))return;secs.forEach(s=>{s.hidden=s.id!==id});tabs.forEach(t=>t.setAttribute('aria-selected',String(t.dataset.tab===id)))};
+tabs.forEach(t=>t.addEventListener('click',()=>{open(t.dataset.tab);dash.setLink(t.dataset.tab)}));
+if(location.hash.length>1)open(location.hash.slice(1));
+let was=null;addEventListener('beforeprint',()=>{if(was)return;was=secs.find(s=>!s.hidden)?.id;secs.forEach(s=>{s.hidden=false})});addEventListener('afterprint',()=>{if(was)open(was);was=null});
+</script>

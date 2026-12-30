@@ -1,0 +1,7 @@
+stage_id,stage,probability,won,closed
+S1,Discovery,0.30,706,2377
+S2,Solution Fit,0.41,706,1726
+S3,Proposal,0.55,706,1289
+S4,Negotiation,0.75,706,945
+S5,Closed Won,1.0,,
+S6,Closed Lost,0.0,,

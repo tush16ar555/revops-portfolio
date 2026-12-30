@@ -1,0 +1,41 @@
+{
+  "pipeline": {"label": "New Business", "stages": [
+    {"id":"S1","label":"Discovery","forecast":"Pipeline","exit":"Need, budget range and contact confirmed","evidence":["need_summary","budget_range"]},
+    {"id":"S2","label":"Solution Fit","forecast":"Pipeline","exit":"Demo done, fit confirmed by the buyer","evidence":["demo_date","fit_confirmed_by"]},
+    {"id":"S3","label":"Proposal","forecast":"Best case","exit":"Written proposal reviewed with the decision maker","evidence":["amount","proposal_reviewed_date"]},
+    {"id":"S4","label":"Negotiation","forecast":"Commit","exit":"Terms agreed, contract out","evidence":["contract_sent_date"]},
+    {"id":"S5","label":"Closed Won","forecast":"Closed won","exit":"Signed","evidence":[]},
+    {"id":"S6","label":"Closed Lost","forecast":"Not forecasted","exit":"Lost, with a reason","evidence":["lost_reason"]}]},
+  "group": {"name":"tallowmere","label":"Tallowmere"},
+  "properties": {
+    "deals": [
+      {"name":"tallowmere_id","label":"Source deal ID","type":"string","fieldType":"text","hasUniqueValue":true,"description":"Key from the source system. Used to match on re-import. Do not edit."},
+      {"name":"assigned_seller","label":"Assigned seller","type":"enumeration","fieldType":"select","options":"@sellers","description":"The seller who owns the deal in the simulation. In a live portal this is Deal owner."},
+      {"name":"segment","label":"Segment","type":"enumeration","fieldType":"select","options":["SMB","Mid-Market","Enterprise"],"description":"Copied from the company. Sets the team."},
+      {"name":"lead_source","label":"Lead source","type":"enumeration","fieldType":"select","options":["Organic Search","Paid Search","Paid Social","Webinar","Content Syndication","Partner Referral","Events","Outbound"],"description":"Where the deal first came from. Outbound means the seller found it."},
+      {"name":"product","label":"Product","type":"enumeration","fieldType":"select","options":"@products","description":"Main product quoted."},
+      {"name":"source_created_date","label":"Source created date","type":"date","fieldType":"date","description":"Real creation date. HubSpot's own create date is the import date."},
+      {"name":"last_activity_src","label":"Last activity (source)","type":"date","fieldType":"date","description":"Date of the last logged call, email or meeting before import."},
+      {"name":"need_summary","label":"Need summary","type":"string","fieldType":"textarea","description":"The problem, in the buyer's words. Needed to leave Discovery."},
+      {"name":"budget_range","label":"Budget range","type":"enumeration","fieldType":"select","options":["Under $10k","$10k to $25k","$25k to $75k","$75k and over","Not yet known"],"description":"Range the buyer gave. Needed to leave Discovery."},
+      {"name":"demo_date","label":"Demo date","type":"date","fieldType":"date","description":"Date the demo took place. Needed to leave Solution Fit."},
+      {"name":"fit_confirmed_by","label":"Fit confirmed by","type":"string","fieldType":"text","description":"The person at the buyer who confirmed the fit. Needed to leave Solution Fit."},
+      {"name":"proposal_reviewed_date","label":"Proposal reviewed date","type":"date","fieldType":"date","description":"Date the decision maker went through the proposal with you. Needed to leave Proposal."},
+      {"name":"contract_sent_date","label":"Contract sent date","type":"date","fieldType":"date","description":"Date the contract went out. Needed before Closed Won."},
+      {"name":"lost_reason","label":"Lost reason","type":"enumeration","fieldType":"select","options":["No decision","Price","Competitor","Poor fit","Timing"],"description":"Main reason the deal was lost. Required on Closed Lost."},
+      {"name":"activity_check","label":"Activity check","type":"enumeration","fieldType":"select","options":["Clean","Needs seller","Needs manager"],"description":"Set by the stale-deal workflow. Do not edit by hand."},
+      {"name":"field_check","label":"Field check","type":"enumeration","fieldType":"select","options":["Clean","Needs seller","Needs manager"],"description":"Set by the missing-field workflow. Do not edit by hand."},
+      {"name":"handoff_done","label":"Handoff done","type":"enumeration","fieldType":"select","options":["Yes"],"description":"Set by the handoff workflow so a reopened deal is not handed over twice."},
+      {"name":"hygiene_issue","label":"Hygiene issues","type":"string","fieldType":"text","description":"Plain list of what is wrong. Set by the audit."}],
+    "companies": [
+      {"name":"tallowmere_id","label":"Source company ID","type":"string","fieldType":"text","hasUniqueValue":true,"description":"Key from the source system."},
+      {"name":"segment","label":"Segment","type":"enumeration","fieldType":"select","options":["SMB","Mid-Market","Enterprise"],"description":"Sets the sales team."}],
+    "contacts": [
+      {"name":"tallowmere_id","label":"Source contact ID","type":"string","fieldType":"text","hasUniqueValue":true,"description":"Key from the source system."},
+      {"name":"segment","label":"Segment","type":"enumeration","fieldType":"select","options":["SMB","Mid-Market","Enterprise"],"description":"Segment of the lead's company. Drives routing."},
+      {"name":"lead_source","label":"Lead source","type":"enumeration","fieldType":"select","options":["Organic Search","Paid Search","Paid Social","Webinar","Content Syndication","Partner Referral","Events","Outbound"],"description":"Where the lead came from."},
+      {"name":"assigned_seller","label":"Assigned seller","type":"enumeration","fieldType":"select","options":"@sellers","description":"Set by the routing workflow."},
+      {"name":"routing_status","label":"Routing status","type":"enumeration","fieldType":"select","options":["Routed","Needs review"],"description":"Set by the routing workflow."}]
+  },
+  "hygiene": {"no_activity_days":30, "stale_warning_days":21}
+}

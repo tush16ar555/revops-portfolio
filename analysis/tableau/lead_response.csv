@@ -1,0 +1,51 @@
+month,grp,leads,deals_45d,median_hours,mature
+2024-10-01,Mid-Market and Enterprise,105,28,6.73,t
+2024-10-01,SMB,159,39,4.73,t
+2024-11-01,Mid-Market and Enterprise,113,28,6.61,t
+2024-11-01,SMB,117,23,6.09,t
+2024-12-01,Mid-Market and Enterprise,130,29,5.19,t
+2024-12-01,SMB,149,38,4.11,t
+2025-01-01,Mid-Market and Enterprise,105,26,4.42,t
+2025-01-01,SMB,175,33,4.73,t
+2025-02-01,Mid-Market and Enterprise,98,24,5.23,t
+2025-02-01,SMB,142,32,4.98,t
+2025-03-01,Mid-Market and Enterprise,102,32,4.97,t
+2025-03-01,SMB,158,44,5.74,t
+2025-04-01,Mid-Market and Enterprise,131,33,6.11,t
+2025-04-01,SMB,162,40,5.60,t
+2025-05-01,Mid-Market and Enterprise,137,26,4.32,t
+2025-05-01,SMB,167,38,4.73,t
+2025-06-01,Mid-Market and Enterprise,127,29,4.54,t
+2025-06-01,SMB,148,40,5.02,t
+2025-07-01,Mid-Market and Enterprise,156,39,5.22,t
+2025-07-01,SMB,160,52,5.03,t
+2025-08-01,Mid-Market and Enterprise,104,29,5.43,t
+2025-08-01,SMB,163,32,4.33,t
+2025-09-01,Mid-Market and Enterprise,117,31,5.05,t
+2025-09-01,SMB,161,46,5.49,t
+2025-10-01,Mid-Market and Enterprise,138,35,5.78,t
+2025-10-01,SMB,205,44,4.62,t
+2025-11-01,Mid-Market and Enterprise,128,27,5.23,t
+2025-11-01,SMB,185,45,4.98,t
+2025-12-01,Mid-Market and Enterprise,158,36,5.21,t
+2025-12-01,SMB,181,50,4.68,t
+2026-01-01,Mid-Market and Enterprise,131,30,4.91,t
+2026-01-01,SMB,166,22,29.99,t
+2026-02-01,Mid-Market and Enterprise,133,34,4.85,t
+2026-02-01,SMB,142,21,27.23,t
+2026-03-01,Mid-Market and Enterprise,139,31,4.89,t
+2026-03-01,SMB,190,23,21.08,t
+2026-04-01,Mid-Market and Enterprise,174,36,5.28,t
+2026-04-01,SMB,201,38,26.08,t
+2026-05-01,Mid-Market and Enterprise,164,43,5.62,t
+2026-05-01,SMB,233,35,30.00,t
+2026-06-01,Mid-Market and Enterprise,166,40,4.91,t
+2026-06-01,SMB,241,47,29.34,t
+2026-07-01,Mid-Market and Enterprise,165,48,5.01,t
+2026-07-01,SMB,237,41,33.24,t
+2026-08-01,Mid-Market and Enterprise,186,43,3.81,t
+2026-08-01,SMB,212,46,29.59,t
+2026-09-01,Mid-Market and Enterprise,172,44,6.28,f
+2026-09-01,SMB,250,46,31.72,f
+2026-10-01,Mid-Market and Enterprise,151,25,4.75,f
+2026-10-01,SMB,210,17,31.29,f

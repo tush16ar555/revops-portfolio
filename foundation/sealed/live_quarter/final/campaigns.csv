@@ -1,0 +1,109 @@
+campaign_id,campaign_name,source,quarter_id,cost_usd
+M001,Content Syndication 2024Q4 A,Content Syndication,2024Q4,2330.0
+M002,Content Syndication 2024Q4 B,Content Syndication,2024Q4,2560.0
+M003,Events 2024Q4 A,Events,2024Q4,10220.0
+M004,Events 2024Q4 B,Events,2024Q4,11340.0
+M005,Paid Search 2024Q4 A,Paid Search,2024Q4,10170.0
+M006,Paid Search 2024Q4 B,Paid Search,2024Q4,10370.0
+M007,Paid Social 2024Q4 A,Paid Social,2024Q4,4920.0
+M008,Paid Social 2024Q4 B,Paid Social,2024Q4,3890.0
+M009,Partner Referral 2024Q4 A,Partner Referral,2024Q4,5960.0
+M010,Partner Referral 2024Q4 B,Partner Referral,2024Q4,5100.0
+M011,Webinar 2024Q4 A,Webinar,2024Q4,6850.0
+M012,Webinar 2024Q4 B,Webinar,2024Q4,7270.0
+M013,Content Syndication 2025Q1 A,Content Syndication,2025Q1,2380.0
+M014,Content Syndication 2025Q1 B,Content Syndication,2025Q1,2340.0
+M015,Events 2025Q1 A,Events,2025Q1,10990.0
+M016,Events 2025Q1 B,Events,2025Q1,11700.0
+M017,Paid Search 2025Q1 A,Paid Search,2025Q1,9960.0
+M018,Paid Search 2025Q1 B,Paid Search,2025Q1,6540.0
+M019,Paid Social 2025Q1 A,Paid Social,2025Q1,3930.0
+M020,Paid Social 2025Q1 B,Paid Social,2025Q1,3320.0
+M021,Partner Referral 2025Q1 A,Partner Referral,2025Q1,5550.0
+M022,Partner Referral 2025Q1 B,Partner Referral,2025Q1,8450.0
+M023,Webinar 2025Q1 A,Webinar,2025Q1,7760.0
+M024,Webinar 2025Q1 B,Webinar,2025Q1,6680.0
+M025,Content Syndication 2025Q2 A,Content Syndication,2025Q2,2920.0
+M026,Content Syndication 2025Q2 B,Content Syndication,2025Q2,3820.0
+M027,Events 2025Q2 A,Events,2025Q2,10190.0
+M028,Events 2025Q2 B,Events,2025Q2,10330.0
+M029,Paid Search 2025Q2 A,Paid Search,2025Q2,11660.0
+M030,Paid Search 2025Q2 B,Paid Search,2025Q2,8800.0
+M031,Paid Social 2025Q2 A,Paid Social,2025Q2,5500.0
+M032,Paid Social 2025Q2 B,Paid Social,2025Q2,5360.0
+M033,Partner Referral 2025Q2 A,Partner Referral,2025Q2,6870.0
+M034,Partner Referral 2025Q2 B,Partner Referral,2025Q2,4590.0
+M035,Webinar 2025Q2 A,Webinar,2025Q2,6510.0
+M036,Webinar 2025Q2 B,Webinar,2025Q2,5690.0
+M037,Content Syndication 2025Q3 A,Content Syndication,2025Q3,2450.0
+M038,Content Syndication 2025Q3 B,Content Syndication,2025Q3,2490.0
+M039,Events 2025Q3 A,Events,2025Q3,15490.0
+M040,Events 2025Q3 B,Events,2025Q3,21860.0
+M041,Paid Search 2025Q3 A,Paid Search,2025Q3,10950.0
+M042,Paid Search 2025Q3 B,Paid Search,2025Q3,7520.0
+M043,Paid Social 2025Q3 A,Paid Social,2025Q3,4190.0
+M044,Paid Social 2025Q3 B,Paid Social,2025Q3,4820.0
+M045,Partner Referral 2025Q3 A,Partner Referral,2025Q3,4990.0
+M046,Partner Referral 2025Q3 B,Partner Referral,2025Q3,5580.0
+M047,Webinar 2025Q3 A,Webinar,2025Q3,6510.0
+M048,Webinar 2025Q3 B,Webinar,2025Q3,6920.0
+M049,Content Syndication 2025Q4 A,Content Syndication,2025Q4,3720.0
+M050,Content Syndication 2025Q4 B,Content Syndication,2025Q4,5050.0
+M051,Events 2025Q4 A,Events,2025Q4,11910.0
+M052,Events 2025Q4 B,Events,2025Q4,14220.0
+M053,Paid Search 2025Q4 A,Paid Search,2025Q4,10590.0
+M054,Paid Search 2025Q4 B,Paid Search,2025Q4,14730.0
+M055,Paid Social 2025Q4 A,Paid Social,2025Q4,5970.0
+M056,Paid Social 2025Q4 B,Paid Social,2025Q4,4510.0
+M057,Partner Referral 2025Q4 A,Partner Referral,2025Q4,7910.0
+M058,Partner Referral 2025Q4 B,Partner Referral,2025Q4,7390.0
+M059,Webinar 2025Q4 A,Webinar,2025Q4,6770.0
+M060,Webinar 2025Q4 B,Webinar,2025Q4,7810.0
+M061,Content Syndication 2026Q1 A,Content Syndication,2026Q1,3110.0
+M062,Content Syndication 2026Q1 B,Content Syndication,2026Q1,3390.0
+M063,Events 2026Q1 A,Events,2026Q1,14630.0
+M064,Events 2026Q1 B,Events,2026Q1,16050.0
+M065,Paid Search 2026Q1 A,Paid Search,2026Q1,9290.0
+M066,Paid Search 2026Q1 B,Paid Search,2026Q1,10140.0
+M067,Paid Social 2026Q1 A,Paid Social,2026Q1,4040.0
+M068,Paid Social 2026Q1 B,Paid Social,2026Q1,5880.0
+M069,Partner Referral 2026Q1 A,Partner Referral,2026Q1,6730.0
+M070,Partner Referral 2026Q1 B,Partner Referral,2026Q1,8270.0
+M071,Webinar 2026Q1 A,Webinar,2026Q1,7430.0
+M072,Webinar 2026Q1 B,Webinar,2026Q1,7050.0
+M073,Content Syndication 2026Q2 A,Content Syndication,2026Q2,3090.0
+M074,Content Syndication 2026Q2 B,Content Syndication,2026Q2,4040.0
+M075,Events 2026Q2 A,Events,2026Q2,28090.0
+M076,Events 2026Q2 B,Events,2026Q2,26840.0
+M077,Paid Search 2026Q2 A,Paid Search,2026Q2,13770.0
+M078,Paid Search 2026Q2 B,Paid Search,2026Q2,12570.0
+M079,Paid Social 2026Q2 A,Paid Social,2026Q2,7060.0
+M080,Paid Social 2026Q2 B,Paid Social,2026Q2,7360.0
+M081,Partner Referral 2026Q2 A,Partner Referral,2026Q2,10930.0
+M082,Partner Referral 2026Q2 B,Partner Referral,2026Q2,5200.0
+M083,Webinar 2026Q2 A,Webinar,2026Q2,13110.0
+M084,Webinar 2026Q2 B,Webinar,2026Q2,6400.0
+M085,Content Syndication 2026Q3 A,Content Syndication,2026Q3,4170.0
+M086,Content Syndication 2026Q3 B,Content Syndication,2026Q3,4910.0
+M087,Events 2026Q3 A,Events,2026Q3,39060.0
+M088,Events 2026Q3 B,Events,2026Q3,31820.0
+M089,Paid Search 2026Q3 A,Paid Search,2026Q3,11050.0
+M090,Paid Search 2026Q3 B,Paid Search,2026Q3,11720.0
+M091,Paid Social 2026Q3 A,Paid Social,2026Q3,8500.0
+M092,Paid Social 2026Q3 B,Paid Social,2026Q3,4850.0
+M093,Partner Referral 2026Q3 A,Partner Referral,2026Q3,8080.0
+M094,Partner Referral 2026Q3 B,Partner Referral,2026Q3,7030.0
+M095,Webinar 2026Q3 A,Webinar,2026Q3,6380.0
+M096,Webinar 2026Q3 B,Webinar,2026Q3,13200.0
+M097,Content Syndication 2026Q4 A,Content Syndication,2026Q4,3480.0
+M098,Content Syndication 2026Q4 B,Content Syndication,2026Q4,3440.0
+M099,Events 2026Q4 A,Events,2026Q4,42340.0
+M100,Events 2026Q4 B,Events,2026Q4,49210.0
+M101,Paid Search 2026Q4 A,Paid Search,2026Q4,11280.0
+M102,Paid Search 2026Q4 B,Paid Search,2026Q4,12570.0
+M103,Paid Social 2026Q4 A,Paid Social,2026Q4,7360.0
+M104,Paid Social 2026Q4 B,Paid Social,2026Q4,6760.0
+M105,Partner Referral 2026Q4 A,Partner Referral,2026Q4,12460.0
+M106,Partner Referral 2026Q4 B,Partner Referral,2026Q4,7920.0
+M107,Webinar 2026Q4 A,Webinar,2026Q4,6820.0
+M108,Webinar 2026Q4 B,Webinar,2026Q4,6770.0

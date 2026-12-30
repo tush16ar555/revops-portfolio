@@ -1,0 +1,39 @@
+SET
+ n  | result | bad_rows |                                           name                                            
+----+--------+----------+-------------------------------------------------------------------------------------------
+  1 | PASS   |        0 | Amount = list x (1 - discount)
+  2 | PASS   |        0 | Cost and margin agree with product rate
+  3 | PASS   |        0 | Current stage = last stage in history
+  4 | PASS   |        0 | Closed date = date entered S5/S6
+  5 | PASS   |        0 | Status matches stage
+  6 | PASS   |        0 | Stage history has no gaps, skips or backward dates
+  7 | PASS   |        0 | First stage entered on created date
+  8 | PASS   |        0 | Snapshot stage matches history that day
+  9 | PASS   |        0 | Snapshots hold every open deal (count by date)
+ 10 | PASS   |        0 | 108 snapshots, 13 per closed quarter
+ 11 | PASS   |        0 | Latest snapshot = open deals (amount, owner, close, stage)
+ 12 | PASS   |        0 | Nothing recorded after the as-of date
+ 13 | PASS   |        0 | Converted leads and lead-sourced deals match one to one
+ 14 | PASS   |        0 | Deal agrees with its lead, account and contact
+ 15 | PASS   |        0 | Seller sells only in own segment and while employed
+ 16 | PASS   |        0 | Activities fall inside the deal life and employment
+ 17 | PASS   |        0 | 12 active sellers, 4 per team
+ 18 | PASS   |        0 | Quota exists for every seller-quarter with a win
+ 19 | PASS   |        0 | Renewal value matches its outcome
+ 20 | PASS   |        0 | Premise: 2026Q3 pipeline created is the highest closed quarter and bookings missed target
+(20 rows)
+
+Control totals
+ quarter_id |   target   | won |  bookings  | attainment | sum_of_quotas | pipeline_created 
+------------+------------+-----+------------+------------+---------------+------------------
+ 2024Q4     | 2320000.00 |  88 | 2073845.00 |      0.894 |    2600000.00 |       8169655.00
+ 2025Q1     | 2410000.00 |  78 | 2314955.00 |      0.961 |    2538000.00 |       9892072.00
+ 2025Q2     | 2510000.00 |  88 | 2672574.50 |      1.065 |    2599000.00 |       9836864.00
+ 2025Q3     | 2600000.00 |  94 | 2735924.00 |      1.052 |    2823000.00 |      10456504.50
+ 2025Q4     | 2700000.00 | 102 | 2522158.00 |      0.934 |    3024000.00 |      11674956.50
+ 2026Q1     | 2790000.00 |  93 | 2579657.50 |      0.925 |    3124000.00 |       9884991.00
+ 2026Q2     | 2890000.00 |  85 | 2723543.50 |      0.942 |    3236000.00 |      12230426.00
+ 2026Q3     | 2980000.00 |  98 | 2555377.50 |      0.858 |    3336000.00 |      14157604.50
+ 2026Q4     | 3070000.00 |  35 |  673141.50 |      0.219 |    3436000.00 |       4350668.50
+(9 rows)
+

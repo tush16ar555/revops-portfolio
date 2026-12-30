@@ -1,0 +1,105 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.hy{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--cds-gap-xl)}
+.hy h1{font:400 40px/1.1 var(--font-anthropic-serif);margin:0 0 8px}
+.hy h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 4px}
+.hy p{margin:0;max-width:68ch}
+.hy .mut{color:var(--color-fg-muted)}
+.hy .kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-lg)}
+.hy .kp>div{border-top:2px solid var(--color-fg);padding-top:10px}
+.hy .big{font:400 38px/1.1 var(--font-anthropic-serif);font-variant-numeric:tabular-nums;display:block;min-height:42px}
+.hy .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px}
+.hy .cols>*{min-width:0}
+.hy .bars{display:grid;gap:14px;margin-top:16px;min-height:260px;position:relative;align-content:start}
+.hy .lab{display:flex;justify-content:space-between;gap:12px;margin-bottom:4px}
+.hy .bar{height:12px;border-radius:0 4px 4px 0;min-width:2px}
+.hy .line{display:grid;grid-template-columns:minmax(0,1fr) 2.6em;gap:8px;align-items:center;font-variant-numeric:tabular-nums;margin-bottom:2px}
+.hy .key{display:flex;gap:16px;margin-top:10px}
+.hy .key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.hy .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:6px 10px;font-size:var(--cds-font-size-caption);max-width:240px;z-index:2}
+.hy .wrap{overflow-x:auto;margin-top:12px}
+.hy table{border-collapse:collapse;width:100%;min-width:720px;font-variant-numeric:tabular-nums}
+.hy th,.hy td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.hy th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.hy .n{text-align:right}
+</style>
+<div class="hy">
+<header>
+<h1>Pipeline hygiene</h1>
+<p><b data-draw="failing" data-source="now" data-field="failing" data-row="0">—</b> of <span data-draw="checked" data-source="now" data-field="checked" data-row="0">—</span> open deals fail at least one check. To meet the target of under 2%, no more than <span data-draw="allowed" data-source="now" data-field="allowed" data-row="0">—</span> can fail.</p>
+<p class="mut">Tallowmere Systems is a fictional company and its data is generated. Figures are as of 28 October 2026.</p>
+</header>
+<section class="kp" id="headline">
+<div id="rate"><span class="mut">Deals failing a check</span><span class="big" data-draw="rate" data-source="now" data-field="rate" data-row="0">—</span><span class="mut">was <span data-draw="was" data-source="now" data-field="was" data-row="0">—</span> in the raw import</span></div>
+<div id="value"><span class="mut">Value of those deals</span><span class="big" data-draw="value" data-source="now" data-field="value" data-row="0">—</span><span class="mut">of open pipeline <span data-draw="open" data-source="now" data-field="open" data-row="0">—</span></span></div>
+<div id="soon"><span class="mut">Quiet for 22 to 30 days</span><span class="big" data-draw="soon" data-source="now" data-field="soon" data-row="0">—</span><span class="mut">fail next unless someone calls</span></div>
+</section>
+<section class="cols">
+<div id="checks">
+<h2>What the cleanup fixed</h2>
+<p class="mut">Rows failing each check in the 300-row import, and deals still failing after duplicates were merged.</p>
+<div class="key"><span><i style="background:var(--cds-chart-muted)"></i>Before</span><span><i style="background:var(--cds-chart-status-critical)"></i>After</span></div>
+<div class="bars" data-draw="checks" data-source="checks" data-embeddable></div>
+</div>
+<div id="quiet">
+<h2>How long deals have been quiet</h2>
+<p class="mut">Open deals by days since the last logged call, email or meeting. A deal with none counts from the day it was created.</p>
+<div class="bars" data-draw="quiet" data-source="ages" data-embeddable></div>
+</div>
+</section>
+<section id="todo">
+<h2>Deals that need their seller</h2>
+<p class="mut">The data cannot answer these. Each needs a conversation with the buyer, or needs closing.</p>
+<div class="wrap"><table data-source="todo" data-row-key="deal_id"><thead><tr><th data-field="deal_id">Deal ID</th><th data-field="deal">Deal</th><th data-field="seller">Seller</th><th data-field="stage">Stage</th><th class="n" data-field="amount">Amount</th><th data-field="close_date">Close date</th><th class="n" data-field="quiet_days">Days quiet</th><th data-field="what_to_do">What to do</th></tr></thead><tbody data-draw="todo"></tbody></table></div>
+</section>
+</div>
+<script>
+dash.calc('now', {title: 'Headline figures', description: 'Counts and dollars from the deal list. The most that may fail is the largest whole number under 2% of open deals.', inputs: ['summary', 'deals'], fn: (summary, deals) => {
+  const b = summary.find((r) => r.when === 'before'), f = deals.filter((d) => d.fails);
+  const sum = (a) => a.reduce((t, d) => t + d.amount, 0);
+  return [{failing: f.length, checked: deals.length, allowed: Math.ceil(deals.length * 0.02) - 1, rate: f.length / deals.length, was: b.failing / b.checked, value: sum(f), open: sum(deals), soon: deals.filter((d) => d.quiet_days > 21 && d.quiet_days <= 30).length}];
+}});
+dash.calc('ages', {title: 'Deals by days quiet', description: 'Open deals grouped by days since the last logged activity.', inputs: ['deals'], fn: (deals) =>
+  [['0 to 7 days', 0, 7], ['8 to 14 days', 8, 14], ['15 to 21 days', 15, 21], ['22 to 30 days', 22, 30], ['Over 30 days', 31, 1e9]].map(([band, a, z]) => ({band, deals: deals.filter((d) => d.quiet_days >= a && d.quiet_days <= z).length}))});
+dash.calc('todo', {title: 'Deals that need their seller', description: 'Open deals that still fail a check, largest first.', inputs: ['deals'], fn: (deals) => deals.filter((d) => d.fails).sort((a, b) => b.amount - a.amount)});
+const pct = d3.format('.1%'), usd = (v) => v >= 1e6 ? '$' + d3.format('.1f')(v / 1e6) + 'M' : '$' + d3.format(',.0f')(v / 1e3) + 'K';
+const F = {rate: pct, was: pct, value: usd, open: usd};
+for (const k of ['failing', 'checked', 'allowed', 'rate', 'was', 'value', 'open', 'soon']) dash.draw(k, (el) => {
+  const g = dash.data('now');
+  el.textContent = g.status === 'ok' ? (F[k] || String)(g.data[0][k]) : '—';
+});
+function bars(el, id, rows) {
+  const g = dash.data(id);
+  el.replaceChildren();
+  if (g.status !== 'ok') { el.textContent = g.status === 'error' ? 'This chart could not load.' : ''; return; }
+  const list = rows(g.data), top = d3.max(list, (r) => d3.max(r.v, (x) => x[0])) || 1;
+  const tip = document.createElement('div'); tip.className = 'tip'; tip.hidden = true;
+  for (const r of list) {
+    const row = document.createElement('div'), lab = document.createElement('div');
+    lab.className = 'lab'; lab.textContent = r.name; row.append(lab);
+    for (const [v, color] of r.v) {
+      const line = document.createElement('div'), track = document.createElement('div'), bar = document.createElement('div'), num = document.createElement('span');
+      line.className = 'line'; bar.className = 'bar'; bar.style.width = 100 * v / top + '%'; bar.style.background = color;
+      if (!v) bar.style.visibility = 'hidden';
+      num.textContent = v; track.append(bar); line.append(track, num); row.append(line);
+    }
+    row.onpointermove = (e) => { const b = el.getBoundingClientRect(); tip.textContent = r.tip; tip.hidden = false; tip.style.left = Math.max(0, Math.min(e.clientX - b.left + 12, b.width - tip.offsetWidth)) + 'px'; tip.style.top = e.clientY - b.top + 16 + 'px'; };
+    row.onpointerleave = () => { tip.hidden = true; };
+    el.append(row);
+  }
+  el.append(tip);
+}
+dash.draw('checks', (el) => bars(el, 'checks', (d) => d.map((r) => ({name: r.check, v: [[r.before, 'var(--cds-chart-muted)'], [r.after, 'var(--cds-chart-status-critical)']], tip: r.check + ': ' + r.before + ' before, ' + r.after + ' after'}))));
+dash.draw('quiet', (el) => bars(el, 'ages', (d) => d.map((r) => ({name: r.band, v: [[r.deals, r.band.startsWith('Over') ? 'var(--cds-chart-status-critical)' : dash.colors[0]]], tip: r.deals + ' deals, ' + r.band.toLowerCase()}))));
+const day = d3.utcFormat('%-d %b %Y');
+dash.draw('todo', (el) => {
+  const g = dash.data('todo');
+  el.replaceChildren(...(g.status === 'ok' ? g.data : []).map((r) => {
+    const tr = document.createElement('tr'); tr.dataset.key = r.deal_id;
+    const cells = [r.deal_id, r.deal, r.seller, r.stage, '$' + d3.format(',.0f')(r.amount), day(new Date(r.close_date)), r.quiet_days, r.what_to_do];
+    cells.forEach((c, i) => { const td = document.createElement('td'); td.textContent = c; if (i === 4 || i === 6) td.className = 'n'; tr.append(td); });
+    return tr;
+  }));
+});
+</script>

@@ -1,0 +1,24 @@
+test,scenario,expected enrollment,actions produced,logic check,HubSpot test
+1a,New SMB lead goes to the SMB team,enrolls,day 0: assign to SMB team; day 0: task for seller: first contact today,pass,not run
+1b,Lead with no segment goes to Sales Operations,enrolls,day 0: task for Sales Operations: set the segment,pass,not run
+1c,Lead that already has a seller is left alone,does not enroll,no actions,pass,not run
+1d,Customer record is not routed,does not enroll,no actions,pass,not run
+1e,40 Enterprise leads split evenly across 4 sellers,enrolls,10 each,pass,not run
+2a,"22 days without activity, nobody acts",enrolls,day 0: task for seller: contact the buyer or close the deal; day 3: notify manager,pass,not run
+2b,Seller logs a call on day 2,enrolls,day 0: task for seller: contact the buyer or close the deal; day 3: set status Clean,pass,not run
+2c,Exactly 21 days does not trigger,does not enroll,no actions,pass,not run
+2d,Closed deal is ignored,does not enroll,no actions,pass,not run
+2e,"No activity ever, created 30 days ago",enrolls,day 0: task for seller: contact the buyer or close the deal; day 3: notify manager,pass,not run
+2f,Seller closes the deal on day 1,enrolls,day 0: task for seller: contact the buyer or close the deal; day 3: set status Clean,pass,not run
+3a,"Amount missing, nobody acts",enrolls,day 0: task for seller: fill in amount; day 2: notify manager,pass,not run
+3b,Amount filled in on day 1,enrolls,day 0: task for seller: fill in amount; day 2: set status Clean,pass,not run
+3c,"Two fields missing, only one fixed",enrolls,"day 0: task for seller: fill in amount, product; day 2: notify manager",pass,not run
+3d,Owner missing goes to Sales Operations,enrolls,day 0: task for Sales Operations: fill in assigned_seller; day 2: notify manager,pass,not run
+3e,Complete deal is ignored,does not enroll,no actions,pass,not run
+4a,Won deal is handed to Customer Success,enrolls,day 0: set company to customer; day 0: task for Customer Success: book kickoff within 5 days,pass,not run
+4b,Won deal with no contact goes back to the seller,enrolls,"day 0: set company to customer; day 0: task for seller: add the main contact, then hand over",pass,not run
+4c,Reopened and won again does not hand over twice,does not enroll,no actions,pass,not run
+5a,"No reason given, nobody acts",enrolls,day 0: task for seller: choose a lost reason; day 1: notify manager,pass,not run
+5b,Reason is Price: nothing to do,enrolls,no actions,pass,not run
+5c,Reason is Timing: follow up after 90 days,enrolls,day 90: task for seller: check whether the buyer is ready,pass,not run
+5d,Deal reopened before the check,enrolls,day 0: task for seller: choose a lost reason; day 1: exit: deal reopened,pass,not run
