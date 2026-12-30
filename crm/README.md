@@ -2,7 +2,7 @@
 
 *Tallowmere is a fictional company and all of its data is generated.*
 
-**Status: the fields, pipeline and deals are live in a HubSpot test account (31 December 2026). The workflows, permissions, stage rules, goals and HubSpot dashboard are not built there yet.**
+**Status: the fields, pipeline, 276 cleaned deals, five workflows, three stage rules, required fields and a hygiene dashboard are live in a HubSpot test account (31 December 2026). Permissions, goals and forecast categories are designed but not set up there.**
 
 In HubSpot, 83 of the 300 raw deals failed a check other than being a duplicate. After the fixes, 12 of 276 do, the same 12 as the audit. Every field on all 276 deals was read back and matches the clean file, and each deal is linked to one company and one contact.
 
@@ -12,10 +12,10 @@ In HubSpot, 83 of the 300 raw deals failed a check other than being a duplicate.
 
 | Part | File | State |
 |---|---|---|
-| Pipeline, exit criteria, fields, permissions | [design/PIPELINE_AND_PERMISSIONS.md](design/PIPELINE_AND_PERMISSIONS.md) | Pipeline and fields live in HubSpot. Permissions and stage rules not set yet |
+| Pipeline, exit criteria, fields, permissions | [design/PIPELINE_AND_PERMISSIONS.md](design/PIPELINE_AND_PERMISSIONS.md) | Live in HubSpot, except permissions and one stage rule, which need more users |
 | Import audit: failures down from 35.7% to 4.3% | [import/AUDIT.md](import/AUDIT.md) | Done on the file and in HubSpot. Still above the 2% target until sellers answer 12 deals |
-| Five workflows | [workflows/WORKFLOWS.md](workflows/WORKFLOWS.md) | 23 of 23 logic checks pass in Python. HubSpot tests not run |
-| Hygiene dashboard | [web version](https://claude.ai/artifact/NPEXMkZVjdXyf5tCrWbpRi), [HubSpot settings](dashboard/HUBSPOT_REPORTS.md) | Web version done. HubSpot version not built |
+| Five workflows | [workflows/WORKFLOWS.md](workflows/WORKFLOWS.md) | Live in HubSpot. All 23 scenarios pass there, after one fix |
+| Hygiene dashboard | [web version](https://claude.ai/artifact/NPEXMkZVjdXyf5tCrWbpRi), [HubSpot settings](dashboard/HUBSPOT_REPORTS.md) | Web version done. HubSpot version live with three of the eight reports |
 | Rollout kit | [document](https://claude.ai/artifact/K6bWFWPJL3HEc3QQH7TaFd) | Draft for review |
 | Help page | [document](https://claude.ai/artifact/MHS6uiMQM2XZyNenLKFkHa) | Draft for review |
 
@@ -34,6 +34,6 @@ Then run `pipeline`, `import-messy`, `verify`, `apply-fixes` and `verify`, each 
 Two things to know:
 
 - HubSpot refuses `.example` email addresses. The script adds `.com`, so they become `name@company.example.com`. Those are reserved too, so no real person can receive anything.
-- The data stops at 28 October 2026, but HubSpot uses today's date. It marks more deals as overdue than the audit does. Test the stale-deal workflow on test records only, not on the imported deals.
+- The data stops at 28 October 2026, but HubSpot uses today's date. It marks more deals as overdue than the audit does. The workflows skip imported deals for that reason.
 
-Workflows, permissions, stage rules, goals and the dashboard are set by hand in HubSpot, from the pages above.
+The workflows are built and tested by script too: see [WORKFLOWS.md](workflows/WORKFLOWS.md). Stage rules and required fields were set by hand in HubSpot. The dashboard was built there too.

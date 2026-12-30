@@ -59,8 +59,9 @@ def is_in(p, *v): return f(p, "IS_ANY_OF", "ENUMERATION", values=list(v))
 
 
 def older(p, days=STALE_DAYS):
+    # UTC on purpose: HubSpot stores date fields at midnight UTC. With US/Eastern, a deal at exactly 21 days enrolled.
     return f(p, "IS_BEFORE", "TIME_POINT", endpointBehavior="EXCLUSIVE",
-             timePoint={"timeType": "INDEXED", "timezoneSource": "CUSTOM", "zoneId": "US/Eastern",
+             timePoint={"timeType": "INDEXED", "timezoneSource": "CUSTOM", "zoneId": "UTC",
                         "indexReference": {"referenceType": "TODAY"}, "offset": {"days": -days}})
 
 

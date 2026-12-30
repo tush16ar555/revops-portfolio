@@ -54,4 +54,4 @@ These are planning assumptions, not company data.
 |---|---|
 | The seller hiring question was answered as an extra request | It covers the recruitment part of the role. It also ruled out hiring as a cause, because the same 12 sellers have been in place since April 2025 |
 | The dashboard was built as a web page first | Tableau Public needs a personal account. The data files and view designs for it are ready |
-| The CRM was designed and checked outside HubSpot first | HubSpot needs a personal test account. See the [CRM README](../crm/README.md) for its current state |
+| The CRM was designed and checked outside HubSpot first | HubSpot needs a personal test account. Most of it now runs in one. The [CRM README](../crm/README.md) lists what does not |

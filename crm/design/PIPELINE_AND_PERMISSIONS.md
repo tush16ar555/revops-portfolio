@@ -19,6 +19,8 @@ Stage probabilities come from this company's own history, not HubSpot's defaults
 
 ## Rules on the pipeline
 
+The first three rules are on in the test account ([screenshot](../screenshots/6_pipeline_rules.jpg)). The fourth is not, because it needs a Sales Operations team and the account has one user.
+
 | Rule in HubSpot | Setting | Why |
 |---|---|---|
 | Limit deal creation to specific stages | Discovery only | Deals created late hide the real sales cycle |
@@ -31,10 +33,12 @@ These rules need [Professional or Enterprise](https://knowledge.hubspot.com/obje
 ## Required fields
 
 - **On every open deal:** seller, amount, close date, product, lead source, contact.
-- **On leaving a stage:** the evidence in the table above. Set these as conditional properties on the next stage.
+- **On leaving a stage:** the evidence in the table above. These are set as required fields on the next stage in the test account ([screenshot](../screenshots/7_required_fields_by_stage.jpg)). HubSpot cannot require a contact this way, so workflow 3 catches a missing one.
 - Evidence fields apply only to moves made after launch. Imported deals would otherwise all fail on day one for fields that did not exist.
 
 ## Who can do what
+
+This is a design only. The test account has one user, so no permission sets were created.
 
 | | Seller | Team manager | Sales Operations | Leadership |
 |---|---|---|---|---|

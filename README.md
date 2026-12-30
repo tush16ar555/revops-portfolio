@@ -63,10 +63,11 @@ True effects are averages over 1,000 reruns of the generator, accurate to about 
 <!-- UPDATE: CRM status. Keep this in step with crm/README.md. -->
 ### CRM status
 
-The deal pipeline, custom fields and cleaned deals are **live in a HubSpot test account**. The workflows, permissions, stage rules, goals and HubSpot dashboard are **not built there yet**.
+The CRM is **live in a HubSpot test account**: the deal pipeline and fields, 276 cleaned deals, five workflows, three stage rules, required fields for each stage and a hygiene dashboard with three reports. The [CRM build](crm/README.md) has screenshots.
 
-- **Import cleanup:** deals failing a hygiene rule fell from 35.7% to 4.3%. The target is below 2%, and the last 12 deals need answers from sellers. The [screenshots](crm/README.md) show the deals before and after.
-- **Workflows:** the logic passes 23 of 23 checks in a Python simulation. HubSpot tests are to come.
+- **Import cleanup:** I imported 300 raw deals and cleaned them to 276. Every field was read back from HubSpot and matched. Deals failing a hygiene rule fell from 35.7% to 4.3%. That misses the 2% target, because the last 12 deals need answers from sellers.
+- **Workflows:** all 23 test scenarios pass in HubSpot, one of them after a time zone fix. The tests used 4-minute waits, so the real waits of 1 to 90 days have not run to the end. The workflows act only on new records, not the imported ones.
+- **Designed but not set up:** permissions, goals and forecast categories.
 <!-- END UPDATE: CRM status -->
 
 ## Run it

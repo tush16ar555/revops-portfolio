@@ -1,7 +1,9 @@
 """Run the 23 workflow scenarios against the real workflows in HubSpot. Build with --waits test first.
 
   create    make the TEST records          edit     the change a person makes during the wait (within 4 minutes)
-  check     compare what HubSpot did       cleanup  move the TEST records and their tasks to the recycling bin
+  check     compare what HubSpot did       record   check, then write the results into logic_test_results.csv
+  cleanup  move the TEST records and their tasks to the recycling bin
+Add a workflow number to create to run one group only, for example: create 2
 """
 import csv, datetime as dt, json, pathlib, sys
 from hubspot_workflows import TEAMS, api
@@ -64,7 +66,10 @@ def deal_props(r):
 link = lambda i, t: {"to": {"id": i}, "types": [{"associationCategory": "HUBSPOT_DEFINED", "associationTypeId": t}]}
 
 
-def create():
+def create(group=""):
+    for table in (DEALS, CONTACTS):
+        for t in [t for t in table if not t.startswith(group)]:
+            del table[t]
     if STATE.exists():
         raise SystemExit("TEST records already exist. Run cleanup first.")
     buyer = api("POST", "/crm/v3/objects/contacts", {"properties": {"firstname": "TEST", "lastname": "TEST Buyer", "lifecyclestage": "opportunity"}})["id"]
@@ -79,8 +84,9 @@ def create():
         body.append({"properties": {"dealname": f"TEST {t}", **deal_props(r)}, "associations": a})
     for x in api("POST", "/crm/v3/objects/deals/batch/create", {"inputs": body})["results"]:
         st["deals"][x["properties"]["dealname"].split()[1]] = x["id"]
-    people = [(t, r) for t, (r, *_ ) in CONTACTS.items()] + [(f"1e-{i:02d}", dict(lifecyclestage="lead", segment="Enterprise")) for i in range(1, 41)]
-    for x in api("POST", "/crm/v3/objects/contacts/batch/create", {"inputs": [{"properties": {"firstname": "TEST", "lastname": f"TEST {t}", **r}} for t, r in people]})["results"]:
+    people = [(t, r) for t, (r, *_ ) in CONTACTS.items()] + [
+        (f"1e-{i:02d}", dict(lifecyclestage="lead", segment="Enterprise")) for i in range(1, 41) if group in ("", "1")]
+    for x in people and api("POST", "/crm/v3/objects/contacts/batch/create", {"inputs": [{"properties": {"firstname": "TEST", "lastname": f"TEST {t}", **r}} for t, r in people]})["results"]:
         st["contacts"][x["properties"]["lastname"].split()[1]] = x["id"]
     STATE.write_text(json.dumps(st, indent=1))
     print(len(st["deals"]), "deals,", len(st["contacts"]) + 1, "contacts,", len(st["companies"]), "companies created", dt.datetime.now().strftime("%H:%M:%S"))
@@ -89,6 +95,8 @@ def create():
 def edit():
     st = json.loads(STATE.read_text())
     for t, (r, e, *_ ) in DEALS.items():
+        if t not in st["deals"]:
+            continue
         if e == "call":
             now = dt.datetime.now(dt.timezone.utc).isoformat()
             st["call"] = api("POST", "/crm/v3/objects/calls", {"properties": {"hs_timestamp": now, "hs_call_title": "TEST call", "hs_call_status": "COMPLETED", "hs_call_direction": "OUTBOUND"},
@@ -100,8 +108,7 @@ def edit():
 
 
 def read(obj, ids, props):
-    out = {}
-    ids = list(ids)
+    out, ids = {}, list(ids)
     for i in range(0, len(ids), 100):
         for x in api("POST", f"/crm/v3/objects/{obj}/batch/read", {"properties": props, "inputs": [{"id": j} for j in ids[i:i + 100]]})["results"]:
             out[x["id"]] = x["properties"]
@@ -109,6 +116,8 @@ def read(obj, ids, props):
 
 
 def tasks_for(obj, ids):
+    if not ids:
+        return {}, {}
     r = api("POST", f"/crm/v4/associations/{obj}/tasks/batch/read", {"inputs": [{"id": i} for i in ids]}).get("results", [])
     by = {str(x["from"]["id"]): [str(t["toObjectId"]) for t in x["to"]] for x in r}
     subj = read("tasks", {t for v in by.values() for t in v}, ["hs_task_subject", "hs_timestamp", "hs_createdate", "hubspot_owner_id"]) if by else {}
@@ -127,10 +136,14 @@ def check():
     st, dp, cp, co, (dt_, _), (ct, _) = gather()
     res = {}
     for t, (r, exp, tk) in CONTACTS.items():
+        if t not in st["contacts"]:
+            continue
         p, got = cp[st["contacts"][t]], ct.get(st["contacts"][t], [])
         ok = all((p.get(k) or None) in v if isinstance(v, list) else (p.get(k) or None) == v for k, v in exp.items()) and got == sorted(tk)
         res[t] = (ok, f"routing_status={p.get('routing_status')}, seller={p.get('assigned_seller')}, tasks={got}")
     for t, (r, e, exp, tk) in DEALS.items():
+        if t not in st["deals"]:
+            continue
         i = st["deals"][t]
         p, got = dict(dp[i]), dt_.get(i, [])
         if t in st["companies"]:
@@ -139,7 +152,8 @@ def check():
         res[t] = (ok, ", ".join(f"{k}={p.get(k)}" for k in ("activity_check", "field_check", "handoff_done", "company") if p.get(k)) + f" tasks={got}")
     ent = [cp[v].get("assigned_seller") for k, v in st["contacts"].items() if k.startswith("1e")]
     n = {s: ent.count(s) for s in TEAMS["Enterprise"]}
-    res["1e"] = (sum(n.values()) == 40 and min(n.values()) > 0, f"all routed: {sum(n.values())} of 40, split {n}")
+    if ent:
+        res["1e"] = (sum(n.values()) == 40 and min(n.values()) > 0, f"all routed: {sum(n.values())} of 40, split {n}")
     for t in sorted(res):
         print("pass" if res[t][0] else "FAIL", t, res[t][1])
     print(sum(v[0] for v in res.values()), "of", len(res), "pass", dt.datetime.now().strftime("%H:%M:%S"))
@@ -150,6 +164,8 @@ def record():
     """Write the results into logic_test_results.csv. Only run it once the waits have finished."""
     res, rows = check(), list(csv.DictReader(OUT.open()))
     for r in rows:
+        if r["test"] not in res:
+            continue
         ok, seen = res[r["test"]]
         r["HubSpot test"] = f"{'pass' if ok else 'FAIL'} {TODAY.isoformat()}: {seen}"
     with OUT.open("w", newline="") as fh:
@@ -171,4 +187,4 @@ def cleanup():
 
 
 if __name__ == "__main__":
-    {"create": create, "edit": edit, "check": check, "record": record, "cleanup": cleanup}[sys.argv[1]]()
+    {"create": create, "edit": edit, "check": check, "record": record, "cleanup": cleanup}[sys.argv[1]](*sys.argv[2:])

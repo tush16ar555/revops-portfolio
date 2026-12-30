@@ -1,8 +1,14 @@
 # Hygiene dashboard, goals and forecast settings in HubSpot
 
-**Not built in HubSpot yet.** These are the settings to build from. The [web version of the dashboard](https://claude.ai/artifact/NPEXMkZVjdXyf5tCrWbpRi) shows what it should look like, using the same data.
+**A first version is live in the HubSpot test account**, with three reports: deals failing a check by seller, value of those deals by issue, and the list of deals to fix. It shows the same 12 deals and $424,433 as the audit. The [web version](https://claude.ai/artifact/NPEXMkZVjdXyf5tCrWbpRi) has more views of the same data.
 
-## Dashboard: Pipeline hygiene
+![Dashboard in HubSpot](../screenshots/8_hygiene_dashboard_in_hubspot.jpg)
+
+The reports filter on Hygiene issues, which the audit writes, so they stay as they are until the audit runs again. Live date rules would flag most imported deals, because the data stops in October 2026.
+
+**Not set up:** the other reports below, goals, forecast categories and the Monday email.
+
+## Full design: Pipeline hygiene
 
 Filter on every report: pipeline is New Business, stage is an open stage.
 
